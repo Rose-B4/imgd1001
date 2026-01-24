@@ -79,6 +79,10 @@ run/main_scene="uid://b3u84076due2"
 config/features=PackedStringArray("4.5", "Forward Plus")
 config/icon="res://icon.png"
 
+[autoload]
+
+Audio="*res://Utility/audio.gd"
+
 [display]
 
 window/size/viewport_width=1920

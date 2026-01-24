@@ -1,6 +1,6 @@
 [gd_scene load_steps=5 format=3 uid="uid://c8acanknmjgjl"]
 
-[ext_resource type="Script" path="res://main_menu.gd" id="1_06t4h"]
+[ext_resource type="Script" uid="uid://byv7an5ty14bj" path="res://main_menu.gd" id="1_06t4h"]
 [ext_resource type="Texture2D" uid="uid://dvgfmy6vtvjji" path="res://characters/slime/slime_body.png" id="2_fu7sn"]
 [ext_resource type="Texture2D" uid="uid://btbxea1f3vwot" path="res://characters/slime/slime_body_hurt.png" id="3_jix8l"]
 [ext_resource type="PackedScene" uid="uid://ckv6ycsd12ssi" path="res://SplashScreen/WPI_Splash.tscn" id="4_jix8l"]

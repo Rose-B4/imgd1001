@@ -12,17 +12,21 @@ func _process(delta: float) -> void:
 
 
 func _on_play_pressed() -> void:
-	
+	Audio.play_sound("res://TitleScreen/startButton.ogg")
 	get_tree().change_scene_to_file("res://game.tscn")
 
 
 func _on_credits_pressed() -> void:
+	Audio.play_sound("res://TitleScreen/menuButton.ogg")
 	pass # Replace with function body.
 
 
 func _on_version_history_pressed() -> void:
+	Audio.play_sound("res://TitleScreen/menuButton.ogg")
 	pass # Replace with function body.
 
 
 func _on_quit_pressed() -> void:
+	Audio.play_sound("res://TitleScreen/menuButton.ogg")
+
 	get_tree().quit()
