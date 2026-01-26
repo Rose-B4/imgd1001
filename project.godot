@@ -74,10 +74,14 @@ Settings/Show_Tooltips=true
 
 [application]
 
-config/name="Your First 2D Game With Godot 4: START (GDQuest)"
-run/main_scene="uid://b3u84076due2"
+config/name="IMGD_1001"
+run/main_scene="uid://c8acanknmjgjl"
 config/features=PackedStringArray("4.5", "Forward Plus")
 config/icon="res://icon.png"
+
+[autoload]
+
+Audio="*res://Utility/audio.gd"
 
 [display]
 

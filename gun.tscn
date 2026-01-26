@@ -1,7 +1,8 @@
 [gd_scene load_steps=4 format=3 uid="uid://du5i8r7jdycua"]
 
-[ext_resource type="Script" uid="uid://bpyfw0mh6bsnv" path="res://gun.gd" id="1_dk5gl"]
+[ext_resource type="Script" uid="uid://bpyfw0mh6bsnv" path="res://scripts/gun.gd" id="1_dk5gl"]
 [ext_resource type="Texture2D" uid="uid://cswb5do8rrj7q" path="res://pistol/pistol.png" id="1_vk1bi"]
+
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_dk5gl"]
 radius = 802.8182

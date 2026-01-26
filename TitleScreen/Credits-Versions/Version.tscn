@@ -1,0 +1,76 @@
+[gd_scene load_steps=5 format=3 uid="uid://bu6d13ldaaxp"]
+
+[ext_resource type="Script" uid="uid://lrna8go1c8de" path="res://Utility/CloseMenu.gd" id="1_w2pr2"]
+[ext_resource type="Texture2D" uid="uid://b2kierv8slwp1" path="res://TitleScreen/NormalButtonUnselected.png" id="2_mblob"]
+[ext_resource type="Texture2D" uid="uid://bwuicby07mkoi" path="res://TitleScreen/NormalButtonSelected.png" id="3_j6ah5"]
+[ext_resource type="FontFile" uid="uid://c4jxb57ig3hx1" path="res://TitleScreen/PixelOperator8-Bold.ttf" id="4_u8rte"]
+
+[node name="Version" type="Node2D"]
+script = ExtResource("1_w2pr2")
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1920.0
+offset_bottom = 1080.0
+
+[node name="ColorRect" type="ColorRect" parent="Control"]
+layout_mode = 0
+offset_right = 1918.0
+offset_bottom = 1082.0
+color = Color(0.23031491, 0.23031494, 0.23031494, 1)
+
+[node name="RichTextLabel" type="RichTextLabel" parent="Control"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -0.5
+offset_right = -0.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/normal_font_size = 40
+bbcode_enabled = true
+text = "[font_size=100]Sprint 1:[/font_size]
+- Imported Rose's demo project
+- Created splash screen
+- Created main menu
+	- Start button
+	- Credits button
+	- Version notes button
+- Created credits scene
+- Created version notes scene
+- Created menu sound effects
+	- Start button sound
+	- Generic button sound
+- Created UI art assets
+	- Start button + start button hovered
+	- Generic button + generic button hovered"
+
+[node name="Back" type="TextureButton" parent="Control"]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -240.0
+offset_bottom = 192.0
+grow_horizontal = 0
+texture_normal = ExtResource("2_mblob")
+texture_hover = ExtResource("3_j6ah5")
+stretch_mode = 4
+
+[node name="Credits Label" type="Label" parent="Control/Back"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("4_u8rte")
+theme_override_font_sizes/font_size = 30
+text = "Back"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="Control/Back" to="." method="_on_button_pressed"]
