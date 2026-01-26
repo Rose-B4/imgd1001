@@ -48,6 +48,7 @@ text = "[font_size=100]Sprint 1:[/font_size]
 	- Generic button + generic button hovered"
 
 [node name="Back" type="TextureButton" parent="Control"]
+texture_filter = 1
 layout_mode = 1
 anchors_preset = 1
 anchor_left = 1.0
