@@ -18,11 +18,17 @@ func _on_play_pressed() -> void:
 
 func _on_credits_pressed() -> void:
 	Audio.play_sound("res://TitleScreen/menuButton.ogg")
+	const CREDITS_SCENE = preload("uid://dpe5ymmb1mtbu")
+	var credits = CREDITS_SCENE.instantiate()
+	add_child(credits)
 	pass # Replace with function body.
 
 
 func _on_version_history_pressed() -> void:
 	Audio.play_sound("res://TitleScreen/menuButton.ogg")
+	const VERSION_SCENE = preload("uid://bu6d13ldaaxp")
+	var version = VERSION_SCENE.instantiate()
+	add_child(version)
 	pass # Replace with function body.
 
 
