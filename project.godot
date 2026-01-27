@@ -75,13 +75,13 @@ Settings/Show_Tooltips=true
 [application]
 
 config/name="IMGD_1001"
-run/main_scene="uid://c8acanknmjgjl"
+run/main_scene="uid://dq2e1hsdajhr5"
 config/features=PackedStringArray("4.5", "Forward Plus")
 config/icon="res://icon.png"
 
 [autoload]
 
-Audio="*res://Utility/audio.gd"
+Audio="*res://Scripts/Utility/audio.gd"
 
 [display]
 
