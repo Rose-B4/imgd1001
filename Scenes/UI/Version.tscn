@@ -38,6 +38,7 @@ text = "[font_size=100]Sprint 1:[/font_size]
 	- Start button
 	- Credits button
 	- Version notes button
+	- Quit button
 - Created credits scene
 - Created version notes scene
 - Created menu sound effects
@@ -45,9 +46,10 @@ text = "[font_size=100]Sprint 1:[/font_size]
 	- Generic button sound
 - Created UI art assets
 	- Start button + start button hovered
-	- Generic button + generic button hovered"
+	- Generic button + generic button hovered
+- Overhauled directory structure from demo project"
 
-[node name="Back" type="TextureButton" parent="Control"]
+[node name="BackButton" type="TextureButton" parent="Control"]
 texture_filter = 1
 layout_mode = 1
 anchors_preset = 1
@@ -60,7 +62,7 @@ texture_normal = ExtResource("2_pvm11")
 texture_hover = ExtResource("3_g1jkr")
 stretch_mode = 4
 
-[node name="Credits Label" type="Label" parent="Control/Back"]
+[node name="Label" type="Label" parent="Control/BackButton"]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -73,4 +75,4 @@ text = "Back"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[connection signal="pressed" from="Control/Back" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Control/BackButton" to="." method="_on_button_pressed"]
