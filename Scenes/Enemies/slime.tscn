@@ -1,7 +1,7 @@
 [gd_scene load_steps=12 format=3 uid="uid://ogik4s70pgwl"]
 
 [ext_resource type="Texture2D" uid="uid://dvgfmy6vtvjji" path="res://Art/DemoArt/slime_body.png" id="1_3j35h"]
-[ext_resource type="Script" uid="uid://dnbjp2524b1py" path="res://Scripts/slime.gd" id="1_87y5x"]
+[ext_resource type="Script" uid="uid://dnbjp2524b1py" path="res://Scripts/Enemies/slime.gd" id="1_87y5x"]
 [ext_resource type="Texture2D" uid="uid://b7rhtttevhxtj" path="res://Art/DemoArt/ground_shadow.png" id="1_cq7ej"]
 [ext_resource type="Texture2D" uid="uid://c078jrp2yvc4s" path="res://Art/DemoArt/slime_face.png" id="2_ygydt"]
 [ext_resource type="Texture2D" uid="uid://btbxea1f3vwot" path="res://Art/DemoArt/slime_body_hurt.png" id="4_0qu0c"]
