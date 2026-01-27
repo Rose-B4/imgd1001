@@ -1,0 +1,144 @@
+[gd_scene load_steps=5 format=3 uid="uid://b3u84076due2"]
+
+[ext_resource type="PackedScene" uid="uid://c1sx7bic4uhdj" path="res://Scenes/Player/player.tscn" id="1_80nbo"]
+[ext_resource type="PackedScene" uid="uid://c0gpy0pye4jr6" path="res://Scenes/tree.tscn" id="2_e2o6t"]
+[ext_resource type="Script" uid="uid://dt5dcsg62pbq1" path="res://Scripts/spawnEnemies.gd" id="3_feb5d"]
+
+[sub_resource type="Curve2D" id="Curve2D_e2o6t"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 2105, -262, 0, 0, 0, 0, 2114, 1283, 0, 0, 0, 0, -263, 1294, 0, 0, 0, 0, -253, -250, 0, 0, 0, 0, 2105, -262)
+}
+point_count = 5
+
+[node name="Game" type="Node2D"]
+y_sort_enabled = true
+script = ExtResource("3_feb5d")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+layer = -10
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer"]
+z_index = -10
+offset_left = -103.0
+offset_top = -98.0
+offset_right = 2014.0
+offset_bottom = 1181.0
+color = Color(0.29972276, 6.0909464e-05, 0.29982588, 1)
+
+[node name="Player" parent="." instance=ExtResource("1_80nbo")]
+position = Vector2(1030, 580)
+
+[node name="Path2D" type="Path2D" parent="Player"]
+position = Vector2(-971, -562)
+curve = SubResource("Curve2D_e2o6t")
+
+[node name="PathFollow2D" type="PathFollow2D" parent="Player/Path2D"]
+unique_name_in_owner = true
+position = Vector2(2105, -262)
+rotation = 1.5649712
+
+[node name="Trees" type="Node2D" parent="."]
+y_sort_enabled = true
+
+[node name="tree" parent="Trees" instance=ExtResource("2_e2o6t")]
+position = Vector2(192, 645)
+
+[node name="tree2" parent="Trees" instance=ExtResource("2_e2o6t")]
+position = Vector2(566, 941)
+
+[node name="tree3" parent="Trees" instance=ExtResource("2_e2o6t")]
+position = Vector2(1512, 946)
+
+[node name="tree9" parent="Trees" instance=ExtResource("2_e2o6t")]
+position = Vector2(1698, 663)
+
+[node name="tree4" parent="Trees" instance=ExtResource("2_e2o6t")]
+position = Vector2(1642, 333)
+
+[node name="tree5" parent="Trees" instance=ExtResource("2_e2o6t")]
+position = Vector2(328, 262)
+
+[node name="tree6" parent="Trees" instance=ExtResource("2_e2o6t")]
+position = Vector2(796, 170)
+
+[node name="tree8" parent="Trees" instance=ExtResource("2_e2o6t")]
+position = Vector2(1216, 161)
+
+[node name="tree7" parent="Trees" instance=ExtResource("2_e2o6t")]
+position = Vector2(1055, 999)
+
+[node name="tree11" parent="Trees" instance=ExtResource("2_e2o6t")]
+position = Vector2(130, 1551)
+
+[node name="tree12" parent="Trees" instance=ExtResource("2_e2o6t")]
+position = Vector2(1253, 1874)
+
+[node name="tree13" parent="Trees" instance=ExtResource("2_e2o6t")]
+position = Vector2(2356, 1538)
+
+[node name="tree14" parent="Trees" instance=ExtResource("2_e2o6t")]
+position = Vector2(2773, 832)
+
+[node name="tree15" parent="Trees" instance=ExtResource("2_e2o6t")]
+position = Vector2(2793, -110)
+
+[node name="tree16" parent="Trees" instance=ExtResource("2_e2o6t")]
+position = Vector2(2093, -877)
+
+[node name="tree17" parent="Trees" instance=ExtResource("2_e2o6t")]
+position = Vector2(1380, -897)
+
+[node name="tree18" parent="Trees" instance=ExtResource("2_e2o6t")]
+position = Vector2(694, -863)
+
+[node name="tree19" parent="Trees" instance=ExtResource("2_e2o6t")]
+position = Vector2(-39, -628)
+
+[node name="tree20" parent="Trees" instance=ExtResource("2_e2o6t")]
+position = Vector2(-644, 25)
+
+[node name="tree21" parent="Trees" instance=ExtResource("2_e2o6t")]
+position = Vector2(-684, 725)
+
+[node name="tree22" parent="Trees" instance=ExtResource("2_e2o6t")]
+position = Vector2(-395, 1324)
+
+[node name="tree10" parent="Trees" instance=ExtResource("2_e2o6t")]
+position = Vector2(1033, 435)
+scale = Vector2(2.305, 2.305)
+
+[node name="Timer" type="Timer" parent="."]
+autostart = true
+
+[node name="GameOver" type="CanvasLayer" parent="."]
+unique_name_in_owner = true
+visible = false
+
+[node name="ColorRect" type="ColorRect" parent="GameOver"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.47642595, 0, 0.10526297, 0.7294118)
+
+[node name="Label" type="Label" parent="GameOver/ColorRect"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 146
+text = "GAME OVER"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="healthDepleated" from="Player" to="." method="_on_player_health_depleated"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
