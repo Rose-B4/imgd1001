@@ -6,7 +6,7 @@
 [ext_resource type="FontFile" uid="uid://c4jxb57ig3hx1" path="res://PixelOperator8-Bold.ttf" id="4_anmaw"]
 [ext_resource type="Texture2D" uid="uid://b2kierv8slwp1" path="res://Art/UI/NormalButtonUnselected.png" id="5_ftsii"]
 [ext_resource type="Texture2D" uid="uid://bwuicby07mkoi" path="res://Art/UI/NormalButtonSelected.png" id="6_lg1h6"]
-[ext_resource type="PackedScene" uid="uid://ckv6ycsd12ssi" path="res://Scenes/Menus/WPI_Splash.tscn" id="7_80s4p"]
+[ext_resource type="PackedScene" uid="uid://ckv6ycsd12ssi" path="res://Scenes/UI/WPI_Splash.tscn" id="7_80s4p"]
 
 [node name="MainMenu" type="Node2D"]
 script = ExtResource("1_neey8")
