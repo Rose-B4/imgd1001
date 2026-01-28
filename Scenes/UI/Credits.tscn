@@ -1,6 +1,6 @@
 [gd_scene load_steps=5 format=3 uid="uid://dbd85fcutlkim"]
 
-[ext_resource type="Script" uid="uid://lrna8go1c8de" path="res://Scripts/Utility/CloseMenu.gd" id="1_o1u8u"]
+[ext_resource type="Script" uid="uid://lrna8go1c8de" path="res://scripts/Utility/CloseMenu.gd" id="1_o1u8u"]
 [ext_resource type="Texture2D" uid="uid://b2kierv8slwp1" path="res://Art/UI/NormalButtonUnselected.png" id="2_bktca"]
 [ext_resource type="Texture2D" uid="uid://bwuicby07mkoi" path="res://Art/UI/NormalButtonSelected.png" id="3_tqkf6"]
 [ext_resource type="FontFile" uid="uid://c4jxb57ig3hx1" path="res://PixelOperator8-Bold.ttf" id="4_a2kxq"]
@@ -34,7 +34,7 @@ bbcode_enabled = true
 text = "[font_size=120]Credits:[/font_size]
 Gianna - Artist, Producer
 Rose - Audio Designer, Assistant Programmer
-Jackson - 
+Jackson - Co-Programmer, Assistant Artist
 
 [font_size=120]Special Thanks:[/font_size]
 Professor Duplessis

@@ -1,12 +1,13 @@
-[gd_scene load_steps=8 format=3 uid="uid://dq2e1hsdajhr5"]
+[gd_scene load_steps=9 format=3 uid="uid://dq2e1hsdajhr5"]
 
-[ext_resource type="Script" uid="uid://byv7an5ty14bj" path="res://Scripts/UI/main_menu.gd" id="1_neey8"]
+[ext_resource type="Script" uid="uid://byv7an5ty14bj" path="res://scripts/UI/main_menu.gd" id="1_neey8"]
 [ext_resource type="Texture2D" uid="uid://d3xjn0bb6u4kw" path="res://Art/UI/PlayButtonUnselected.png" id="2_4fgt5"]
 [ext_resource type="Texture2D" uid="uid://cwmpxkkokwhm1" path="res://Art/UI/PlayButtonSelected.png" id="3_j4kqa"]
 [ext_resource type="FontFile" uid="uid://c4jxb57ig3hx1" path="res://PixelOperator8-Bold.ttf" id="4_anmaw"]
 [ext_resource type="Texture2D" uid="uid://b2kierv8slwp1" path="res://Art/UI/NormalButtonUnselected.png" id="5_ftsii"]
 [ext_resource type="Texture2D" uid="uid://bwuicby07mkoi" path="res://Art/UI/NormalButtonSelected.png" id="6_lg1h6"]
 [ext_resource type="PackedScene" uid="uid://ckv6ycsd12ssi" path="res://Scenes/UI/WPI_Splash.tscn" id="7_80s4p"]
+[ext_resource type="Texture2D" uid="uid://oh1i47lo487q" path="res://Art/UI/titlebgimgd1001.png" id="7_k33u3"]
 
 [node name="MainMenu" type="Node2D"]
 script = ExtResource("1_neey8")
@@ -113,8 +114,8 @@ vertical_alignment = 1
 [node name="TEMPORARY TEXTURE" type="Sprite2D" parent="Control"]
 z_index = -1
 position = Vector2(960.00006, 539.99994)
-scale = Vector2(63.999996, 45)
-texture = ExtResource("5_ftsii")
+scale = Vector2(15, 10.548)
+texture = ExtResource("7_k33u3")
 
 [node name="WpiSplash" parent="." instance=ExtResource("7_80s4p")]
 
