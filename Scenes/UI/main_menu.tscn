@@ -20,7 +20,7 @@ anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
 
-[node name="SceneLoadButton" parent="Control" unique_id=148043645 instance=ExtResource("5_lrjdf")]
+[node name="Play" parent="Control" unique_id=148043645 instance=ExtResource("5_lrjdf")]
 layout_mode = 0
 offset_left = 834.0
 offset_top = 59.0
@@ -31,7 +31,7 @@ texture_hover = ExtResource("3_j4kqa")
 sceneLink = "uid://b3u84076due2"
 pressedSound = "uid://b7tbmbkf7w1lr"
 
-[node name="TextBox" parent="Control/SceneLoadButton" index="0" unique_id=524753991]
+[node name="TextBox" parent="Control/Play" index="0" unique_id=524753991]
 text = "Play"
 
 [node name="Credits" parent="Control" unique_id=1203754329 instance=ExtResource("5_lrjdf")]
@@ -85,16 +85,10 @@ position = Vector2(960.00006, 539.99994)
 scale = Vector2(15, 10.548)
 texture = ExtResource("7_k33u3")
 
-[node name="GridContainer" type="GridContainer" parent="Control" unique_id=1722376229]
-layout_mode = 0
-offset_right = 428.0
-offset_bottom = 388.0
-
 [node name="WpiSplash" parent="." unique_id=288870625 instance=ExtResource("7_80s4p")]
-visible = false
 
 [connection signal="pressed" from="Control/Quit" to="." method="_on_quit_pressed"]
 
-[editable path="Control/SceneLoadButton"]
+[editable path="Control/Play"]
 [editable path="Control/Credits"]
 [editable path="Control/Version"]
