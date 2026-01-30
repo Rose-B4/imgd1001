@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://0eietfr52dar"]
+
+[ext_resource type="Script" uid="uid://dox6jhv1bqtvi" path="res://Scripts/Enemies/enemy.gd" id="1_ke3wt"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wv7yy"]
+
+[node name="Rose" type="Node2D" unique_id=266367859]
+
+[node name="Enemy" type="CharacterBody2D" parent="." unique_id=1179378907]
+script = ExtResource("1_ke3wt")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Enemy" unique_id=851798977]
+shape = SubResource("RectangleShape2D_wv7yy")
+
+[node name="TextureRect" type="TextureRect" parent="Enemy" unique_id=573795436]
+offset_left = -10.0
+offset_top = -10.0
+offset_right = 10.0
+offset_bottom = 10.0

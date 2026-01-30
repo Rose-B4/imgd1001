@@ -1,22 +1,23 @@
 extends CharacterBody2D
 
-const speed = 10000
-var health = 3
+@export var speed : float = 10000
+@export var health : float = 3
 
-@onready var player:Node2D = get_node("/root/Game/Player")
+#@onready var player:Node2D = 
 
 func _ready() -> void:
-	$Slime.play_walk()
+	pass
 
 func _physics_process(delta: float) -> void:
-	var direction = global_position.direction_to(player.global_position)
-	velocity = (direction * speed) * delta
+	#var direction = global_position.direction_to(player.global_position)
 	move_and_slide()
 	
 
+func processPhysics(delta: float) -> void:
+	pass
+
 func takeDamage():
 	health-=1
-	$Slime.play_hurt()
 	
 	if(health <= 0):
 		const EXPLOSION = preload("uid://dhmhmrth6rdce")
