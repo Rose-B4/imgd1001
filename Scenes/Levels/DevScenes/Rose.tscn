@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://0eietfr52dar"]
 
 [ext_resource type="Script" uid="uid://dox6jhv1bqtvi" path="res://Scripts/Enemies/enemy.gd" id="1_ke3wt"]
+[ext_resource type="Texture2D" uid="uid://pmkij3cfg6yj" path="res://Art/DemoArt/placeholder.png" id="2_wv7yy"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wv7yy"]
 
@@ -9,11 +10,17 @@
 [node name="Enemy" type="CharacterBody2D" parent="." unique_id=1179378907]
 script = ExtResource("1_ke3wt")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Enemy" unique_id=851798977]
-shape = SubResource("RectangleShape2D_wv7yy")
-
 [node name="TextureRect" type="TextureRect" parent="Enemy" unique_id=573795436]
 offset_left = -10.0
 offset_top = -10.0
 offset_right = 10.0
 offset_bottom = 10.0
+texture = ExtResource("2_wv7yy")
+expand_mode = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Enemy" unique_id=851798977]
+shape = SubResource("RectangleShape2D_wv7yy")
+
+[node name="AttackCooldown" type="Timer" parent="Enemy" unique_id=2027684280]
+
+[connection signal="timeout" from="Enemy/AttackCooldown" to="Enemy" method="processAttack"]
