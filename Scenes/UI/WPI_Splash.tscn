@@ -1,9 +1,9 @@
-[gd_scene load_steps=3 format=3 uid="uid://ckv6ycsd12ssi"]
+[gd_scene format=3 uid="uid://ckv6ycsd12ssi"]
 
 [ext_resource type="Script" uid="uid://d2n45s0no8b8w" path="res://Scripts/UI/wpi_splash.gd" id="1_sleij"]
 [ext_resource type="Texture2D" uid="uid://d42ecm1wsag8" path="res://Art/UI/WPI_Inst_Second_FulClr.png" id="2_cpy57"]
 
-[node name="WpiSplash" type="Control"]
+[node name="WpiSplash" type="Control" unique_id=826611398]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -12,17 +12,17 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_sleij")
 
-[node name="ColorRect" type="ColorRect" parent="."]
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1224845366]
 layout_mode = 0
 offset_right = 1920.0
 offset_bottom = 1080.0
 color = Color(0, 0, 0, 1)
 
-[node name="WpiInstSecondFulClr" type="Sprite2D" parent="."]
+[node name="WpiInstSecondFulClr" type="Sprite2D" parent="." unique_id=1706395896]
 position = Vector2(960, 540)
 texture = ExtResource("2_cpy57")
 
-[node name="Timer" type="Timer" parent="."]
+[node name="Timer" type="Timer" parent="." unique_id=2082587806]
 one_shot = true
 autostart = true
 
