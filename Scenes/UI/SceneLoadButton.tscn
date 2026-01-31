@@ -3,7 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://b2kierv8slwp1" path="res://Art/UI/NormalButtonUnselected.png" id="1_ibyub"]
 [ext_resource type="Texture2D" uid="uid://bwuicby07mkoi" path="res://Art/UI/NormalButtonSelected.png" id="2_k42mu"]
 [ext_resource type="FontFile" uid="uid://c4jxb57ig3hx1" path="res://PixelOperator8-Bold.ttf" id="3_33y02"]
-[ext_resource type="Script" uid="uid://iwpd5lwyvhh5" path="res://Scripts/UI/scene_load_button.gd" id="3_k42mu"]
+[ext_resource type="Script" uid="uid://iwpd5lwyvhh5" path="res://Scripts/UI/SceneLoadButton.gd" id="3_k42mu"]
 
 [node name="SceneLoadButton" type="TextureButton" unique_id=148043645]
 texture_filter = 1

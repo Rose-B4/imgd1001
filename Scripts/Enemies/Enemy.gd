@@ -4,23 +4,18 @@ extends CharacterBody2D
 @export var maxHealth : float = 3
 @export var dealContactDamage : bool = true
 
-@onready var player:Node2D
+@onready var movement:EnemyMovement = %Movement
+@onready var attack:EnemyAttack = %Attack
 
 func _ready() -> void:
 	pass
 
 func _physics_process(delta: float) -> void:
-	processMovement(delta)
-	processAttack()
+	movement.ProcessMovement(0.0)
 	move_and_slide()
 	
-
-func processMovement(delta: float) -> void:
-	#var direction = global_position.direction_to(player.global_position)
-	print("No movement implemented on "+ name)
-	
 func processAttack() -> void:
-	print("No attack implemented on "+ name)
+	attack.ProcessAttack()
 
 func takeDamage(damage : float = 1):
 	maxHealth-=damage
