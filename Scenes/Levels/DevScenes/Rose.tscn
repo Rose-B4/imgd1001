@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://b8450iy11hd0w" path="res://Scripts/Debug/rose.gd" id="1_gn5t6"]
 [ext_resource type="Script" uid="uid://dox6jhv1bqtvi" path="res://Scripts/Enemies/Enemy.gd" id="1_ke3wt"]
 [ext_resource type="Texture2D" uid="uid://pmkij3cfg6yj" path="res://Art/DemoArt/placeholder.png" id="2_wv7yy"]
-[ext_resource type="Script" uid="uid://btaymrsc142cq" path="res://Scripts/Enemies/EnemyMovement.gd" id="4_alovl"]
+[ext_resource type="Script" uid="uid://co2u0v41gp2w3" path="res://Scripts/Enemies/Movement/WalkTowardsPlayer.gd" id="4_nbhcy"]
 [ext_resource type="Script" uid="uid://br2by5nate77j" path="res://Scripts/Enemies/EnemyAttack.gd" id="5_nbhcy"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wv7yy"]
@@ -29,7 +29,8 @@ autostart = true
 
 [node name="Movement" type="Node2D" parent="Enemy" unique_id=886991161]
 unique_name_in_owner = true
-script = ExtResource("4_alovl")
+script = ExtResource("4_nbhcy")
+moveSpeed = 5000.0
 
 [node name="Attack" type="Node2D" parent="Enemy" unique_id=842955337]
 unique_name_in_owner = true

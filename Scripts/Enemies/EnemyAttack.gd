@@ -4,4 +4,4 @@ extends Node
 
 
 func ProcessAttack() -> void:
-	print("Attacked")
+	print("WARNING: No attack implemented on "+ get_parent().name)

@@ -1,6 +1,6 @@
+class_name Enemy
 extends CharacterBody2D
 
-@export var speed : float = 10000
 @export var maxHealth : float = 3
 @export var dealContactDamage : bool = true
 
@@ -11,7 +11,7 @@ func _ready() -> void:
 	pass
 
 func _physics_process(delta: float) -> void:
-	movement.ProcessMovement(0.0)
+	movement.ProcessMovement(delta)
 	move_and_slide()
 	
 func processAttack() -> void:
