@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://cfo4h4cl20km4"]
+
+[ext_resource type="Script" uid="uid://chp1i1t6i8v15" path="res://scripts/Player/realplayerscript.gd" id="1_ohjlr"]
+[ext_resource type="Texture2D" uid="uid://b2ent6mf1y7w7" path="res://Art/DemoArt/square_ref.png" id="2_mf632"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_tio2h"]
+radius = 19.104973
+
+[node name="RealPlayer" type="CharacterBody2D" unique_id=608566511]
+script = ExtResource("1_ohjlr")
+
+[node name="PlayerHitbox" type="CollisionShape2D" parent="." unique_id=1469654822]
+position = Vector2(168, 149)
+shape = SubResource("CircleShape2D_tio2h")
+
+[node name="AnimatedSprite2D" type="Sprite2D" parent="." unique_id=1713855907]
+position = Vector2(167, 147)
+scale = Vector2(0.4375, 0.421875)
+texture = ExtResource("2_mf632")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=650726712]
+position = Vector2(169, 151)
+zoom = Vector2(3, 3)
