@@ -17,9 +17,8 @@ func _physics_process(delta: float) -> void:
 	global_position += velocity
 
 func _on_body_entered(body: Node2D) -> void:
-	print(body.name)
-	if(body is Player):
-		var player : Player = body
+	if(body is PlayerController):
+		var player : PlayerController = body
 		
 		queue_free()
 		if(player.invincible):

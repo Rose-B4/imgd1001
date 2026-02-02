@@ -2,8 +2,14 @@ class_name GameManager
 
 extends Node
 
+var Player : PlayerController
 
-var Player : Node2D
+var Reticle : Node2D
+
+func _ready() -> void:
+	var reticleScene = preload("uid://coc7hs1qlq1oc")
+	Reticle = reticleScene.instantiate()
+	add_child(Reticle)
 
 
 func PlaySound(sound: String, volume_db:=0.0, pitch_scale:=1.0, max_polyphony:=1, bus:="Master"):

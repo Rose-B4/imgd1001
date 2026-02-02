@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://pmkij3cfg6yj"
-path="res://.godot/imported/placeholder.png-0a025d3f0c491554597bab4f3df456bd.ctex"
+uid="uid://byn62a4ieixhh"
+path="res://.godot/imported/Reticle.png-18a9ffdd3a9d9c441a5b4d4af1ee3b65.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/DemoArt/placeholder.png"
-dest_files=["res://.godot/imported/placeholder.png-0a025d3f0c491554597bab4f3df456bd.ctex"]
+source_file="res://Art/PlaceHolder/Reticle.png"
+dest_files=["res://.godot/imported/Reticle.png-18a9ffdd3a9d9c441a5b4d4af1ee3b65.ctex"]
 
 [params]
 

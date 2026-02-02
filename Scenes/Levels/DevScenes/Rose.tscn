@@ -2,21 +2,25 @@
 
 [ext_resource type="Script" uid="uid://b8450iy11hd0w" path="res://Scripts/Debug/rose.gd" id="1_gn5t6"]
 [ext_resource type="Script" uid="uid://dox6jhv1bqtvi" path="res://Scripts/Enemies/Enemy.gd" id="1_ke3wt"]
-[ext_resource type="Texture2D" uid="uid://pmkij3cfg6yj" path="res://Art/DemoArt/placeholder.png" id="2_wv7yy"]
+[ext_resource type="Texture2D" uid="uid://pmkij3cfg6yj" path="res://Art/PlaceHolder/placeholder.png" id="2_wv7yy"]
 [ext_resource type="Script" uid="uid://dwd5ryr4taluv" path="res://Scripts/Enemies/Movement/KeepDistance.gd" id="4_e83f1"]
 [ext_resource type="Script" uid="uid://dcwy3dflesuut" path="res://Scripts/Enemies/Attacks/ShootAtPlayer.gd" id="5_nbhcy"]
 [ext_resource type="Script" uid="uid://chp1i1t6i8v15" path="res://scripts/Player/realplayerscript.gd" id="6_e83f1"]
+[ext_resource type="Texture2D" uid="uid://cksiu5gst6fmp" path="res://Art/DemoArt/square_body.png" id="7_3dy1f"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wv7yy"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_nbhcy"]
 size = Vector2(44, 40)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_td4da"]
+size = Vector2(1957, 20)
+
 [node name="RoseDevScene" type="Node2D" unique_id=560568235]
 script = ExtResource("1_gn5t6")
 
 [node name="Enemy" type="CharacterBody2D" parent="." unique_id=1179378907]
-position = Vector2(8, 13)
+position = Vector2(378, 765)
 input_pickable = true
 script = ExtResource("1_ke3wt")
 
@@ -53,5 +57,56 @@ texture = ExtResource("2_wv7yy")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=439441006]
 shape = SubResource("RectangleShape2D_nbhcy")
+
+[node name="Walls" type="Node2D" parent="." unique_id=779327362]
+
+[node name="Top" type="StaticBody2D" parent="Walls" unique_id=2090861348]
+
+[node name="Sprite2D" type="Sprite2D" parent="Walls/Top" unique_id=2100042464]
+position = Vector2(935.5, 3.9999998)
+scale = Vector2(23.27381, 0.19178079)
+texture = ExtResource("7_3dy1f")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Walls/Top" unique_id=1694295364]
+position = Vector2(968.5, 0)
+shape = SubResource("RectangleShape2D_td4da")
+
+[node name="Bottom" type="StaticBody2D" parent="Walls" unique_id=1494545214]
+position = Vector2(0, 1059)
+
+[node name="Sprite2D" type="Sprite2D" parent="Walls/Bottom" unique_id=1200692824]
+position = Vector2(935.5, 3.9999998)
+scale = Vector2(23.27381, 0.19178079)
+texture = ExtResource("7_3dy1f")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Walls/Bottom" unique_id=967688542]
+position = Vector2(968.5, 0)
+shape = SubResource("RectangleShape2D_td4da")
+
+[node name="Left" type="StaticBody2D" parent="Walls" unique_id=1701843028]
+position = Vector2(26, 0)
+rotation = 1.5707964
+
+[node name="Sprite2D" type="Sprite2D" parent="Walls/Left" unique_id=1840050967]
+position = Vector2(935.5, 3.9999998)
+scale = Vector2(23.27381, 0.19178079)
+texture = ExtResource("7_3dy1f")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Walls/Left" unique_id=965782556]
+position = Vector2(968.5, 0)
+shape = SubResource("RectangleShape2D_td4da")
+
+[node name="Right" type="StaticBody2D" parent="Walls" unique_id=2077776772]
+position = Vector2(1908, 0)
+rotation = 1.5707964
+
+[node name="Sprite2D" type="Sprite2D" parent="Walls/Right" unique_id=1994850613]
+position = Vector2(935.5, 3.9999998)
+scale = Vector2(23.27381, 0.19178079)
+texture = ExtResource("7_3dy1f")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Walls/Right" unique_id=755747611]
+position = Vector2(968.5, 0)
+shape = SubResource("RectangleShape2D_td4da")
 
 [connection signal="timeout" from="Enemy/AttackCooldown" to="Enemy" method="processAttack"]
