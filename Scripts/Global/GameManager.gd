@@ -1,11 +1,9 @@
+class_name GameManager
+
 extends Node
 
 
 var Player : Node2D
-func GetPlayer() -> Node2D:
-	return Player
-func SetPlayer(newPlayer:Node2D) -> void:
-	Player = newPlayer
 
 
 func PlaySound(sound: String, volume_db:=0.0, pitch_scale:=1.0, max_polyphony:=1, bus:="Master"):

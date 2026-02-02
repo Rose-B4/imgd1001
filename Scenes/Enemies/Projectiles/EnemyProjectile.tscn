@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://bualjj1tveisk"]
+
+[ext_resource type="Texture2D" uid="uid://pmkij3cfg6yj" path="res://Art/DemoArt/placeholder.png" id="1_q1r48"]
+[ext_resource type="Script" uid="uid://bam1vnak5jxif" path="res://Scripts/Enemies/EnemyProjectile.gd" id="1_wa8lj"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_wa8lj"]
+radius = 21.404692
+
+[node name="EnemyProjectile" type="Area2D" unique_id=1481300981]
+input_pickable = false
+script = ExtResource("1_wa8lj")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=778787263]
+rotation = 1.5707964
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_q1r48")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=77805183]
+position = Vector2(0, -0.5)
+scale = Vector2(0.9944783, 1)
+shape = SubResource("CircleShape2D_wa8lj")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

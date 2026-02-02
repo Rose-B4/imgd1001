@@ -4,11 +4,15 @@
 [ext_resource type="Script" uid="uid://dox6jhv1bqtvi" path="res://Scripts/Enemies/Enemy.gd" id="1_ke3wt"]
 [ext_resource type="Texture2D" uid="uid://pmkij3cfg6yj" path="res://Art/DemoArt/placeholder.png" id="2_wv7yy"]
 [ext_resource type="Script" uid="uid://co2u0v41gp2w3" path="res://Scripts/Enemies/Movement/WalkTowardsPlayer.gd" id="4_nbhcy"]
-[ext_resource type="Script" uid="uid://br2by5nate77j" path="res://Scripts/Enemies/EnemyAttack.gd" id="5_nbhcy"]
+[ext_resource type="Script" uid="uid://dcwy3dflesuut" path="res://Scripts/Enemies/Attacks/ShootAtPlayer.gd" id="5_nbhcy"]
+[ext_resource type="Script" uid="uid://chp1i1t6i8v15" path="res://scripts/Player/realplayerscript.gd" id="6_e83f1"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wv7yy"]
 
-[node name="Rose" type="Node2D" unique_id=266367859]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nbhcy"]
+size = Vector2(44, 40)
+
+[node name="RoseDevScene" type="Node2D" unique_id=560568235]
 script = ExtResource("1_gn5t6")
 
 [node name="Enemy" type="CharacterBody2D" parent="." unique_id=1179378907]
@@ -16,13 +20,13 @@ position = Vector2(424, 356)
 input_pickable = true
 script = ExtResource("1_ke3wt")
 
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Enemy" unique_id=851798977]
+shape = SubResource("RectangleShape2D_wv7yy")
+
 [node name="Sprite2D" type="Sprite2D" parent="Enemy" unique_id=603689067]
 position = Vector2(-9.536743e-07, 0)
 scale = Vector2(0.040160637, 0.04494382)
 texture = ExtResource("2_wv7yy")
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Enemy" unique_id=851798977]
-shape = SubResource("RectangleShape2D_wv7yy")
 
 [node name="AttackCooldown" type="Timer" parent="Enemy" unique_id=2027684280]
 autostart = true
@@ -35,12 +39,17 @@ moveSpeed = 5000.0
 [node name="Attack" type="Node2D" parent="Enemy" unique_id=842955337]
 unique_name_in_owner = true
 script = ExtResource("5_nbhcy")
+projectileUID = "uid://bualjj1tveisk"
 
-[node name="Player" type="Node2D" parent="." unique_id=1096550305]
+[node name="Player" type="CharacterBody2D" parent="." unique_id=202767989]
 position = Vector2(651, 421)
+script = ExtResource("6_e83f1")
 
 [node name="Sprite2D" type="Sprite2D" parent="Player" unique_id=685083982]
 scale = Vector2(0.08820228, 0.08820228)
 texture = ExtResource("2_wv7yy")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=439441006]
+shape = SubResource("RectangleShape2D_nbhcy")
 
 [connection signal="timeout" from="Enemy/AttackCooldown" to="Enemy" method="processAttack"]

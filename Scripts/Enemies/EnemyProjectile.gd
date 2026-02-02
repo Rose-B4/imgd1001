@@ -1,0 +1,27 @@
+class_name EnemyProjectile
+extends Area2D
+
+@export var speed : int = 1000
+@export var secondsAlive : float = 5
+@export var damage : float = 2
+
+var velocity : Vector2
+
+func _ready() -> void:
+	await get_tree().create_timer(secondsAlive).timeout
+	queue_free()
+
+func _physics_process(delta: float) -> void:
+	var direction = Vector2.RIGHT.rotated(rotation)
+	velocity = direction * speed * delta
+	global_position += velocity
+
+func _on_body_entered(body: Node2D) -> void:
+	print(body.name)
+	if(body is Player):
+		var player : Player = body
+		
+		queue_free()
+		if(player.invincible):
+			return
+		player.take_damage(damage)
