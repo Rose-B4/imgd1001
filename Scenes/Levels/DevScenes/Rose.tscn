@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://b8450iy11hd0w" path="res://Scripts/Debug/rose.gd" id="1_gn5t6"]
 [ext_resource type="Script" uid="uid://dox6jhv1bqtvi" path="res://Scripts/Enemies/Enemy.gd" id="1_ke3wt"]
 [ext_resource type="Texture2D" uid="uid://pmkij3cfg6yj" path="res://Art/DemoArt/placeholder.png" id="2_wv7yy"]
-[ext_resource type="Script" uid="uid://co2u0v41gp2w3" path="res://Scripts/Enemies/Movement/WalkTowardsPlayer.gd" id="4_nbhcy"]
+[ext_resource type="Script" uid="uid://dwd5ryr4taluv" path="res://Scripts/Enemies/Movement/KeepDistance.gd" id="4_e83f1"]
 [ext_resource type="Script" uid="uid://dcwy3dflesuut" path="res://Scripts/Enemies/Attacks/ShootAtPlayer.gd" id="5_nbhcy"]
 [ext_resource type="Script" uid="uid://chp1i1t6i8v15" path="res://scripts/Player/realplayerscript.gd" id="6_e83f1"]
 
@@ -16,7 +16,7 @@ size = Vector2(44, 40)
 script = ExtResource("1_gn5t6")
 
 [node name="Enemy" type="CharacterBody2D" parent="." unique_id=1179378907]
-position = Vector2(424, 356)
+position = Vector2(8, 13)
 input_pickable = true
 script = ExtResource("1_ke3wt")
 
@@ -33,7 +33,9 @@ autostart = true
 
 [node name="Movement" type="Node2D" parent="Enemy" unique_id=886991161]
 unique_name_in_owner = true
-script = ExtResource("4_nbhcy")
+script = ExtResource("4_e83f1")
+innerRing = 300.0
+outerRing = 400.0
 moveSpeed = 5000.0
 
 [node name="Attack" type="Node2D" parent="Enemy" unique_id=842955337]
@@ -42,7 +44,7 @@ script = ExtResource("5_nbhcy")
 projectileUID = "uid://bualjj1tveisk"
 
 [node name="Player" type="CharacterBody2D" parent="." unique_id=202767989]
-position = Vector2(651, 421)
+position = Vector2(678, 201)
 script = ExtResource("6_e83f1")
 
 [node name="Sprite2D" type="Sprite2D" parent="Player" unique_id=685083982]
