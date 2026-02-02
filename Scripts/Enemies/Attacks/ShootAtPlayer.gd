@@ -8,6 +8,3 @@ func ProcessAttack() -> void:
 	get_parent().get_parent().add_child(instance)
 	instance.global_position = get_parent().global_position
 	instance.look_at(GM.Player.global_position)
-
-	pass
-	# instantiate new projectile

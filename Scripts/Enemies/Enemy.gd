@@ -4,8 +4,8 @@ extends CharacterBody2D
 @export var maxHealth : float = 3
 @export var dealContactDamage : bool = true
 
-@onready var movement:EnemyMovement = %Movement
-@onready var attack:EnemyAttack = %Attack
+@onready var movement:EnemyMovement = $Movement
+@onready var attack:EnemyAttack = $Attack
 
 func _ready() -> void:
 	pass
