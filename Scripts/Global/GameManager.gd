@@ -1,5 +1,11 @@
 extends Node
 
+#PLAYER CHARACTERISTICS
+var PlayerHealth = 100.0
+var PlayerSpeed = 10000
+var PlayerDamage = 200
+var BulletSpeed = 300
+
 
 var Player : Node2D
 func GetPlayer() -> Node2D:

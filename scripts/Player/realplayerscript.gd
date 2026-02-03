@@ -3,9 +3,9 @@ extends CharacterBody2D
 signal healthDepleated
 
 #Replace all with references to game manager values
-var speed = 25000
-var health = 100.0
-var damage = 200
+var speed = GM.PlayerSpeed
+var health = GM.PlayerHealth
+var damage = GM.PlayerDamage
 
 var invincible = false
 
@@ -15,10 +15,10 @@ func _physics_process(delta: float):
 	velocity = (direction * speed) * delta
 	move_and_slide()
 	
-	#if(velocity.length() > 0):
-		#$HappyBoo.play_walk_animation();
-	#else:
-		#$HappyBoo.play_idle_animation();
+	if(velocity.length() > 0):
+		$PlayerSprite.play("walk_animation");
+	else:
+		$PlayerSprite.pause()
 	
 func take_damage(damage_taken: int):
 	if invincible:
