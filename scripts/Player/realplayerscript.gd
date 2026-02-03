@@ -1,3 +1,5 @@
+class_name PlayerController
+
 extends CharacterBody2D
 
 signal healthDepleated
@@ -20,7 +22,7 @@ func _physics_process(delta: float):
 	else:
 		$PlayerSprite.pause()
 	
-func take_damage(damage_taken: int):
+func take_damage(damage_taken: float):
 	if invincible:
 		return
 		

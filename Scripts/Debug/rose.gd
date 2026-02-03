@@ -1,5 +1,4 @@
 extends Node2D
 
-
 func _ready() -> void:
-	GM.SetPlayer($Player)
+	GM.Player = $Player

@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://coc7hs1qlq1oc"]
+
+[ext_resource type="Script" uid="uid://1vqvg4i8p3kf" path="res://Scripts/Player/Reticle.gd" id="1_8wbq7"]
+[ext_resource type="Texture2D" uid="uid://byn62a4ieixhh" path="res://Art/PlaceHolder/Reticle.png" id="1_w6kgx"]
+
+[node name="Reticle" type="Node2D" unique_id=1892738738]
+scale = Vector2(3, 3)
+script = ExtResource("1_8wbq7")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1446898622]
+modulate = Color(0.8175319, 0.0007758677, 0.8600295, 1)
+z_index = 100
+z_as_relative = false
+texture_filter = 1
+texture = ExtResource("1_w6kgx")
