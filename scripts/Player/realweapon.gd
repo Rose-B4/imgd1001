@@ -22,3 +22,4 @@ func _process(delta: float) -> void:
 		get_tree().root.add_child(bullet_instance)
 		bullet_instance.global_position = gunbarrel.global_position
 		bullet_instance.rotation = rotation
+		GM.PlaySound("uid://cspt1w6718fwi")
