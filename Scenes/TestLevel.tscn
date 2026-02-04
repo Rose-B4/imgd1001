@@ -1,7 +1,9 @@
-[gd_scene format=4 uid="uid://e7swfw7eib2c"]
+[gd_scene format=4 uid="uid://dwh1xqtrcccpw"]
 
 [ext_resource type="Texture2D" uid="uid://drw1uclu2kpws" path="res://Art/Levels/tilesheetV1.png" id="1_5ms4e"]
 [ext_resource type="PackedScene" uid="uid://cfo4h4cl20km4" path="res://Scenes/realplayer.tscn" id="2_shgkq"]
+[ext_resource type="PackedScene" uid="uid://b30d05rxy4qll" path="res://Scenes/Enemies/KeepDistance_Shoot.tscn" id="3_shgkq"]
+[ext_resource type="PackedScene" uid="uid://cfapkonrvnur6" path="res://Scenes/Enemies/TrackPlayer_NoAttack.tscn" id="4_ujyaq"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ujyaq"]
 texture = ExtResource("1_5ms4e")
@@ -70,9 +72,38 @@ tile_map_data = PackedByteArray("AAAeABQAAAABAAMAAAAeABUAAAABAAMAAAAeABYAAAABAAM
 tile_set = SubResource("TileSet_oy2kj")
 
 [node name="RealPlayer" parent="." unique_id=608566511 instance=ExtResource("2_shgkq")]
-position = Vector2(808, 478)
+position = Vector2(943, 562)
+
+[node name="PlayerHitbox" parent="RealPlayer" index="0" unique_id=1469654822]
+position = Vector2(0, 0)
+
+[node name="Camera2D" parent="RealPlayer" index="1" unique_id=650726712]
+position = Vector2(0, 0)
+
+[node name="PlayerSprite" parent="RealPlayer" index="2" unique_id=424559763]
+position = Vector2(0, 0)
+
+[node name="Realweapon" parent="RealPlayer" index="3" unique_id=225805631]
+position = Vector2(7, 5)
 
 [node name="Walls Collide" type="TileMapLayer" parent="." unique_id=387117791]
 texture_filter = 1
 tile_map_data = PackedByteArray("AAAZAA4AAQAAAAAAAAAaAA4AAQAAAAAAAAAbAA4AAQAAAAAAAAAcAA4AAQAAAAAAAAAdAA4AAQAAAAAAAAAeAA4AAQAAAAAAAAAfAA4AAQAAAAAAAAAgAA4AAQAAAAAAAAAhAA4AAQAAAAAAAAAiAA4AAQAAAAAAAAAjAA4AAQAAAAAAAAAjAA8AAQAAAAAAAAAjABAAAQAAAAAAAAAjABEAAQAAAAAAAAAjABIAAQAAAAAAAAAjABMAAQAAAAAAAAAjABQAAQAAAAAAAAAjABUAAQAAAAAAAAAjABYAAQAAAAAAAAAjABcAAQAAAAAAAAAjABgAAQAAAAAAAAAiABgAAQAAAAAAAAAhABgAAQAAAAAAAAAgABgAAQAAAAAAAAAfABgAAQAAAAAAAAAeABgAAQAAAAAAAAAdABgAAQAAAAAAAAAcABgAAQAAAAAAAAAbABgAAQAAAAAAAAAaABgAAQAAAAAAAAAZABgAAQAAAAAAAAAZABcAAQAAAAAAAAAZABYAAQAAAAAAAAAZABUAAQAAAAAAAAAZABQAAQAAAAAAAAAZABMAAQAAAAAAAAAZABIAAQAAAAAAAAAZABEAAQAAAAAAAAAZABAAAQAAAAAAAAAZAA8AAQAAAAAAAAAaAA8AAQAAAAIAAAAbAA8AAQAAAAIAAAAcAA8AAQAAAAIAAAAdAA8AAQAAAAIAAAAeAA8AAQAAAAIAAAAfAA8AAQAAAAIAAAAgAA8AAQAAAAIAAAAhAA8AAQAAAAIAAAAiAA8AAQAAAAIAAAAiABAAAQAAAAIAAAAiABEAAQAAAAIAAAAiABIAAQAAAAIAAAAiABMAAQAAAAIAAAAiABQAAQAAAAIAAAAiABUAAQAAAAIAAAAiABYAAQAAAAIAAAAiABcAAQAAAAIAAAAhABcAAQAAAAIAAAAgABcAAQAAAAIAAAAfABcAAQAAAAIAAAAeABcAAQAAAAIAAAAdABcAAQAAAAIAAAAcABcAAQAAAAIAAAAbABcAAQAAAAIAAAAaABcAAQAAAAIAAAAaABYAAQAAAAIAAAAaABUAAQAAAAIAAAAaABQAAQAAAAIAAAAaABMAAQAAAAIAAAAaABIAAQAAAAIAAAAaABEAAQAAAAIAAAAaABAAAQAAAAIAAAA=")
 tile_set = SubResource("TileSet_shgkq")
+
+[node name="Enemy" parent="." unique_id=1656880378 instance=ExtResource("3_shgkq")]
+position = Vector2(894, 702)
+
+[node name="Movement" parent="Enemy" index="3" unique_id=1749274038]
+innerRing = 90.0
+outerRing = 100.0
+
+[node name="TrackPlayer_NoAttack" parent="." unique_id=1510504867 instance=ExtResource("4_ujyaq")]
+position = Vector2(1047, 676)
+
+[node name="Movement" parent="TrackPlayer_NoAttack" index="2" unique_id=1677228728]
+moveSpeed = 5000.0
+
+[editable path="RealPlayer"]
+[editable path="Enemy"]
+[editable path="TrackPlayer_NoAttack"]
