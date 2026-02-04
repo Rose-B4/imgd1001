@@ -28,9 +28,20 @@ grow_vertical = 2
 theme_override_font_sizes/normal_font_size = 40
 bbcode_enabled = true
 text = "[font_size=100]Sprint 2:[/font_size]
+- Updated to Godot 4.6
 - Made all buttons inherit from the same scene to increase modularity
+- Made an enemy projectile
 - Made a base enemy class
+    - Made two different enemy movement types
+    - Made an enemy attack pattern
 - Updated credits
+- Added reticle that follows cursor
+- Made player movement
+- Made player attacks
+- Implemented basic tileset
+- Implemented global stat variables for sacrifice
+- Created forward player sprite
+- Created player attack sound
 
 [font_size=100]Sprint 1:[/font_size]
 - Imported Rose's demo project
