@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://b30d05rxy4qll"]
+
+[ext_resource type="Script" uid="uid://dox6jhv1bqtvi" path="res://Scripts/Enemies/Enemy.gd" id="1_ijyh8"]
+[ext_resource type="Texture2D" uid="uid://pmkij3cfg6yj" path="res://Art/PlaceHolder/placeholder.png" id="2_k1o7h"]
+[ext_resource type="Script" uid="uid://dwd5ryr4taluv" path="res://Scripts/Enemies/Movement/KeepDistance.gd" id="3_rdjrt"]
+[ext_resource type="Script" uid="uid://dcwy3dflesuut" path="res://Scripts/Enemies/Attacks/ShootAtPlayer.gd" id="4_u2k6b"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wv7yy"]
+
+[node name="Enemy" type="CharacterBody2D" unique_id=1656880378]
+input_pickable = true
+script = ExtResource("1_ijyh8")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=329645741]
+shape = SubResource("RectangleShape2D_wv7yy")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1377294309]
+position = Vector2(-9.536743e-07, 0)
+scale = Vector2(0.040160637, 0.04494382)
+texture = ExtResource("2_k1o7h")
+
+[node name="AttackCooldown" type="Timer" parent="." unique_id=1978385680]
+autostart = true
+
+[node name="Movement" type="Node2D" parent="." unique_id=1749274038]
+script = ExtResource("3_rdjrt")
+innerRing = 300.0
+outerRing = 400.0
+moveSpeed = 5000.0
+
+[node name="Attack" type="Node2D" parent="." unique_id=1348790470]
+script = ExtResource("4_u2k6b")
+projectileUID = "uid://bualjj1tveisk"
+
+[connection signal="timeout" from="AttackCooldown" to="." method="processAttack"]

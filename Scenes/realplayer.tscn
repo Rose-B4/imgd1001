@@ -1,0 +1,80 @@
+[gd_scene format=3 uid="uid://cfo4h4cl20km4"]
+
+[ext_resource type="Script" uid="uid://chp1i1t6i8v15" path="res://scripts/Player/realplayerscript.gd" id="1_ohjlr"]
+[ext_resource type="Texture2D" uid="uid://dkdu36ttufr2v" path="res://Art/Levels/imgd1001player.png" id="2_ohjlr"]
+[ext_resource type="PackedScene" uid="uid://kb88xh2150u5" path="res://Scenes/realweapon.tscn" id="3_mf632"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ohjlr"]
+radius = 8.0
+height = 32.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mf632"]
+atlas = ExtResource("2_ohjlr")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tio2h"]
+atlas = ExtResource("2_ohjlr")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m4q71"]
+atlas = ExtResource("2_ohjlr")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xlukk"]
+atlas = ExtResource("2_ohjlr")
+region = Rect2(32, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a3dd7"]
+atlas = ExtResource("2_ohjlr")
+region = Rect2(0, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vurkk"]
+atlas = ExtResource("2_ohjlr")
+region = Rect2(32, 64, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_n5ynl"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mf632")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tio2h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m4q71")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xlukk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a3dd7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vurkk")
+}],
+"loop": true,
+"name": &"walk_animation",
+"speed": 10.0
+}]
+
+[node name="RealPlayer" type="CharacterBody2D" unique_id=608566511]
+script = ExtResource("1_ohjlr")
+
+[node name="PlayerHitbox" type="CollisionShape2D" parent="." unique_id=1469654822]
+position = Vector2(167, 149)
+shape = SubResource("CapsuleShape2D_ohjlr")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=650726712]
+position = Vector2(169, 151)
+zoom = Vector2(3, 3)
+
+[node name="PlayerSprite" type="AnimatedSprite2D" parent="." unique_id=424559763]
+texture_filter = 1
+position = Vector2(168, 149)
+sprite_frames = SubResource("SpriteFrames_n5ynl")
+animation = &"walk_animation"
+frame_progress = 0.51000065
+
+[node name="Realweapon" parent="." unique_id=225805631 instance=ExtResource("3_mf632")]
+position = Vector2(174, 155)

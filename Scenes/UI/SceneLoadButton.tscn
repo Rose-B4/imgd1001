@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://sjgtwj4m1lk1"]
+
+[ext_resource type="Texture2D" uid="uid://b2kierv8slwp1" path="res://Art/UI/NormalButtonUnselected.png" id="1_ibyub"]
+[ext_resource type="Texture2D" uid="uid://bwuicby07mkoi" path="res://Art/UI/NormalButtonSelected.png" id="2_k42mu"]
+[ext_resource type="FontFile" uid="uid://c4jxb57ig3hx1" path="res://PixelOperator8-Bold.ttf" id="3_33y02"]
+[ext_resource type="Script" uid="uid://iwpd5lwyvhh5" path="res://Scripts/UI/SceneLoadButton.gd" id="3_k42mu"]
+
+[node name="SceneLoadButton" type="TextureButton" unique_id=148043645]
+texture_filter = 1
+offset_left = 840.0
+offset_top = 300.0
+offset_right = 1080.0
+offset_bottom = 492.0
+texture_normal = ExtResource("1_ibyub")
+texture_hover = ExtResource("2_k42mu")
+stretch_mode = 4
+script = ExtResource("3_k42mu")
+
+[node name="TextBox" type="Label" parent="." unique_id=524753991]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_33y02")
+theme_override_font_sizes/font_size = 30
+text = "Text"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="." to="." method="_on_button_pressed"]
