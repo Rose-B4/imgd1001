@@ -63,14 +63,8 @@ texture = ExtResource("7_3dy1f")
 position = Vector2(968.5, 0)
 shape = SubResource("RectangleShape2D_td4da")
 
-[node name="KeepDistance_Shoot" parent="." unique_id=1656880378 instance=ExtResource("5_td4da")]
-position = Vector2(378, 765)
-
-[node name="TrackPlayer_NoAttack" parent="." unique_id=1510504867 instance=ExtResource("6_3dy1f")]
-position = Vector2(827, 800)
-
 [node name="Player" parent="." unique_id=608566511 instance=ExtResource("5_ofdmx")]
-position = Vector2(956, 529)
+position = Vector2(564, 409)
 
 [node name="PlayerHitbox" parent="Player" index="0" unique_id=1469654822]
 position = Vector2(0, 0)
@@ -84,5 +78,11 @@ position = Vector2(0, 0)
 
 [node name="Realweapon" parent="Player" index="3" unique_id=225805631]
 position = Vector2(0, 0)
+
+[node name="Enemy" parent="." unique_id=1656880378 instance=ExtResource("5_td4da")]
+position = Vector2(1192, 783)
+
+[node name="TrackPlayer_NoAttack" parent="." unique_id=1510504867 instance=ExtResource("6_3dy1f")]
+position = Vector2(694, 675)
 
 [editable path="Player"]
