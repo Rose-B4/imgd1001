@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://kb88xh2150u5"]
 
 [ext_resource type="Texture2D" uid="uid://cswb5do8rrj7q" path="res://Art/DemoArt/pistol.png" id="1_kgwsc"]
-[ext_resource type="Script" uid="uid://l2l0awj8jwy5" path="res://scripts/Player/realweapon.gd" id="1_uk83w"]
+[ext_resource type="Script" uid="uid://l2l0awj8jwy5" path="res://scripts/Player/weapon.gd" id="1_uk83w"]
 
 [node name="Realweapon" type="Node2D" unique_id=225805631]
 script = ExtResource("1_uk83w")

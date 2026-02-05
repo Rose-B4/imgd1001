@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bnmrjyee0nu81"]
 
-[ext_resource type="Script" uid="uid://3td8cwx6putj" path="res://scripts/Player/realbullet.gd" id="1_icbqq"]
+[ext_resource type="Script" uid="uid://3td8cwx6putj" path="res://scripts/Player/bullet.gd" id="1_icbqq"]
 [ext_resource type="Texture2D" uid="uid://dftkbqwsfd68r" path="res://Art/DemoArt/projectile.png" id="2_epb8p"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_icbqq"]

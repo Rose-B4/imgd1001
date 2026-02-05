@@ -3,10 +3,10 @@ class_name GameManager
 extends Node
 
 #PLAYER CHARACTERISTICS
-var PlayerHealth = 100.0
-var PlayerSpeed = 10000
-var PlayerDamage = 200
-var BulletSpeed = 300
+var PlayerHealthMod: float = 1.0
+var PlayerSpeedMod: float = 1.0
+var PlayerDamageMod: float = 1.0
+var BulletSpeedMod: float = 1.0
 
 var Player : PlayerController
 

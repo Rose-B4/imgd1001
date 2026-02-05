@@ -1,10 +1,11 @@
 [gd_scene format=3 uid="uid://cvte4lvwdj815"]
 
-[ext_resource type="Script" uid="uid://b8450iy11hd0w" path="res://Scripts/Debug/rose.gd" id="1_gn5t6"]
-[ext_resource type="PackedScene" uid="uid://cfo4h4cl20km4" path="res://Scenes/realplayer.tscn" id="5_ofdmx"]
+[ext_resource type="Script" uid="uid://b8450iy11hd0w" path="res://scripts/Debug/rose.gd" id="1_gn5t6"]
+[ext_resource type="PackedScene" uid="uid://cfo4h4cl20km4" path="res://Scenes/Player/player.tscn" id="5_ofdmx"]
 [ext_resource type="PackedScene" uid="uid://b30d05rxy4qll" path="res://Scenes/Enemies/KeepDistance_Shoot.tscn" id="5_td4da"]
 [ext_resource type="PackedScene" uid="uid://cfapkonrvnur6" path="res://Scenes/Enemies/TrackPlayer_NoAttack.tscn" id="6_3dy1f"]
 [ext_resource type="Texture2D" uid="uid://cksiu5gst6fmp" path="res://Art/DemoArt/square_body.png" id="7_3dy1f"]
+
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_td4da"]
 size = Vector2(1957, 20)
