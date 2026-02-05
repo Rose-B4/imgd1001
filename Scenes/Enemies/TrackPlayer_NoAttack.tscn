@@ -7,14 +7,20 @@
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wv7yy"]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qspba"]
+size = Vector2(22, 22)
+
 [node name="TrackPlayer_NoAttack" type="CharacterBody2D" unique_id=1510504867]
+collision_layer = 2
+collision_mask = 3
 input_pickable = true
 script = ExtResource("1_qspba")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=666651556]
+[node name="SolidCollider" type="CollisionShape2D" parent="." unique_id=666651556]
 shape = SubResource("RectangleShape2D_wv7yy")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=554575529]
+modulate = Color(0.8666668, 0, 1, 1)
 position = Vector2(-9.536743e-07, 0)
 scale = Vector2(0.040160637, 0.04494382)
 texture = ExtResource("2_t2khi")
@@ -25,3 +31,12 @@ moveSpeed = 10000.0
 
 [node name="Attack" type="Node2D" parent="." unique_id=2064391427]
 script = ExtResource("4_6x03r")
+
+[node name="ContactDamageHitbox" type="Area2D" parent="." unique_id=1589271736]
+collision_layer = 0
+collision_mask = 3
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ContactDamageHitbox" unique_id=1853116339]
+shape = SubResource("RectangleShape2D_qspba")
+
+[connection signal="body_entered" from="ContactDamageHitbox" to="." method="_on_contact_damage_hitbox_entered"]

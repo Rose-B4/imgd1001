@@ -2,7 +2,7 @@ extends Node2D
 
 @onready var gunbarrel: Marker2D = $gunbarrel
 
-const BULLET = preload("res://Scenes/realbullet.tscn")
+const BULLET = preload("res://Scenes/Player/bullet.tscn")
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:

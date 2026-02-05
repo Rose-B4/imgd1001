@@ -7,7 +7,12 @@
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wv7yy"]
 
-[node name="Enemy" type="CharacterBody2D" unique_id=1656880378]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ijyh8"]
+size = Vector2(22, 22)
+
+[node name="KeepDistance_Shoot" type="CharacterBody2D" unique_id=1656880378]
+collision_layer = 2
+collision_mask = 3
 input_pickable = true
 script = ExtResource("1_ijyh8")
 
@@ -15,6 +20,7 @@ script = ExtResource("1_ijyh8")
 shape = SubResource("RectangleShape2D_wv7yy")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1377294309]
+modulate = Color(0, 0.5671667, 0.83, 1)
 position = Vector2(-9.536743e-07, 0)
 scale = Vector2(0.040160637, 0.04494382)
 texture = ExtResource("2_k1o7h")
@@ -32,4 +38,12 @@ moveSpeed = 5000.0
 script = ExtResource("4_u2k6b")
 projectileUID = "uid://bualjj1tveisk"
 
+[node name="ContactDamageHitbox" type="Area2D" parent="." unique_id=211016367]
+collision_layer = 0
+collision_mask = 3
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ContactDamageHitbox" unique_id=1421178223]
+shape = SubResource("RectangleShape2D_ijyh8")
+
 [connection signal="timeout" from="AttackCooldown" to="." method="processAttack"]
+[connection signal="body_entered" from="ContactDamageHitbox" to="." method="_on_contact_damage_hitbox_entered"]

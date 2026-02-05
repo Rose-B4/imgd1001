@@ -34,6 +34,9 @@ func take_damage(damage_taken: float):
 	if invincible:
 		return
 		
+	if(damage_taken == 0):
+		return
+	
 	invincible = true
 	currentHealth -= damage_taken
 	await get_tree().create_timer(1.0).timeout
