@@ -3,7 +3,6 @@
 [ext_resource type="Script" uid="uid://b8450iy11hd0w" path="res://Scripts/Debug/rose.gd" id="1_ofdmx"]
 [ext_resource type="Texture2D" uid="uid://drw1uclu2kpws" path="res://Art/Levels/tilesheetV1.png" id="1_rwtfv"]
 [ext_resource type="PackedScene" uid="uid://b30d05rxy4qll" path="res://Scenes/Enemies/KeepDistance_Shoot.tscn" id="3_vh0u1"]
-[ext_resource type="PackedScene" uid="uid://cfapkonrvnur6" path="res://Scenes/Enemies/TrackPlayer_NoAttack.tscn" id="4_rwtfv"]
 [ext_resource type="PackedScene" uid="uid://cfo4h4cl20km4" path="res://Scenes/Player/player.tscn" id="5_ofdmx"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ujyaq"]
@@ -86,8 +85,5 @@ position = Vector2(7, 5)
 
 [node name="KeepDistance_Shoot" parent="." unique_id=1656880378 instance=ExtResource("3_vh0u1")]
 position = Vector2(946, 639)
-
-[node name="TrackPlayer_NoAttack" parent="." unique_id=1510504867 instance=ExtResource("4_rwtfv")]
-position = Vector2(1067, 552)
 
 [editable path="Player"]
