@@ -3,8 +3,14 @@ extends Area2D
 
 func _on_body_entered(body: Node2D) -> void:
 	if(body is PlayerController):
+		# instantiate the particle effect
 		const KEY_PARTICLE = preload("uid://dsd7ayj7bvwig")
 		var particle : Node2D = KEY_PARTICLE.instantiate()
 		particle.global_position = global_position
 		get_parent().add_child(particle)
+		
+		# unlock the door
+		GM.ExitDoor.unlock()
+		
+		# destroy the key
 		queue_free()

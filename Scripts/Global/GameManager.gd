@@ -1,5 +1,4 @@
 class_name GameManager
-
 extends Node
 
 #PLAYER CHARACTERISTICS
@@ -12,7 +11,7 @@ var BulletSpeedMod: float = 1.0
 var Player : PlayerController
 var Reticle : Node2D
 var Enemies : Array[Enemy] = []
-var ExitDoor : Node2D
+var ExitDoor : Door
 
 func _ready() -> void:
 	var reticleScene = preload("uid://coc7hs1qlq1oc")

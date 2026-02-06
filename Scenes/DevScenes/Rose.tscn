@@ -2,8 +2,9 @@
 
 [ext_resource type="Script" uid="uid://b8450iy11hd0w" path="res://Scripts/Debug/rose.gd" id="1_ofdmx"]
 [ext_resource type="Texture2D" uid="uid://drw1uclu2kpws" path="res://Art/Levels/tilesheetV1.png" id="1_rwtfv"]
-[ext_resource type="PackedScene" uid="uid://b30d05rxy4qll" path="res://Scenes/Enemies/KeepDistance_Shoot.tscn" id="3_vh0u1"]
-[ext_resource type="PackedScene" uid="uid://cfo4h4cl20km4" path="res://Scenes/Player/player.tscn" id="5_ofdmx"]
+[ext_resource type="PackedScene" uid="uid://cqo74a1nqs0dq" path="res://Scenes/LevelObjects/exitDoor.tscn" id="4_ofdmx"]
+[ext_resource type="PackedScene" uid="uid://dnelr7g3e0fwn" path="res://Scenes/LevelObjects/Key.tscn" id="5_5gwrs"]
+[ext_resource type="PackedScene" uid="uid://c1sx7bic4uhdj" path="res://Scenes/Player/player.tscn" id="5_ofdmx"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ujyaq"]
 texture = ExtResource("1_rwtfv")
@@ -83,7 +84,10 @@ position = Vector2(943, 562)
 [node name="Realweapon" parent="Player" index="3" unique_id=225805631]
 position = Vector2(7, 5)
 
-[node name="KeepDistance_Shoot" parent="." unique_id=1656880378 instance=ExtResource("3_vh0u1")]
-position = Vector2(946, 639)
+[node name="ExitDoor" parent="." unique_id=548049663 instance=ExtResource("4_ofdmx")]
+position = Vector2(914, 695)
+
+[node name="Key" parent="." unique_id=1110280370 instance=ExtResource("5_5gwrs")]
+position = Vector2(1034, 675)
 
 [editable path="Player"]
