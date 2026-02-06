@@ -6,22 +6,21 @@
 [sub_resource type="CircleShape2D" id="CircleShape2D_icbqq"]
 radius = 2.0
 
-[node name="Realbullet" type="Node2D" unique_id=929084265]
+[node name="Realbullet" type="Area2D" unique_id=1100020314]
+z_index = -1
 script = ExtResource("1_icbqq")
-
-[node name="Sprite2D" type="CharacterBody2D" parent="." unique_id=1009206799]
-position = Vector2(0, 9.536743e-07)
-scale = Vector2(0.14, 0.14285715)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Sprite2D" unique_id=840012136]
-position = Vector2(7.1428585, -6.67572e-06)
-scale = Vector2(7.142857, 6.9999995)
-shape = SubResource("CircleShape2D_icbqq")
-
-[node name="Sprite2D" type="Sprite2D" parent="Sprite2D" unique_id=1242084461]
-texture_filter = 1
-texture = ExtResource("2_epb8p")
 
 [node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=1328411729]
 
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=840012136]
+position = Vector2(1.0000002, 0)
+shape = SubResource("CircleShape2D_icbqq")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1242084461]
+texture_filter = 1
+position = Vector2(0, 9.536743e-07)
+scale = Vector2(0.14, 0.14285715)
+texture = ExtResource("2_epb8p")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
 [connection signal="screen_exited" from="VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_screen_exited"]
