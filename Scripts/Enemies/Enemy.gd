@@ -2,13 +2,18 @@ class_name Enemy
 extends CharacterBody2D
 
 @export var maxHealth : float = 3
-@export var dealContactDamage : bool = true
+@onready var currentHealth : float = maxHealth
+@export var contactDamage : float = 0
 
 @onready var movement:EnemyMovement = $Movement
 @onready var attack:EnemyAttack = $Attack
 
 func _ready() -> void:
-	pass
+	GM.Enemies.append(self)
+	set_collision_layer_value(1, false)
+	set_collision_layer_value(2, true)
+	set_collision_mask_value(1, true)
+	set_collision_mask_value(2, true)
 
 func _physics_process(delta: float) -> void:
 	movement.ProcessMovement(delta)
@@ -19,11 +24,16 @@ func processAttack() -> void:
 
 func takeDamage(damage : float = 1):
 	maxHealth-=damage
-	
 	if(maxHealth <= 0):
+		GM.RemoveEnemy(self)
 		const EXPLOSION = preload("uid://dhmhmrth6rdce")
 		var newExplosion = EXPLOSION.instantiate()
 		get_parent().add_child(newExplosion)
 		newExplosion.global_position = global_position
 		queue_free()
-	
+
+func _on_contact_damage_hitbox_entered(body: Node2D) -> void:
+	if(body is not PlayerController):
+		return
+	var player : PlayerController = body
+	player.take_damage(contactDamage)
