@@ -1,5 +1,8 @@
 extends TextureButton
 
+class_name loadSceneButton
+
+
 @export var sceneLink = ""
 @export var pressedSound = "uid://cum8qrp0a6l87"
 

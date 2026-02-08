@@ -7,6 +7,11 @@ var PlayerSpeedMod: float = 1.0
 var PlayerDamageMod: float = 1.0
 var BulletSpeedMod: float = 1.0
 
+var SacrificePercent: float = 2
+
+# GAME SCENES
+var GameScene1 = "uid://cvte4lvwdj815"
+
 # GAME OBJECTS
 var Player : PlayerController
 var Reticle : Node2D
