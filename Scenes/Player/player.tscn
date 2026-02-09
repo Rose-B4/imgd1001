@@ -59,6 +59,7 @@ animations = [{
 }]
 
 [node name="RealPlayer" type="CharacterBody2D" unique_id=608566511]
+scale = Vector2(0.9, 0.9)
 script = ExtResource("1_ohjlr")
 
 [node name="PlayerHitbox" type="CollisionShape2D" parent="." unique_id=1469654822]
