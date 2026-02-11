@@ -27,7 +27,21 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_font_sizes/normal_font_size = 40
 bbcode_enabled = true
-text = "[font_size=100]Sprint 2:[/font_size]
+text = "[font_size=100]Sprint 3:[/font_size]
+- Created battle music
+    - Layering not yet propperly implemented
+- Added new tile varients
+- Added sacrifice system
+    - Sacrifice menu
+    - Sacrifices change player's stats
+- Added keys and doors
+    - Keys drop on last enemy defeated
+    - Created key sprite
+- Overhauled how player and enemy bullets work
+- Created first demo level
+- LOTS of bug fixes
+
+[font_size=100]Sprint 2:[/font_size]
 - Updated to Godot 4.6
 - Made all buttons inherit from the same scene to increase modularity
 - Made an enemy projectile

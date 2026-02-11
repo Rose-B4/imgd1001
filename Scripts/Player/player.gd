@@ -1,25 +1,78 @@
+class_name PlayerController
+
 extends CharacterBody2D
 
 signal healthDepleated
 
-const SPEED = 50000
-const DAMAGE_RATE = 5.0
-var health = 100.0
+const SACRIFICEUI = preload("res://Scenes/UI/Sacrifice.tscn")
+
+#Replace all with references to game manager values
+#GM.PlayerSpeedMod
+#GM.PlayerHealthMod
+#GM.PlayerDamageMod
+
+@export var speed = 10000
+@export var maxHealth = 100.0
+#@export var damage = 200
+@onready var currentHealth = maxHealth
+
+var invincible = false
+
+var canMove = true
+
+func _ready() -> void:
+	GM.Player = self
 
 # fixed update
 func _physics_process(delta: float):
 	var direction = Input.get_vector("move_left", "move_right", "move_up", "move_down")
-	velocity = (direction * SPEED) * delta
-	move_and_slide()
+	velocity = (direction * speed * GM.PlayerSpeedMod) * delta
+	if canMove == true:
+		move_and_slide()
 	
 	if(velocity.length() > 0):
-		$HappyBoo.play_walk_animation();
+		$PlayerSprite.play("walk_animation");
 	else:
-		$HappyBoo.play_idle_animation();
+		$PlayerSprite.pause()
 	
-	var overlappingEnemies = $Hitbox.get_overlapping_bodies()
-	if(overlappingEnemies.size() > 0):
-		health-=DAMAGE_RATE * overlappingEnemies.size() * delta
-		if(health <= 0):
-			healthDepleated.emit()
-	$ProgressBar.value = health
+func take_damage(damage_taken: float):
+	if invincible:
+		return
+		
+	if(damage_taken == 0):
+		return
+	
+	invincible = true
+	currentHealth -= damage_taken
+	await get_tree().create_timer(1.0).timeout
+	invincible = false
+		
+	
+	if(currentHealth <= 0):
+		healthDepleated.emit()
+		
+func tactical_zoom():
+	for i in range(15):
+		$Camera2D.zoom.x += 1
+		$Camera2D.zoom.y += 1
+		await get_tree().create_timer(0.02).timeout
+		
+	canMove = false
+	await get_tree().create_timer(1.0).timeout
+	var sacrifice_instance = SACRIFICEUI.instantiate()
+	get_tree().root.add_child(sacrifice_instance)
+	sacrifice_instance.global_position = global_position
+	
+	#for i in range(15):
+		#$Camera2D.zoom.x -= 1
+		#$Camera2D.zoom.y -= 1
+		#await get_tree().create_timer(0.02).timeout
+	
+func _process(delta: float) -> void:
+	if Input.is_action_just_pressed("sacrifice"):
+		tactical_zoom()
+	
+
+	
+
+	

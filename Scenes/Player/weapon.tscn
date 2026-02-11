@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://kb88xh2150u5"]
+
+[ext_resource type="Texture2D" uid="uid://cswb5do8rrj7q" path="res://Art/DemoArt/pistol.png" id="1_kgwsc"]
+[ext_resource type="Script" uid="uid://l2l0awj8jwy5" path="res://scripts/Player/weapon.gd" id="1_uk83w"]
+
+[node name="Realweapon" type="Node2D" unique_id=225805631]
+script = ExtResource("1_uk83w")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=368906024]
+texture_filter = 1
+position = Vector2(2, -1)
+scale = Vector2(0.11428573, 0.10999999)
+texture = ExtResource("1_kgwsc")
+
+[node name="gunbarrel" type="Marker2D" parent="." unique_id=881193972]
+position = Vector2(6, -2)

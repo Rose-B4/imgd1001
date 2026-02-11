@@ -1,22 +1,40 @@
 class_name GameManager
-
 extends Node
 
 #PLAYER CHARACTERISTICS
-var PlayerHealth = 100.0
-var PlayerSpeed = 10000
-var PlayerDamage = 200
-var BulletSpeed = 300
+var PlayerHealthMod: float = 1.0
+var PlayerSpeedMod: float = 1.0
+var PlayerDamageMod: float = 1.0
+var BulletSpeedMod: float = 1.0
 
+var SacrificePercent: float = 2
+
+# GAME SCENES
+var GameScene1 = "uid://cvte4lvwdj815"
+
+# GAME OBJECTS
 var Player : PlayerController
-
 var Reticle : Node2D
+var Enemies : Array[Enemy] = []
+var ExitDoor : Door
 
 func _ready() -> void:
 	var reticleScene = preload("uid://coc7hs1qlq1oc")
 	Reticle = reticleScene.instantiate()
 	add_child(Reticle)
 
+# called by enemies whenever they die. removes the enemy from the array of enemies
+# and instantiates a key if there are no enemies left in the room
+func RemoveEnemy(enemy : Enemy) -> bool:
+	Enemies.remove_at(Enemies.find(enemy))
+	if(Enemies.size() == 0):
+		print("Room Clear!")
+		const KEY_SCENE = preload("uid://dnelr7g3e0fwn")
+		var key : Node2D = KEY_SCENE.instantiate()
+		add_child(key)
+		key.global_position = enemy.global_position
+		return true
+	return false
 
 func PlaySound(sound: String, volume_db:=0.0, pitch_scale:=1.0, max_polyphony:=1, bus:="Master"):
 	# instantiate the audio emitter

@@ -7,8 +7,10 @@
 radius = 21.404692
 
 [node name="EnemyProjectile" type="Area2D" unique_id=1481300981]
+scale = Vector2(0.2, 0.2)
 input_pickable = false
 script = ExtResource("1_wa8lj")
+speed = 250
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=778787263]
 rotation = 1.5707964

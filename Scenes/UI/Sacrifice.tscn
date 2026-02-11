@@ -1,0 +1,153 @@
+[gd_scene format=3 uid="uid://b4qtie1cctbf1"]
+
+[ext_resource type="Script" uid="uid://cvifquybhbaxi" path="res://scripts/UI/sacrifice.gd" id="1_gfkqu"]
+[ext_resource type="Texture2D" uid="uid://b2kierv8slwp1" path="res://Art/UI/NormalButtonUnselected.png" id="2_gfkqu"]
+[ext_resource type="Texture2D" uid="uid://bwuicby07mkoi" path="res://Art/UI/NormalButtonSelected.png" id="3_240wf"]
+[ext_resource type="Script" path="res://scripts/UI/sacrificeButton.gd" id="4_240wf"]
+[ext_resource type="FontFile" uid="uid://c4jxb57ig3hx1" path="res://PixelOperator8-Bold.ttf" id="5_ta6b7"]
+
+[node name="Sacrifice" type="Node2D" unique_id=707226593]
+z_index = 100
+z_as_relative = false
+script = ExtResource("1_gfkqu")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1242669278]
+offset_left = -28.000002
+offset_top = -23.0
+offset_right = 29.999998
+offset_bottom = -13.0
+color = Color(0.066105336, 0, 0.44231093, 1)
+
+[node name="TextBox" type="Label" parent="." unique_id=1259622412]
+texture_filter = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -27.999998
+offset_top = -22.0
+offset_right = 1147.0
+offset_bottom = 183.0
+grow_horizontal = 2
+scale = Vector2(0.04928243, 0.04012278)
+theme_override_fonts/font = ExtResource("5_ta6b7")
+theme_override_font_sizes/font_size = 100
+text = "Choose A Stat
+To Sacrifice"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SpeedButton" type="TextureButton" parent="." unique_id=148043645]
+texture_filter = 1
+offset_left = -28.00001
+offset_top = 2.9999998
+offset_right = 211.99998
+offset_bottom = 195.0
+scale = Vector2(0.05, 0.05)
+texture_normal = ExtResource("2_gfkqu")
+texture_hover = ExtResource("3_240wf")
+stretch_mode = 4
+script = ExtResource("4_240wf")
+
+[node name="TextBox" type="Label" parent="SpeedButton" unique_id=524753991]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 3.0040741e-05
+offset_right = 11.0000305
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("5_ta6b7")
+theme_override_font_sizes/font_size = 30
+text = "Speed"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HealthButton" type="TextureButton" parent="." unique_id=749326692]
+texture_filter = 1
+offset_left = -28.00001
+offset_top = -13.000005
+offset_right = 211.99998
+offset_bottom = 179.0
+scale = Vector2(0.05, 0.05)
+texture_normal = ExtResource("2_gfkqu")
+texture_hover = ExtResource("3_240wf")
+stretch_mode = 4
+script = ExtResource("4_240wf")
+buttonType = 1
+
+[node name="TextBox" type="Label" parent="HealthButton" unique_id=1231683469]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 3.0040741e-05
+offset_right = 11.0000305
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("5_ta6b7")
+theme_override_font_sizes/font_size = 30
+text = "Health"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DamageButton" type="TextureButton" parent="." unique_id=2038323928]
+texture_filter = 1
+offset_left = 15.999987
+offset_top = -13.000005
+offset_right = 255.99998
+offset_bottom = 179.0
+scale = Vector2(0.05, 0.05)
+texture_normal = ExtResource("2_gfkqu")
+texture_hover = ExtResource("3_240wf")
+stretch_mode = 4
+script = ExtResource("4_240wf")
+buttonType = 2
+
+[node name="TextBox" type="Label" parent="DamageButton" unique_id=1778209751]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 3.0040741e-05
+offset_right = 11.0000305
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("5_ta6b7")
+theme_override_font_sizes/font_size = 30
+text = "Damage"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BulletsButton" type="TextureButton" parent="." unique_id=1608856792]
+texture_filter = 1
+offset_left = 15.999999
+offset_top = 3.0
+offset_right = 256.0
+offset_bottom = 195.0
+scale = Vector2(0.05, 0.05)
+texture_normal = ExtResource("2_gfkqu")
+texture_hover = ExtResource("3_240wf")
+stretch_mode = 4
+script = ExtResource("4_240wf")
+buttonType = 3
+
+[node name="TextBox" type="Label" parent="BulletsButton" unique_id=151126267]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 3.0040741e-05
+offset_right = 11.0000305
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("5_ta6b7")
+theme_override_font_sizes/font_size = 30
+text = "Bullets"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="SpeedButton" to="SpeedButton" method="_on_button_pressed"]
+[connection signal="pressed" from="HealthButton" to="HealthButton" method="_on_button_pressed"]
+[connection signal="pressed" from="DamageButton" to="DamageButton" method="_on_button_pressed"]
+[connection signal="pressed" from="BulletsButton" to="BulletsButton" method="_on_button_pressed"]

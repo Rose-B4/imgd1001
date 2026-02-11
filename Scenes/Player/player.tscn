@@ -1,58 +1,116 @@
-[gd_scene load_steps=8 format=3 uid="uid://c1sx7bic4uhdj"]
+[gd_scene format=3 uid="uid://c1sx7bic4uhdj"]
 
-[ext_resource type="Script" uid="uid://yh2ao5or56lq" path="res://Scripts/Player/player.gd" id="1_6t5aa"]
-[ext_resource type="PackedScene" uid="uid://pbmyh1qru7p" path="res://Scenes/Player/happy_boo.tscn" id="2_vgqql"]
-[ext_resource type="PackedScene" uid="uid://du5i8r7jdycua" path="res://Scenes/Player/Gun/gun.tscn" id="3_fkybt"]
+[ext_resource type="Script" uid="uid://chp1i1t6i8v15" path="res://Scripts/Player/player.gd" id="1_ohjlr"]
+[ext_resource type="PackedScene" uid="uid://bl301k3ivp44q" path="res://Scenes/UI/hud.tscn" id="2_mtuoh"]
+[ext_resource type="Texture2D" uid="uid://dkdu36ttufr2v" path="res://Art/Levels/imgd1001player.png" id="2_ohjlr"]
+[ext_resource type="PackedScene" uid="uid://kb88xh2150u5" path="res://Scenes/Player/weapon.tscn" id="3_mf632"]
 
-[sub_resource type="CircleShape2D" id="CircleShape2D_i3pqv"]
-radius = 7.017834
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ohjlr"]
+radius = 8.0
+height = 32.0
 
-[sub_resource type="CircleShape2D" id="CircleShape2D_hqtel"]
-radius = 34.0147
+[sub_resource type="AtlasTexture" id="AtlasTexture_mf632"]
+atlas = ExtResource("2_ohjlr")
+region = Rect2(0, 0, 32, 32)
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_i3pqv"]
-bg_color = Color(0.68488646, 0.6023196, 0, 1)
-corner_radius_top_left = 5
-corner_radius_top_right = 5
-corner_radius_bottom_right = 5
-corner_radius_bottom_left = 5
+[sub_resource type="AtlasTexture" id="AtlasTexture_tio2h"]
+atlas = ExtResource("2_ohjlr")
+region = Rect2(32, 0, 32, 32)
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hqtel"]
-bg_color = Color(1, 0.25761467, 0.6304658, 1)
-corner_radius_top_left = 5
-corner_radius_top_right = 5
-corner_radius_bottom_right = 5
-corner_radius_bottom_left = 5
+[sub_resource type="AtlasTexture" id="AtlasTexture_m4q71"]
+atlas = ExtResource("2_ohjlr")
+region = Rect2(0, 32, 32, 32)
 
-[node name="Player" type="CharacterBody2D"]
-script = ExtResource("1_6t5aa")
+[sub_resource type="AtlasTexture" id="AtlasTexture_xlukk"]
+atlas = ExtResource("2_ohjlr")
+region = Rect2(32, 32, 32, 32)
 
-[node name="HappyBoo" parent="." instance=ExtResource("2_vgqql")]
+[sub_resource type="AtlasTexture" id="AtlasTexture_a3dd7"]
+atlas = ExtResource("2_ohjlr")
+region = Rect2(0, 64, 32, 32)
 
-[node name="Collider" type="CollisionShape2D" parent="."]
-position = Vector2(1, -18)
-scale = Vector2(4, 4)
-shape = SubResource("CircleShape2D_i3pqv")
+[sub_resource type="AtlasTexture" id="AtlasTexture_vurkk"]
+atlas = ExtResource("2_ohjlr")
+region = Rect2(32, 64, 32, 32)
 
-[node name="Gun" parent="." instance=ExtResource("3_fkybt")]
-position = Vector2(0, -47)
+[sub_resource type="SpriteFrames" id="SpriteFrames_n5ynl"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mf632")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tio2h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m4q71")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xlukk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a3dd7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vurkk")
+}],
+"loop": true,
+"name": &"walk_animation",
+"speed": 10.0
+}]
 
-[node name="Hitbox" type="Area2D" parent="."]
-collision_layer = 0
-collision_mask = 2
+[node name="RealPlayer" type="CharacterBody2D" unique_id=608566511]
+scale = Vector2(0.9, 0.9)
+script = ExtResource("1_ohjlr")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox"]
-position = Vector2(1, -18)
-shape = SubResource("CircleShape2D_hqtel")
+[node name="PlayerHitbox" type="CollisionShape2D" parent="." unique_id=1469654822]
+shape = SubResource("CapsuleShape2D_ohjlr")
 
-[node name="ProgressBar" type="ProgressBar" parent="."]
-offset_left = -155.0
-offset_top = -159.0
-offset_right = 157.0
-offset_bottom = -132.0
-theme_override_styles/background = SubResource("StyleBoxFlat_i3pqv")
-theme_override_styles/fill = SubResource("StyleBoxFlat_hqtel")
-value = 76.9
-show_percentage = false
+[node name="Camera2D" type="Camera2D" parent="." unique_id=650726712]
+zoom = Vector2(5, 5)
 
-[node name="Camera2D" type="Camera2D" parent="."]
+[node name="Hud" parent="Camera2D" unique_id=1359789668 instance=ExtResource("2_mtuoh")]
+z_index = 100
+texture_filter = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_bottom = 0.0
+offset_left = 212.575
+offset_top = -121.03
+offset_right = 212.575
+offset_bottom = -121.03
+grow_horizontal = 0
+grow_vertical = 1
+scale = Vector2(0.465, 0.465)
+
+[node name="ColorRect2" type="ColorRect" parent="Camera2D/Hud" unique_id=1077625155]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -926.54224
+offset_top = 2.2150574
+offset_right = -797.54224
+offset_bottom = 100.21506
+grow_horizontal = 0
+color = Color(0, 0, 0, 1)
+
+[node name="Controls2" type="Label" parent="Camera2D/Hud" unique_id=1818483933]
+layout_mode = 0
+offset_left = -913.54236
+offset_top = 2.2150383
+offset_right = -797.54236
+offset_bottom = 103.21504
+text = "Controls:
+WASD - Move
+LMB - Shoot
+E - Interact"
+
+[node name="PlayerSprite" type="AnimatedSprite2D" parent="." unique_id=424559763]
+texture_filter = 1
+sprite_frames = SubResource("SpriteFrames_n5ynl")
+animation = &"walk_animation"
+frame_progress = 0.51000065
+
+[node name="Realweapon" parent="." unique_id=225805631 instance=ExtResource("3_mf632")]
+position = Vector2(7, 3)

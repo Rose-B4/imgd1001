@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://dnelr7g3e0fwn"]
+
+[ext_resource type="Script" uid="uid://blt7erg8kpi0b" path="res://Scripts/LevelObjects/Key.gd" id="1_tmkij"]
+[ext_resource type="Texture2D" uid="uid://hyb7or46pmor" path="res://Art/LevelObjects/imgd-key.png" id="2_tmkij"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tmkij"]
+
+[node name="Key" type="Area2D" unique_id=1110280370]
+collision_layer = 0
+collision_mask = 3
+script = ExtResource("1_tmkij")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1316072829]
+texture_filter = 1
+scale = Vector2(0.02, 0.02)
+texture = ExtResource("2_tmkij")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=783139461]
+shape = SubResource("RectangleShape2D_tmkij")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

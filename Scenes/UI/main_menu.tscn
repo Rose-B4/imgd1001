@@ -31,7 +31,7 @@ offset_right = 1074.0
 offset_bottom = 251.0
 texture_normal = ExtResource("2_4fgt5")
 texture_hover = ExtResource("3_j4kqa")
-sceneLink = "uid://dwh1xqtrcccpw"
+sceneLink = "uid://cvte4lvwdj815"
 pressedSound = "uid://b7tbmbkf7w1lr"
 
 [node name="TextBox" parent="Control/Play" index="0" unique_id=524753991]
