@@ -23,5 +23,5 @@ func _physics_process(_delta: float) -> void:
 		# play locked animation
 		# play locked sound
 		return
-	print("interacted with unlocked door")
+	GM.Player.tactical_zoom()
 	# instantate sacrifice menu
