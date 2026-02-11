@@ -1,4 +1,4 @@
-extends "res://scripts/UI/SceneLoadButton.gd"
+extends "res://Scripts/UI/SceneLoadButton.gd"
 
 enum sacrificeType{SPEED, HEALTH, DAMAGE, ATTACK}
 @export var buttonType:sacrificeType = sacrificeType.SPEED
