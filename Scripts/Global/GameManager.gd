@@ -10,7 +10,7 @@ var BulletSpeedMod: float = 1.0
 var SacrificePercent: float = 2
 
 # GAME SCENES
-var GameScene1 = "uid://dwh1xqtrcccpw"
+var GameScene1 = "uid://cvte4lvwdj815"
 
 # GAME OBJECTS
 var Player : PlayerController

@@ -28,9 +28,9 @@ grow_vertical = 2
 theme_override_font_sizes/normal_font_size = 65
 bbcode_enabled = true
 text = "[font_size=120]Credits:[/font_size]
-Gianna - Artist, Producer
+Gianna - Character Artist
 Rose - Audio Designer, Programmer
-Jackson - Programmer, Assistant Artist
+Jackson - Programmer, Environment Artist
 
 [font_size=120]Special Thanks:[/font_size]
 Professor Duplessis
@@ -39,7 +39,14 @@ Bashar Alqassar
 [font_size=120]Software Used:[/font_size]
 Godot
 Piskel
-Reaper"
+Reaper
+Native Instruments: Kontakt 8
+Dream Vortex Studio: DVS Guitar
+
+
+
+
+"
 horizontal_alignment = 1
 
 [node name="Back" parent="Control" unique_id=148043645 instance=ExtResource("2_eg3jt")]
