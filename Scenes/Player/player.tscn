@@ -76,6 +76,5 @@ animation = &"walk_animation"
 frame_progress = 0.51000065
 
 [node name="Realweapon" parent="." unique_id=225805631 instance=ExtResource("3_mf632")]
-position = Vector2(7, 3)
 
 [node name="Hud" parent="." unique_id=161797737 instance=ExtResource("2_mtuoh")]
