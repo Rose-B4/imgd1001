@@ -44,6 +44,7 @@ func take_damage(damage_taken: float):
 	
 	invincible = true
 	currentHealth -= damage_taken
+	GM.PlaySound("uid://cc6d7wsgujlsi")
 	await get_tree().create_timer(1.0).timeout
 	invincible = false
 		
