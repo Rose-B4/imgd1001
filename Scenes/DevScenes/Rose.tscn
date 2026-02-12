@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://cobmtu8amprtm" path="res://Art/Levels/tilesheetV2.png" id="2_5op58"]
 [ext_resource type="PackedScene" uid="uid://cqo74a1nqs0dq" path="res://Scenes/LevelObjects/exitDoor.tscn" id="4_ofdmx"]
 [ext_resource type="PackedScene" uid="uid://b30d05rxy4qll" path="res://Scenes/Enemies/KeepDistance_Shoot.tscn" id="5_5gwrs"]
-[ext_resource type="PackedScene" uid="uid://c1sx7bic4uhdj" path="res://Scenes/Player/player.tscn" id="5_ofdmx"]
+[ext_resource type="PackedScene" uid="uid://cfo4h4cl20km4" path="res://Scenes/Player/player.tscn" id="5_ofdmx"]
 [ext_resource type="PackedScene" uid="uid://cfapkonrvnur6" path="res://Scenes/Enemies/TrackPlayer_NoAttack.tscn" id="6_5gwrs"]
 [ext_resource type="AudioStream" uid="uid://cmbtr8la6xwd7" path="res://Audio/Music/battleTheme0.ogg" id="7_hcbb8"]
 

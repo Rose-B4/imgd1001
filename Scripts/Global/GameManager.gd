@@ -10,7 +10,7 @@ var BulletSpeedMod: float = 1.0
 var SacrificePercent: float = 2
 
 # GAME SCENES
-var GameScene1 = "uid://cvte4lvwdj815"
+var GameScene1 = "uid://cvte4lvwdj815" # rose dev scene
 
 # GAME OBJECTS
 var Player : PlayerController
@@ -19,7 +19,7 @@ var Enemies : Array[Enemy] = []
 var ExitDoor : Door
 
 func _ready() -> void:
-	var reticleScene = preload("uid://coc7hs1qlq1oc")
+	var reticleScene = preload("uid://coc7hs1qlq1oc") #res/Scenes/Player/Reticle.tscn
 	Reticle = reticleScene.instantiate()
 	add_child(Reticle)
 
