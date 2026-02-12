@@ -28,7 +28,6 @@ func _ready() -> void:
 func RemoveEnemy(enemy : Enemy) -> bool:
 	Enemies.remove_at(Enemies.find(enemy))
 	if(Enemies.size() == 0):
-		print("Room Clear!")
 		const KEY_SCENE = preload("uid://dnelr7g3e0fwn")
 		var key : Node2D = KEY_SCENE.instantiate()
 		add_child(key)
