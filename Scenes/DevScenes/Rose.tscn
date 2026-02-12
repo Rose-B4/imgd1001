@@ -6,7 +6,6 @@
 [ext_resource type="PackedScene" uid="uid://b30d05rxy4qll" path="res://Scenes/Enemies/KeepDistance_Shoot.tscn" id="5_5gwrs"]
 [ext_resource type="PackedScene" uid="uid://cfo4h4cl20km4" path="res://Scenes/Player/player.tscn" id="5_ofdmx"]
 [ext_resource type="PackedScene" uid="uid://cfapkonrvnur6" path="res://Scenes/Enemies/TrackPlayer_NoAttack.tscn" id="6_5gwrs"]
-[ext_resource type="AudioStream" uid="uid://cmbtr8la6xwd7" path="res://Audio/Music/battleTheme0.ogg" id="7_hcbb8"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_j4q0k"]
 texture = ExtResource("2_5op58")
@@ -130,16 +129,6 @@ tile_set = SubResource("TileSet_115q1")
 
 [node name="ExitDoor" parent="." unique_id=548049663 instance=ExtResource("4_ofdmx")]
 position = Vector2(1128, 536)
-
-[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=2137351869]
-position = Vector2(1009, 591)
-stream = ExtResource("7_hcbb8")
-volume_db = 6.0
-autoplay = true
-max_distance = 4096.0
-attenuation = 0.0
-playback_type = 1
-parameters/looping = true
 
 [node name="KeepDistance_Shoot" parent="." unique_id=1656880378 instance=ExtResource("5_5gwrs")]
 position = Vector2(998, 652)

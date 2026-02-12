@@ -6,14 +6,15 @@ var musicLayers : Array[MusicTrack] = []
 @export var fadeSpeed : float = 10
 
 func _ready() -> void:
-	for child in get_children():
-		if(child is MusicTrack):
-			musicLayers.append(child)
-	updateNumLayers(audibleLayers)
+	for child in get_children(): # get all children
+		if(child is MusicTrack): # check if the child is an audio emitter
+			musicLayers.append(child) # store the child to a list
+			musicLayers[0].volume_db = -80 # mute the track
+	updateNumLayers(audibleLayers) # set the volume of all of the children to the default state
 
 func updateNumLayers(numLayers : int):
-	if(numLayers > musicLayers.size()):
-		printerr("Failed to update audio layers, too many layers requested. Max layers: "+str(musicLayers.size()) +" Requested: "+str(numLayers))
+	if(numLayers > musicLayers.size() || numLayers < 0):
+		printerr("Failed to update audio layers. Max layers: "+str(musicLayers.size()) +" Requested: "+str(numLayers))
 		return
 	for i in range(0,numLayers):
 		musicLayers[i].setVolume(0)

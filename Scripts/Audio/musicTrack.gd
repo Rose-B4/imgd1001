@@ -10,4 +10,4 @@ func setVolume(targetDB : float):
 		return
 	while(volume_db != targetDB):
 		volume_db = move_toward(volume_db, targetDB, parent.fadeSpeed)
-		await get_tree().create_timer(0.1).timeout
+		await get_tree().create_timer(0.05).timeout
