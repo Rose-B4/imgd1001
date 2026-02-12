@@ -2,17 +2,10 @@
 
 [ext_resource type="Script" uid="uid://ctinaj8amj5vc" path="res://Scripts/UI/hud.gd" id="1_sprlj"]
 
-[node name="Hud" type="Control" unique_id=1359789668]
-layout_mode = 3
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
+[node name="Hud" type="CanvasLayer" unique_id=161797737]
 script = ExtResource("1_sprlj")
 
-[node name="ColorRect" type="ColorRect" parent="." unique_id=169649453]
-layout_mode = 1
+[node name="StatContainer" type="ColorRect" parent="." unique_id=169649453]
 anchors_preset = 1
 anchor_left = 1.0
 anchor_right = 1.0
@@ -21,17 +14,17 @@ offset_bottom = 98.0
 grow_horizontal = 0
 color = Color(0, 0, 0, 1)
 
-[node name="MoveSpeed" type="Label" parent="." unique_id=1440162225]
+[node name="MoveSpeed" type="Label" parent="StatContainer" unique_id=1440162225]
 layout_mode = 1
 anchors_preset = 1
 anchor_left = 1.0
 anchor_right = 1.0
-offset_left = -40.0
+offset_left = -121.0
 offset_bottom = 23.0
 grow_horizontal = 0
 text = "MoveSpeed: 0.0"
 
-[node name="Damage" type="Label" parent="." unique_id=1399383579]
+[node name="Damage" type="Label" parent="StatContainer" unique_id=1399383579]
 layout_mode = 1
 anchors_preset = 1
 anchor_left = 1.0
@@ -42,7 +35,7 @@ offset_bottom = 46.0
 grow_horizontal = 0
 text = "Damage: 0.0"
 
-[node name="BulletSpeed" type="Label" parent="." unique_id=211640340]
+[node name="BulletSpeed" type="Label" parent="StatContainer" unique_id=211640340]
 layout_mode = 1
 anchors_preset = 1
 anchor_left = 1.0
@@ -53,13 +46,13 @@ offset_bottom = 72.0
 grow_horizontal = 0
 text = "BulletSpeed: 0.0"
 
-[node name="MaxHealth" type="Label" parent="." unique_id=1392648519]
+[node name="MaxHealth" type="Label" parent="StatContainer" unique_id=1392648519]
 layout_mode = 1
 anchors_preset = 1
 anchor_left = 1.0
 anchor_right = 1.0
 offset_left = -116.0
-offset_top = 75.0
-offset_bottom = 98.0
+offset_top = 76.0
+offset_bottom = 99.0
 grow_horizontal = 0
 text = "MaxHealth: 0.0"

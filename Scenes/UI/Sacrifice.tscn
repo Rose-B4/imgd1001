@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://b4qtie1cctbf1"]
 
-[ext_resource type="Script" uid="uid://cvifquybhbaxi" path="res://Scripts/UI/sacrifice.gd" id="1_gfkqu"]
+[ext_resource type="Script" uid="uid://cvifquybhbaxi" path="res://scripts/UI/sacrifice.gd" id="1_gfkqu"]
 [ext_resource type="Texture2D" uid="uid://b2kierv8slwp1" path="res://Art/UI/NormalButtonUnselected.png" id="2_gfkqu"]
 [ext_resource type="Texture2D" uid="uid://bwuicby07mkoi" path="res://Art/UI/NormalButtonSelected.png" id="3_240wf"]
-[ext_resource type="Script" uid="uid://drrftmhn2k74s" path="res://Scripts/UI/sacrificeButton.gd" id="4_240wf"]
+[ext_resource type="Script" uid="uid://drrftmhn2k74s" path="res://scripts/UI/sacrificeButton.gd" id="4_240wf"]
 [ext_resource type="FontFile" uid="uid://c4jxb57ig3hx1" path="res://PixelOperator8-Bold.ttf" id="5_ta6b7"]
 
 [node name="Sacrifice" type="Node2D" unique_id=707226593]

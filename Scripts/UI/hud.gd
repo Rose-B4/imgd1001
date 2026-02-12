@@ -1,10 +1,10 @@
-extends Control
+extends CanvasLayer
 
 
 
 
 func _physics_process(delta: float) -> void:
-	$MoveSpeed.text = "MoveSpeed:" + str(GM.PlayerSpeedMod)
-	$Damage.text = "Damage:" + str(GM.PlayerDamageMod)
-	$BulletSpeed.text = "BulletSpeed:" + str(GM.BulletSpeedMod)
-	$MaxHealth.text = "MaxHealth:" + str(GM.PlayerHealthMod)
+	$StatContainer/MoveSpeed.text = "MoveSpeed:" + str(GM.PlayerSpeedMod)
+	$StatContainer/Damage.text = "Damage:" + str(GM.PlayerDamageMod)
+	$StatContainer/BulletSpeed.text = "BulletSpeed:" + str(GM.BulletSpeedMod)
+	$StatContainer/MaxHealth.text = "MaxHealth:" + str(GM.PlayerHealthMod)
