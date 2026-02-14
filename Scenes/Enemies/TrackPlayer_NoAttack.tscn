@@ -15,6 +15,7 @@ collision_layer = 2
 collision_mask = 3
 input_pickable = true
 script = ExtResource("1_qspba")
+contactDamage = 5.0
 
 [node name="SolidCollider" type="CollisionShape2D" parent="." unique_id=666651556]
 shape = SubResource("RectangleShape2D_wv7yy")
@@ -40,3 +41,4 @@ collision_mask = 3
 shape = SubResource("RectangleShape2D_qspba")
 
 [connection signal="body_entered" from="ContactDamageHitbox" to="." method="_on_contact_damage_hitbox_entered"]
+[connection signal="body_exited" from="ContactDamageHitbox" to="." method="_on_contact_damage_hitbox_exited"]
