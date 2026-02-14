@@ -2,8 +2,9 @@
 
 [ext_resource type="Script" uid="uid://dox6jhv1bqtvi" path="res://Scripts/Enemies/Enemy.gd" id="1_ijyh8"]
 [ext_resource type="Texture2D" uid="uid://pmkij3cfg6yj" path="res://Art/PlaceHolder/placeholder.png" id="2_k1o7h"]
-[ext_resource type="Script" uid="uid://dwd5ryr4taluv" path="res://Scripts/Enemies/Movement/KeepDistance.gd" id="3_rdjrt"]
-[ext_resource type="Script" uid="uid://dcwy3dflesuut" path="res://Scripts/Enemies/Attacks/ShootAtPlayer.gd" id="4_u2k6b"]
+[ext_resource type="Script" uid="uid://dwd5ryr4taluv" path="res://Scripts/Enemies/Movement/eMovement_KeepDistance.gd" id="3_rdjrt"]
+[ext_resource type="Script" uid="uid://dcwy3dflesuut" path="res://Scripts/Enemies/Attacks/eAttack_ShootAtPlayer.gd" id="4_u2k6b"]
+
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wv7yy"]
 

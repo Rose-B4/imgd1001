@@ -59,7 +59,7 @@ animations = [{
 "speed": 10.0
 }]
 
-[node name="RealPlayer" type="CharacterBody2D" unique_id=608566511]
+[node name="Player" type="CharacterBody2D" unique_id=608566511]
 scale = Vector2(0.9, 0.9)
 script = ExtResource("1_ohjlr")
 

@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://dox6jhv1bqtvi" path="res://Scripts/Enemies/Enemy.gd" id="1_qspba"]
 [ext_resource type="Texture2D" uid="uid://pmkij3cfg6yj" path="res://Art/PlaceHolder/placeholder.png" id="2_t2khi"]
-[ext_resource type="Script" uid="uid://co2u0v41gp2w3" path="res://Scripts/Enemies/Movement/WalkTowardsPlayer.gd" id="3_ggvb7"]
+[ext_resource type="Script" uid="uid://co2u0v41gp2w3" path="res://Scripts/Enemies/Movement/eMovement_WalkTowardsPlayer.gd" id="3_ggvb7"]
 [ext_resource type="Script" uid="uid://br2by5nate77j" path="res://Scripts/Enemies/EnemyAttack.gd" id="4_6x03r"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wv7yy"]
