@@ -5,12 +5,13 @@
 [ext_resource type="Script" uid="uid://dgwvjk2n3ppbi" path="res://Scripts/Enemies/Movement/eMovement_NoMovement.gd" id="3_b1s5r"]
 [ext_resource type="Script" uid="uid://cx6mv60v2fmet" path="res://Scripts/Enemies/Attacks/BossAttackSelector.gd" id="3_h5ksp"]
 [ext_resource type="Script" uid="uid://bdmyfmp0bip6j" path="res://Scripts/Enemies/Attacks/bAttack_ShootAtPlayer.gd" id="4_26idx"]
-[ext_resource type="Script" uid="uid://ckuy48k6t0qej" path="res://Scripts/Enemies/Attacks/bAttack_Taunt.gd" id="5_ycikm"]
+[ext_resource type="Script" uid="uid://wexppel7enkc" path="res://Scripts/Enemies/Attacks/bAttack_DrumSlam.gd" id="5_ycikm"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_l82wv"]
 
 [node name="Boss" type="CharacterBody2D" unique_id=1483192719]
 script = ExtResource("1_26idx")
+maxHealth = 10.0
 metadata/_custom_type_script = "uid://dox6jhv1bqtvi"
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=667392413]
@@ -24,12 +25,15 @@ shape = SubResource("RectangleShape2D_l82wv")
 unique_name_in_owner = true
 script = ExtResource("3_h5ksp")
 
-[node name="Attack0" type="Node2D" parent="Attack" unique_id=1347805747]
-script = ExtResource("4_26idx")
-projectileUID = "uid://bualjj1tveisk"
-
 [node name="Attack1" type="Node2D" parent="Attack" unique_id=134118710]
 script = ExtResource("5_ycikm")
+numSlams = 6
+weight = 10
 
 [node name="Movement" type="Node2D" parent="." unique_id=746351381]
 script = ExtResource("3_b1s5r")
+
+[node name="Attack0" type="Node2D" parent="." unique_id=1347805747]
+script = ExtResource("4_26idx")
+projectileUID = "uid://bualjj1tveisk"
+weight = 2
