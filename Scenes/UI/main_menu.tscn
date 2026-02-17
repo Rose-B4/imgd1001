@@ -18,59 +18,111 @@ layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_right = 1920.0
-offset_bottom = 1080.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="Play" parent="Control" unique_id=148043645 instance=ExtResource("5_lrjdf")]
-layout_mode = 0
-offset_left = 834.0
-offset_top = 59.0
-offset_right = 1074.0
-offset_bottom = 251.0
+[node name="Title" type="Label" parent="Control" unique_id=1949011953]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -881.5
+offset_top = 135.0
+offset_right = 881.5
+offset_bottom = 236.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(1, 0, 1, 1)
+theme_override_fonts/font = ExtResource("4_anmaw")
+theme_override_font_sizes/font_size = 100
+text = "Beatdown Breakdown"
+
+[node name="Background" type="Sprite2D" parent="Control" unique_id=1613633088]
+z_index = -10
+position = Vector2(960.00006, 539.99994)
+scale = Vector2(15, 10.548)
+texture = ExtResource("7_k33u3")
+
+[node name="Buttons" type="Control" parent="Control" unique_id=1290832556]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -443.875
+offset_top = -111.625
+offset_right = 443.875
+offset_bottom = 367.625
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Play" parent="Control/Buttons" unique_id=148043645 instance=ExtResource("5_lrjdf")]
+layout_mode = 1
+anchors_preset = 5
+anchor_top = 0.0
+anchor_bottom = 0.0
+offset_left = -180.00003
+offset_top = -24.74997
+offset_right = 60.0
+offset_bottom = 167.25003
+grow_vertical = 1
+scale = Vector2(1.5, 1.5)
 texture_normal = ExtResource("2_4fgt5")
 texture_hover = ExtResource("3_j4kqa")
 sceneLink = "uid://cvte4lvwdj815"
 pressedSound = "uid://b7tbmbkf7w1lr"
 hideCursorOnPress = true
 
-[node name="TextBox" parent="Control/Play" index="0" unique_id=524753991]
+[node name="TextBox" parent="Control/Buttons/Play" index="0" unique_id=524753991]
 text = "Play"
 
-[node name="Credits" parent="Control" unique_id=1203754329 instance=ExtResource("5_lrjdf")]
-layout_mode = 0
-offset_left = 837.0
-offset_top = 292.0
-offset_right = 1077.0
-offset_bottom = 484.0
-sceneLink = "uid://dbd85fcutlkim"
-
-[node name="TextBox" parent="Control/Credits" index="0" unique_id=524753991]
-text = "Credits"
-
-[node name="Version" parent="Control" unique_id=222593659 instance=ExtResource("5_lrjdf")]
-layout_mode = 0
-offset_left = 833.0
-offset_top = 544.0
-offset_right = 1073.0
-offset_bottom = 736.0
+[node name="Version" parent="Control/Buttons" unique_id=222593659 instance=ExtResource("5_lrjdf")]
+layout_mode = 1
+anchors_preset = 7
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -192.0
+offset_bottom = 0.0
+grow_vertical = 0
 sceneLink = "uid://k6ymoihod1g3"
 
-[node name="TextBox" parent="Control/Version" index="0" unique_id=524753991]
+[node name="TextBox" parent="Control/Buttons/Version" index="0" unique_id=524753991]
 text = "Version"
 
-[node name="Quit" type="TextureButton" parent="Control" unique_id=1214246378]
-layout_mode = 0
-offset_left = 840.0
-offset_top = 800.0
-offset_right = 1080.0
-offset_bottom = 992.0
+[node name="Credits" parent="Control/Buttons" unique_id=1203754329 instance=ExtResource("5_lrjdf")]
+layout_mode = 1
+anchors_preset = 2
+anchor_left = 0.0
+anchor_top = 1.0
+anchor_right = 0.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = -192.0
+offset_right = 240.0
+offset_bottom = 0.0
+grow_horizontal = 1
+grow_vertical = 0
+sceneLink = "uid://dbd85fcutlkim"
+
+[node name="TextBox" parent="Control/Buttons/Credits" index="0" unique_id=524753991]
+text = "Credits"
+
+[node name="Quit" type="TextureButton" parent="Control/Buttons" unique_id=1214246378]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -240.0
+offset_top = -192.0
+grow_horizontal = 0
+grow_vertical = 0
 texture_normal = ExtResource("5_ftsii")
 texture_hover = ExtResource("6_lg1h6")
 stretch_mode = 4
 
-[node name="Quit Label" type="Label" parent="Control/Quit" unique_id=16311625]
+[node name="Quit Label" type="Label" parent="Control/Buttons/Quit" unique_id=16311625]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -83,14 +135,8 @@ text = "Quit"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Background" type="Sprite2D" parent="Control" unique_id=1613633088]
-z_index = -10
-position = Vector2(960.00006, 539.99994)
-scale = Vector2(15, 10.548)
-texture = ExtResource("7_k33u3")
+[connection signal="pressed" from="Control/Buttons/Quit" to="." method="_on_quit_pressed"]
 
-[connection signal="pressed" from="Control/Quit" to="." method="_on_quit_pressed"]
-
-[editable path="Control/Play"]
-[editable path="Control/Credits"]
-[editable path="Control/Version"]
+[editable path="Control/Buttons/Play"]
+[editable path="Control/Buttons/Version"]
+[editable path="Control/Buttons/Credits"]
