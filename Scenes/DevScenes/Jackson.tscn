@@ -1,9 +1,10 @@
 [gd_scene format=4 uid="uid://dwh1xqtrcccpw"]
 
 [ext_resource type="Texture2D" uid="uid://cuitdqfrm1jv7" path="res://Art/Levels/tilesheetV3.png" id="1_qfuys"]
-[ext_resource type="PackedScene" uid="uid://c1sx7bic4uhdj" path="res://Scenes/Player/player.tscn" id="2_shgkq"]
+[ext_resource type="PackedScene" uid="uid://cfo4h4cl20km4" path="res://Scenes/Player/player.tscn" id="2_shgkq"]
 [ext_resource type="PackedScene" uid="uid://b30d05rxy4qll" path="res://Scenes/Enemies/KeepDistance_Shoot.tscn" id="3_shgkq"]
 [ext_resource type="PackedScene" uid="uid://cfapkonrvnur6" path="res://Scenes/Enemies/TrackPlayer_NoAttack.tscn" id="4_ujyaq"]
+[ext_resource type="PackedScene" uid="uid://cqo74a1nqs0dq" path="res://Scenes/LevelObjects/exitDoor.tscn" id="5_62dib"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_62dib"]
 texture = ExtResource("1_qfuys")
@@ -132,6 +133,9 @@ position = Vector2(1047, 676)
 
 [node name="Movement" parent="TrackPlayer_NoAttack" index="2" unique_id=1677228728]
 moveSpeed = 5000.0
+
+[node name="ExitDoor" parent="." unique_id=548049663 instance=ExtResource("5_62dib")]
+position = Vector2(944, 336)
 
 [editable path="RealPlayer"]
 [editable path="Enemy"]
