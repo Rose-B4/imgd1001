@@ -9,7 +9,6 @@ func _ready() -> void:
 	for child in get_children(): # get all children
 		if(child is MusicTrack): # check if the child is an audio emitter
 			musicLayers.append(child) # store the child to a list
-			musicLayers[0].volume_db = -80 # mute the track
 	updateNumLayers(audibleLayers) # set the volume of all of the children to the default state
 
 func updateNumLayers(numLayers : int):

@@ -22,6 +22,13 @@ func _on_pressed():
 	# attackSpeed
 	if buttonType == sacrificeType.ATTACK:
 		GM.BulletSpeedMod /= GM.SacrificePercent
-	get_parent().queue_free()
+	
 	GM.CurrentLevelIndex += 1
+	
+	######### TEMPORARY UNTIL LAYERING LOGIC IS FINAL ##########
+	MUSIC_PLAYER.updateNumLayers(GM.CurrentLevelIndex + 1)
+	#############################################################
+	
+	print(str(GM.CurrentLevelIndex))
 	_on_button_pressed()
+	get_parent().queue_free()

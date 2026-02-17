@@ -9,7 +9,7 @@
 [ext_resource type="Texture2D" uid="uid://bwuicby07mkoi" path="res://Art/UI/NormalButtonSelected.png" id="6_lg1h6"]
 [ext_resource type="Texture2D" uid="uid://oh1i47lo487q" path="res://Art/UI/titlebgimgd1001.png" id="7_k33u3"]
 
-[node name="MainMenu" type="Node2D" unique_id=2053638648]
+[node name="MainMenu" type="CanvasLayer" unique_id=155727116]
 script = ExtResource("1_neey8")
 
 [node name="Control" type="Control" parent="." unique_id=190806013]

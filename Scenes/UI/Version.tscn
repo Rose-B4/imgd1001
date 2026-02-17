@@ -2,18 +2,23 @@
 
 [ext_resource type="PackedScene" uid="uid://sjgtwj4m1lk1" path="res://Scenes/UI/SceneLoadButton.tscn" id="2_8x6w5"]
 
-[node name="Version" type="Node2D" unique_id=1321494460]
+[node name="Version" type="CanvasLayer" unique_id=555177334]
 
 [node name="Control" type="Control" parent="." unique_id=131448496]
 layout_mode = 3
-anchors_preset = 0
-offset_right = 1920.0
-offset_bottom = 1080.0
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 
 [node name="ColorRect" type="ColorRect" parent="Control" unique_id=1070196864]
-layout_mode = 0
-offset_right = 1918.0
-offset_bottom = 1082.0
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 color = Color(0.23031491, 0.23031494, 0.23031494, 1)
 
 [node name="RichTextLabel" type="RichTextLabel" parent="Control" unique_id=534369119]

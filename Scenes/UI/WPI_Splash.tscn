@@ -3,17 +3,10 @@
 [ext_resource type="Script" uid="uid://d2n45s0no8b8w" path="res://Scripts/UI/WPISplash.gd" id="1_sleij"]
 [ext_resource type="Texture2D" uid="uid://d42ecm1wsag8" path="res://Art/UI/WPI_Inst_Second_FulClr.png" id="2_cpy57"]
 
-[node name="WpiSplash" type="Control" unique_id=826611398]
-layout_mode = 3
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
+[node name="WpiSplash" type="CanvasLayer" unique_id=1687191026]
 script = ExtResource("1_sleij")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1224845366]
-layout_mode = 0
 offset_right = 1920.0
 offset_bottom = 1080.0
 color = Color(0, 0, 0, 1)

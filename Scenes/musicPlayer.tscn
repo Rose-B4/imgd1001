@@ -12,7 +12,6 @@ script = ExtResource("1_lgn8y")
 
 [node name="drums" type="AudioStreamPlayer2D" parent="." unique_id=2070526387]
 stream = ExtResource("2_xmfyp")
-volume_db = -80.0
 autoplay = true
 parameters/looping = true
 script = ExtResource("2_mvlyi")

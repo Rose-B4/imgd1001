@@ -13,8 +13,11 @@ var PlayerMaxHealth : float = 100
 var SacrificePercent: float = 1.5
 
 # GAME SCENES
+
 var Levels : Array[String] = [
-	"uid://cvte4lvwdj815", # rose dev scene
+	"uid://butyanldedc1x", # level 0
+	"uid://h501y36mw5j8", # level 1
+	"uid://cusdou4rcl6t5", # level 2
 	"uid://3oqagkgp6vnx" # boss fight
 ]
 var CurrentLevelIndex : int = 0
