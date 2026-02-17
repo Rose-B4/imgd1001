@@ -32,7 +32,34 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_font_sizes/normal_font_size = 40
 bbcode_enabled = true
-text = "[font_size=100]Sprint 3:[/font_size]
+text = "[font_size=100]Sprint 4:[/font_size]
+- Updated level tileset
+- Added vertical mixing for music
+- Updated music
+- Added player damaged sound
+- Updated HUD
+    - Added UI sprites
+    - Replaced stat values with percentages
+    - Added health bar
+    - Updated controls text
+- Added enemy contact damage
+- Added boss
+    - Boss randomly selects from available attacks
+        - Same attack cannot be picked 3x in a row
+    - Added 3 attacks
+- Added door sprite
+- Updated reticle sprite
+    - Reticle sprite now spins
+- Updated sacrifice menu
+    - Rearanged elements
+    - Added UI art
+    - Updated text box
+- Added contact damage trap
+- Added 3 demo levels
+- Player can hold LMB to shoot
+- Reworked how attack speed sacrifice works
+
+[font_size=100]Sprint 3:[/font_size]
 - Created battle music
     - Layering not yet propperly implemented
 - Added new tile varients
@@ -94,5 +121,18 @@ sceneLink = "uid://dq2e1hsdajhr5"
 
 [node name="TextBox" parent="Control/SceneLoadButton" index="0" unique_id=524753991]
 text = "Back"
+
+[node name="Label" type="Label" parent="Control" unique_id=1108353141]
+layout_mode = 0
+offset_left = 1803.0
+offset_top = 942.0
+offset_right = 1882.0
+offset_bottom = 1074.0
+theme_override_font_sizes/font_size = 30
+text = "Scroll
+|
+V"
+horizontal_alignment = 1
+vertical_alignment = 2
 
 [editable path="Control/SceneLoadButton"]
