@@ -33,6 +33,7 @@ texture_normal = ExtResource("2_4fgt5")
 texture_hover = ExtResource("3_j4kqa")
 sceneLink = "uid://cvte4lvwdj815"
 pressedSound = "uid://b7tbmbkf7w1lr"
+hideCursorOnPress = true
 
 [node name="TextBox" parent="Control/Play" index="0" unique_id=524753991]
 text = "Play"

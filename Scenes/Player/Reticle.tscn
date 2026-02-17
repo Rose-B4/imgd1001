@@ -9,7 +9,7 @@ script = ExtResource("1_8wbq7")
 rotationSpeed = 100.0
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1446898622]
-z_index = 100
+z_index = 1000
 z_as_relative = false
 texture_filter = 1
 texture = ExtResource("2_8wbq7")

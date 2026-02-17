@@ -15,7 +15,7 @@ func _on_pressed():
 	if buttonType == sacrificeType.HEALTH:
 		GM.PlayerHealthMod /= GM.SacrificePercent
 		if(GM.PlayerCurrentHealth > (GM.PlayerMaxHealth * GM.PlayerHealthMod)):
-			GM.PlayerCurrentHealth = (GM.PlayerMaxHealth * GM.PlayerHealthMod)			
+			GM.PlayerCurrentHealth = (GM.PlayerMaxHealth * GM.PlayerHealthMod)
 	# damage
 	if buttonType == sacrificeType.DAMAGE:
 		GM.PlayerDamageMod /= GM.SacrificePercent
@@ -29,6 +29,7 @@ func _on_pressed():
 	MUSIC_PLAYER.updateNumLayers(GM.CurrentLevelIndex + 1)
 	#############################################################
 	
+	Input.set_mouse_mode(Input.MOUSE_MODE_HIDDEN)
 	print(str(GM.CurrentLevelIndex))
 	_on_button_pressed()
 	get_parent().queue_free()
