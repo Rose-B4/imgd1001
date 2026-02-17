@@ -35,7 +35,7 @@ bbcode_enabled = true
 text = "[font_size=120]Credits:[/font_size]
 Gianna - Character Artist
 Rose - Audio Designer, Programmer
-Jackson - Programmer, Environment Artist
+Jackson - Programmer, Environment/UI Artist
 
 [font_size=120]Special Thanks:[/font_size]
 Professor Duplessis
@@ -48,7 +48,6 @@ Reaper
 Native Instruments: Kontakt 8
 Dream Vortex Studio: DVS Guitar
 
-[font_size=120]Additional Code Used:[/font_size]
 
 
 
@@ -61,12 +60,15 @@ horizontal_alignment = 1
 layout_mode = 1
 anchors_preset = 1
 anchor_left = 1.0
+anchor_top = 0.0
 anchor_right = 1.0
+anchor_bottom = 0.0
 offset_left = -240.0
 offset_top = 0.0
 offset_right = 0.0
 offset_bottom = 192.0
 grow_horizontal = 0
+grow_vertical = 1
 sceneLink = "uid://dq2e1hsdajhr5"
 
 [node name="TextBox" parent="Control/Back" index="0" unique_id=524753991]

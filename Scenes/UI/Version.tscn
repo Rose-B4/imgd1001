@@ -5,6 +5,7 @@
 [node name="Version" type="CanvasLayer" unique_id=555177334]
 
 [node name="Control" type="Control" parent="." unique_id=131448496]
+texture_filter = 1
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -58,6 +59,10 @@ text = "[font_size=100]Sprint 4:[/font_size]
 - Added 3 demo levels
 - Player can hold LMB to shoot
 - Reworked how attack speed sacrifice works
+- Updated all UIs to use canvas layers
+- Updated title screen
+- Updated enemy stats
+- Several misc. bugfixes
 
 [font_size=100]Sprint 3:[/font_size]
 - Created battle music
@@ -111,12 +116,15 @@ text = "[font_size=100]Sprint 4:[/font_size]
 layout_mode = 1
 anchors_preset = 1
 anchor_left = 1.0
+anchor_top = 0.0
 anchor_right = 1.0
+anchor_bottom = 0.0
 offset_left = -240.0
 offset_top = 0.0
 offset_right = 0.0
 offset_bottom = 192.0
 grow_horizontal = 0
+grow_vertical = 1
 sceneLink = "uid://dq2e1hsdajhr5"
 
 [node name="TextBox" parent="Control/SceneLoadButton" index="0" unique_id=524753991]
