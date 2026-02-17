@@ -62,7 +62,6 @@ func tactical_zoom():
 	await get_tree().create_timer(1.0).timeout
 	var sacrifice_instance = SACRIFICEUI.instantiate()
 	get_tree().root.add_child(sacrifice_instance)
-	sacrifice_instance.global_position = global_position
 	
 	#for i in range(15):
 		#$Camera2D.zoom.x -= 1

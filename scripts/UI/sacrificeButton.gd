@@ -7,12 +7,7 @@ enum sacrificeType{SPEED, HEALTH, DAMAGE, ATTACK}
 func _ready() -> void:
 	sceneLink = GM.GameScene1
 
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	pass
-	
-func _on_button_pressed():
+func _on_pressed():
 	if buttonType == sacrificeType.SPEED:
 		GM.PlayerSpeedMod /= GM.SacrificePercent
 	if buttonType == sacrificeType.HEALTH:
@@ -22,6 +17,4 @@ func _on_button_pressed():
 	if buttonType == sacrificeType.ATTACK:
 		GM.BulletSpeedMod /= GM.SacrificePercent
 	get_parent().queue_free()
-	super()
-	
-	
+	_on_button_pressed()
