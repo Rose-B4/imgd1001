@@ -11,11 +11,13 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_l82wv"]
 
 [node name="Boss" type="CharacterBody2D" unique_id=1483192719]
+collision_layer = 0
 script = ExtResource("1_26idx")
 maxHealth = 10.0
 metadata/_custom_type_script = "uid://dox6jhv1bqtvi"
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=667392413]
+modulate = Color(1, 0.23000002, 0.23000002, 1)
 scale = Vector2(0.036231823, 0.036231823)
 texture = ExtResource("2_wetjm")
 
