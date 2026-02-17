@@ -66,8 +66,16 @@ script = ExtResource("1_ohjlr")
 [node name="PlayerHitbox" type="CollisionShape2D" parent="." unique_id=1469654822]
 shape = SubResource("CapsuleShape2D_ohjlr")
 
-[node name="Camera2D" type="Camera2D" parent="." unique_id=650726712]
-zoom = Vector2(5, 5)
+[node name="Camera" type="Camera2D" parent="." unique_id=650726712]
+zoom = Vector2(2.8, 2.8)
+
+[node name="ColorRect" type="ColorRect" parent="Camera" unique_id=160288456]
+z_index = -1000
+offset_left = -492.22226
+offset_top = -284.44446
+offset_right = 522.22217
+offset_bottom = 343.33337
+color = Color(0, 0, 0, 1)
 
 [node name="PlayerSprite" type="AnimatedSprite2D" parent="." unique_id=424559763]
 texture_filter = 1

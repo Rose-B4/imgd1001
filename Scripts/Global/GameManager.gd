@@ -10,10 +10,14 @@ var BulletSpeedMod: float = 1.0
 var PlayerMaxHealth : float = 100
 @onready var PlayerCurrentHealth : float = PlayerMaxHealth
 
-var SacrificePercent: float = 2
+var SacrificePercent: float = 1.5
 
 # GAME SCENES
-var GameScene1 = "uid://cvte4lvwdj815" # rose dev scene
+var Levels : Array[String] = [
+	"uid://cvte4lvwdj815", # rose dev scene
+	"uid://3oqagkgp6vnx" # boss fight
+]
+var CurrentLevelIndex : int = 0
 
 # GAME OBJECTS
 var Player : PlayerController

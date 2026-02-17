@@ -5,7 +5,7 @@ enum sacrificeType{SPEED, HEALTH, DAMAGE, ATTACK}
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	sceneLink = GM.GameScene1
+	sceneLink = GM.Levels[GM.CurrentLevelIndex+1]
 
 func _on_pressed():
 	# speed
@@ -23,4 +23,5 @@ func _on_pressed():
 	if buttonType == sacrificeType.ATTACK:
 		GM.BulletSpeedMod /= GM.SacrificePercent
 	get_parent().queue_free()
+	GM.CurrentLevelIndex += 1
 	_on_button_pressed()

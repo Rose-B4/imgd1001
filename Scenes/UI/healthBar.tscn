@@ -6,13 +6,13 @@
 bg_color = Color(0.79, 0.17380002, 0.17380002, 1)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ny26j"]
-bg_color = Color(0.2742688, 0.71199805, 0, 1)
+bg_color = Color(0.27450982, 0.7137255, 0, 1)
 
 [node name="HealthBar" type="ProgressBar" unique_id=1693335232]
 offset_left = 20.0
-offset_top = 24.0
-offset_right = 359.0
-offset_bottom = 65.0
+offset_top = 12.0
+offset_right = 610.0
+offset_bottom = 97.0
 theme_override_styles/background = SubResource("StyleBoxFlat_sprlj")
 theme_override_styles/fill = SubResource("StyleBoxFlat_ny26j")
 max_value = 1.0
