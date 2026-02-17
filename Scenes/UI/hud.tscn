@@ -1,76 +1,48 @@
 [gd_scene format=3 uid="uid://bl301k3ivp44q"]
 
 [ext_resource type="Script" uid="uid://ctinaj8amj5vc" path="res://Scripts/UI/hud.gd" id="1_sprlj"]
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sprlj"]
-bg_color = Color(0.79, 0.17380002, 0.17380002, 1)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ny26j"]
-bg_color = Color(0.2742688, 0.71199805, 0, 1)
+[ext_resource type="PackedScene" uid="uid://bjqnu0gwa262x" path="res://Scenes/UI/hudStat.tscn" id="2_ny26j"]
+[ext_resource type="PackedScene" uid="uid://lt7xl6e81yoc" path="res://Scenes/UI/healthBar.tscn" id="2_ux5h0"]
+[ext_resource type="Texture2D" uid="uid://ylhnvu304k46" path="res://Art/Levels/SacBulletDamageOn.png" id="3_vsu76"]
+[ext_resource type="Texture2D" uid="uid://b0cc3s7t078an" path="res://Art/Levels/SacSpeedOn.png" id="4_ux5h0"]
+[ext_resource type="Texture2D" uid="uid://dxf57qf53cset" path="res://Art/Levels/SacBulletSpeedOn.png" id="5_vsu76"]
 
 [node name="Hud" type="CanvasLayer" unique_id=161797737]
 script = ExtResource("1_sprlj")
 
-[node name="StatContainer" type="ColorRect" parent="." unique_id=169649453]
-anchors_preset = 1
-anchor_left = 1.0
+[node name="Control" type="Control" parent="." unique_id=1832204424]
+texture_filter = 1
+layout_mode = 3
+anchors_preset = 15
 anchor_right = 1.0
-offset_left = -129.0
-offset_bottom = 98.0
-grow_horizontal = 0
-color = Color(0, 0, 0, 1)
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 
-[node name="MoveSpeed" type="Label" parent="StatContainer" unique_id=1440162225]
+[node name="HealthBar" parent="Control" unique_id=1693335232 instance=ExtResource("2_ux5h0")]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 40.0
+offset_right = 363.0
+offset_bottom = 81.0
+
+[node name="HealthStat" parent="Control" unique_id=1013269155 instance=ExtResource("2_ny26j")]
 layout_mode = 1
-anchors_preset = 1
-anchor_left = 1.0
-anchor_right = 1.0
-offset_left = -121.0
-offset_bottom = 23.0
-grow_horizontal = 0
-text = "MoveSpeed: 0.0"
 
-[node name="Damage" type="Label" parent="StatContainer" unique_id=1399383579]
+[node name="DamageStat" parent="Control" unique_id=1402593321 instance=ExtResource("2_ny26j")]
 layout_mode = 1
-anchors_preset = 1
-anchor_left = 1.0
-anchor_right = 1.0
-offset_left = -95.0
-offset_top = 23.0
-offset_bottom = 46.0
-grow_horizontal = 0
-text = "Damage: 0.0"
+offset_left = -300.0
+offset_right = -150.0
+texture = ExtResource("3_vsu76")
 
-[node name="BulletSpeed" type="Label" parent="StatContainer" unique_id=211640340]
+[node name="SpeedStat" parent="Control" unique_id=280648447 instance=ExtResource("2_ny26j")]
 layout_mode = 1
-anchors_preset = 1
-anchor_left = 1.0
-anchor_right = 1.0
-offset_left = -124.0
-offset_top = 49.0
-offset_bottom = 72.0
-grow_horizontal = 0
-text = "BulletSpeed: 0.0"
+offset_left = -450.0
+offset_right = -300.0
+texture = ExtResource("4_ux5h0")
 
-[node name="MaxHealth" type="Label" parent="StatContainer" unique_id=1392648519]
+[node name="ATKSpeedStat" parent="Control" unique_id=1163224162 instance=ExtResource("2_ny26j")]
 layout_mode = 1
-anchors_preset = 1
-anchor_left = 1.0
-anchor_right = 1.0
-offset_left = -116.0
-offset_top = 76.0
-offset_bottom = 99.0
-grow_horizontal = 0
-text = "MaxHealth: 0.0"
-
-[node name="ProgressBar" type="ProgressBar" parent="." unique_id=1794973614]
-offset_left = 20.0
-offset_top = 24.0
-offset_right = 359.0
-offset_bottom = 65.0
-theme_override_styles/background = SubResource("StyleBoxFlat_sprlj")
-theme_override_styles/fill = SubResource("StyleBoxFlat_ny26j")
-max_value = 1.0
-value = 0.5
-allow_greater = true
-show_percentage = false
+offset_left = -600.0
+offset_right = -450.0
+texture = ExtResource("5_vsu76")

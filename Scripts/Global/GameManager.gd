@@ -7,6 +7,9 @@ var PlayerSpeedMod: float = 1.0
 var PlayerDamageMod: float = 1.0
 var BulletSpeedMod: float = 1.0
 
+var PlayerMaxHealth : float = 100
+@onready var PlayerCurrentHealth : float = PlayerMaxHealth
+
 var SacrificePercent: float = 2
 
 # GAME SCENES

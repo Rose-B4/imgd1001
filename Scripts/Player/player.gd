@@ -12,9 +12,6 @@ const SACRIFICEUI = preload("res://Scenes/UI/Sacrifice.tscn")
 #GM.PlayerDamageMod
 
 @export var speed = 10000
-@export var maxHealth = 100.0
-#@export var damage = 200
-@onready var currentHealth = maxHealth
 
 var invincible = false
 
@@ -43,13 +40,13 @@ func take_damage(damage_taken: float):
 		return
 	
 	invincible = true
-	currentHealth -= damage_taken
+	GM.PlayerCurrentHealth -= damage_taken
 	GM.PlaySound("uid://cc6d7wsgujlsi")
 	await get_tree().create_timer(1.0).timeout
 	invincible = false
 		
 	
-	if(currentHealth <= 0):
+	if(GM.PlayerCurrentHealth <= 0):
 		healthDepleated.emit()
 		
 func tactical_zoom():
