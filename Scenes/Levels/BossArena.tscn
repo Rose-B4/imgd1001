@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://cuitdqfrm1jv7" path="res://Art/Levels/tilesheetV3.png" id="1_pg2t1"]
 [ext_resource type="PackedScene" uid="uid://cfo4h4cl20km4" path="res://Scenes/Player/player.tscn" id="2_p8uem"]
 [ext_resource type="PackedScene" uid="uid://closblp6vmci3" path="res://Scenes/Enemies/Boss.tscn" id="3_m47pf"]
+[ext_resource type="PackedScene" uid="uid://du2hcreoom1l6" path="res://Scenes/Enemies/Projectiles/BossFarArea.tscn" id="4_ax0du"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_p8uem"]
 texture = ExtResource("1_pg2t1")
@@ -113,3 +114,6 @@ position = Vector2(1091, 596)
 
 [node name="Boss" parent="." unique_id=1483192719 instance=ExtResource("3_m47pf")]
 position = Vector2(940, 530)
+
+[node name="BossCloseArea" parent="." unique_id=1524474540 instance=ExtResource("4_ax0du")]
+position = Vector2(942, 528)
