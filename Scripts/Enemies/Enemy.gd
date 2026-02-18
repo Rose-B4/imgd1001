@@ -8,6 +8,8 @@ extends CharacterBody2D
 @onready var movement:EnemyMovement = $Movement
 @onready var attack:EnemyAttack = $Attack
 
+var dealingContactDamage = false
+
 func _ready() -> void:
 	GM.Enemies.append(self)
 	set_collision_layer_value(1, false)
@@ -18,6 +20,8 @@ func _ready() -> void:
 func _physics_process(delta: float) -> void:
 	movement.ProcessMovement(delta)
 	move_and_slide()
+	if(dealingContactDamage):
+		GM.Player.take_damage(contactDamage)
 	
 func processAttack() -> void:
 	attack.ProcessAttack()
@@ -35,5 +39,10 @@ func takeDamage(damage : float = 1):
 func _on_contact_damage_hitbox_entered(body: Node2D) -> void:
 	if(body is not PlayerController):
 		return
-	var player : PlayerController = body
-	player.take_damage(contactDamage)
+	dealingContactDamage = true
+
+
+func _on_contact_damage_hitbox_exited(body: Node2D) -> void:
+	if(body is not PlayerController):
+		return
+	dealingContactDamage = false

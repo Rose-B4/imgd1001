@@ -12,9 +12,6 @@ const SACRIFICEUI = preload("res://Scenes/UI/Sacrifice.tscn")
 #GM.PlayerDamageMod
 
 @export var speed = 10000
-@export var maxHealth = 100.0
-#@export var damage = 200
-@onready var currentHealth = maxHealth
 
 var invincible = false
 
@@ -30,7 +27,7 @@ func _physics_process(delta: float):
 	if canMove == true:
 		move_and_slide()
 	
-	if(velocity.length() > 0):
+	if(velocity.length() > 0 && canMove):
 		$PlayerSprite.play("walk_animation");
 	else:
 		$PlayerSprite.pause()
@@ -43,25 +40,25 @@ func take_damage(damage_taken: float):
 		return
 	
 	invincible = true
-	currentHealth -= damage_taken
+	GM.PlayerCurrentHealth -= damage_taken
+	GM.PlaySound("uid://cc6d7wsgujlsi")
 	await get_tree().create_timer(1.0).timeout
 	invincible = false
 		
 	
-	if(currentHealth <= 0):
+	if(GM.PlayerCurrentHealth <= 0):
 		healthDepleated.emit()
 		
 func tactical_zoom():
-	for i in range(15):
-		$Camera2D.zoom.x += 1
-		$Camera2D.zoom.y += 1
+	while($Camera.zoom.x < 20):
+		$Camera.zoom.x += 1
+		$Camera.zoom.y += 1
 		await get_tree().create_timer(0.02).timeout
 		
 	canMove = false
 	await get_tree().create_timer(1.0).timeout
 	var sacrifice_instance = SACRIFICEUI.instantiate()
 	get_tree().root.add_child(sacrifice_instance)
-	sacrifice_instance.global_position = global_position
 	
 	#for i in range(15):
 		#$Camera2D.zoom.x -= 1

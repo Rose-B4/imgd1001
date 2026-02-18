@@ -1,7 +1,7 @@
 class_name EnemyProjectile
 extends Area2D
 
-@export var speed : int = 1000
+@export var speed : float = 1000
 @export var secondsAlive : float = 5
 @export var damage : float = 2
 
@@ -17,10 +17,11 @@ func _physics_process(delta: float) -> void:
 	global_position += velocity
 
 func _on_body_entered(body: Node2D) -> void:
+	if(body is not Enemy):
+		queue_free()
 	if(body is PlayerController):
 		var player : PlayerController = body
-		
-		queue_free()
+
 		if(player.invincible):
 			return
 		player.take_damage(damage)

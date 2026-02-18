@@ -1,10 +1,13 @@
 extends TextureButton
 
 
-@export var sceneLink = ""
-@export var pressedSound = "uid://cum8qrp0a6l87"
+@export var sceneLink : String = ""
+@export var pressedSound : String = "uid://cum8qrp0a6l87"
+@export var hideCursorOnPress : bool = false
 
 func _on_button_pressed():
+	if(hideCursorOnPress):
+		Input.set_mouse_mode(Input.MOUSE_MODE_HIDDEN)
 	if(sceneLink != ""):
 		get_tree().change_scene_to_file(sceneLink)
 		GM.PlaySound(pressedSound)

@@ -7,10 +7,17 @@
 
 [node name="SceneLoadButton" type="TextureButton" unique_id=148043645]
 texture_filter = 1
-offset_left = 840.0
-offset_top = 300.0
-offset_right = 1080.0
-offset_bottom = 492.0
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -120.0
+offset_top = -96.0
+offset_right = 120.0
+offset_bottom = 96.0
+grow_horizontal = 2
+grow_vertical = 2
 texture_normal = ExtResource("1_ibyub")
 texture_hover = ExtResource("2_k42mu")
 stretch_mode = 4

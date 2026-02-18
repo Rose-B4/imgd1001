@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://lt7xl6e81yoc"]
+
+[ext_resource type="FontFile" uid="uid://c4jxb57ig3hx1" path="res://PixelOperator8-Bold.ttf" id="1_oxnse"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sprlj"]
+bg_color = Color(0.79, 0.17380002, 0.17380002, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ny26j"]
+bg_color = Color(0.27450982, 0.7137255, 0, 1)
+
+[node name="HealthBar" type="ProgressBar" unique_id=1693335232]
+offset_left = 20.0
+offset_top = 12.0
+offset_right = 610.0
+offset_bottom = 97.0
+theme_override_styles/background = SubResource("StyleBoxFlat_sprlj")
+theme_override_styles/fill = SubResource("StyleBoxFlat_ny26j")
+max_value = 1.0
+value = 0.5
+allow_greater = true
+show_percentage = false
+
+[node name="Label" type="Label" parent="." unique_id=208761131]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("1_oxnse")
+theme_override_font_sizes/font_size = 25
+text = "100/100"
+horizontal_alignment = 2
+vertical_alignment = 1

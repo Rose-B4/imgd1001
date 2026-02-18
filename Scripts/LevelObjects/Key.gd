@@ -10,7 +10,8 @@ func _on_body_entered(body: Node2D) -> void:
 		get_parent().add_child(particle)
 		
 		# unlock the door
-		GM.ExitDoor.unlock()
+		if(GM.ExitDoor):
+			GM.ExitDoor.unlock()
 		
 		# destroy the key
 		queue_free()

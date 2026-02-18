@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://dox6jhv1bqtvi" path="res://Scripts/Enemies/Enemy.gd" id="1_qspba"]
 [ext_resource type="Texture2D" uid="uid://pmkij3cfg6yj" path="res://Art/PlaceHolder/placeholder.png" id="2_t2khi"]
-[ext_resource type="Script" uid="uid://co2u0v41gp2w3" path="res://Scripts/Enemies/Movement/WalkTowardsPlayer.gd" id="3_ggvb7"]
+[ext_resource type="Script" uid="uid://co2u0v41gp2w3" path="res://Scripts/Enemies/Movement/eMovement_WalkTowardsPlayer.gd" id="3_ggvb7"]
 [ext_resource type="Script" uid="uid://br2by5nate77j" path="res://Scripts/Enemies/EnemyAttack.gd" id="4_6x03r"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wv7yy"]
@@ -15,6 +15,7 @@ collision_layer = 2
 collision_mask = 3
 input_pickable = true
 script = ExtResource("1_qspba")
+contactDamage = 5.0
 
 [node name="SolidCollider" type="CollisionShape2D" parent="." unique_id=666651556]
 shape = SubResource("RectangleShape2D_wv7yy")
@@ -27,7 +28,7 @@ texture = ExtResource("2_t2khi")
 
 [node name="Movement" type="Node2D" parent="." unique_id=1677228728]
 script = ExtResource("3_ggvb7")
-moveSpeed = 10000.0
+moveSpeed = 5000.0
 
 [node name="Attack" type="Node2D" parent="." unique_id=2064391427]
 script = ExtResource("4_6x03r")
@@ -40,3 +41,4 @@ collision_mask = 3
 shape = SubResource("RectangleShape2D_qspba")
 
 [connection signal="body_entered" from="ContactDamageHitbox" to="." method="_on_contact_damage_hitbox_entered"]
+[connection signal="body_exited" from="ContactDamageHitbox" to="." method="_on_contact_damage_hitbox_exited"]

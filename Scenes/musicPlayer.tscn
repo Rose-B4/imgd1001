@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://diveummx4h4ew"]
+
+[ext_resource type="Script" uid="uid://dvbrcqiokc4mh" path="res://Scripts/Audio/musicPlayer.gd" id="1_lgn8y"]
+[ext_resource type="Script" uid="uid://b5sggep0aa2rx" path="res://Scripts/Audio/musicTrack.gd" id="2_mvlyi"]
+[ext_resource type="AudioStream" uid="uid://dbquykji2nub2" path="res://Audio/Music/battleTheme-drums.ogg" id="2_xmfyp"]
+[ext_resource type="AudioStream" uid="uid://bpqynpeaydb0d" path="res://Audio/Music/battleTheme-bass.ogg" id="4_iugqn"]
+[ext_resource type="AudioStream" uid="uid://clpycqwmnvwbb" path="res://Audio/Music/battleTheme-chorusGuitar.ogg" id="5_gkx04"]
+[ext_resource type="AudioStream" uid="uid://b4xdkik08thvk" path="res://Audio/Music/battleTheme-leadGuitar.ogg" id="6_f4fat"]
+
+[node name="MusicPlayer" type="Node" unique_id=279688699]
+script = ExtResource("1_lgn8y")
+
+[node name="drums" type="AudioStreamPlayer2D" parent="." unique_id=2070526387]
+stream = ExtResource("2_xmfyp")
+autoplay = true
+parameters/looping = true
+script = ExtResource("2_mvlyi")
+
+[node name="bass" type="AudioStreamPlayer2D" parent="." unique_id=1896318349]
+stream = ExtResource("4_iugqn")
+volume_db = -80.0
+autoplay = true
+parameters/looping = true
+script = ExtResource("2_mvlyi")
+
+[node name="chorusGuitar" type="AudioStreamPlayer2D" parent="." unique_id=1100218038]
+stream = ExtResource("5_gkx04")
+volume_db = -80.0
+autoplay = true
+parameters/looping = true
+script = ExtResource("2_mvlyi")
+
+[node name="leadGuitar" type="AudioStreamPlayer2D" parent="." unique_id=1429437220]
+stream = ExtResource("6_f4fat")
+volume_db = -80.0
+autoplay = true
+parameters/looping = true
+script = ExtResource("2_mvlyi")

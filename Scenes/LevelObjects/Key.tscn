@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://dnelr7g3e0fwn"]
 
 [ext_resource type="Script" uid="uid://blt7erg8kpi0b" path="res://Scripts/LevelObjects/Key.gd" id="1_tmkij"]
-[ext_resource type="Texture2D" uid="uid://hyb7or46pmor" path="res://Art/LevelObjects/imgd-key.png" id="2_tmkij"]
+[ext_resource type="Texture2D" uid="uid://hyb7or46pmor" path="res://Art/LevelObjects/key.png" id="2_tmkij"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_tmkij"]
 

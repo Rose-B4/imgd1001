@@ -7,10 +7,20 @@ var PlayerSpeedMod: float = 1.0
 var PlayerDamageMod: float = 1.0
 var BulletSpeedMod: float = 1.0
 
-var SacrificePercent: float = 2
+var PlayerMaxHealth : float = 100
+@onready var PlayerCurrentHealth : float = PlayerMaxHealth
+
+var SacrificePercent: float = 1.5
 
 # GAME SCENES
-var GameScene1 = "uid://cvte4lvwdj815"
+
+var Levels : Array[String] = [
+	"uid://butyanldedc1x", # level 0
+	"uid://h501y36mw5j8", # level 1
+	"uid://cusdou4rcl6t5", # level 2
+	"uid://3oqagkgp6vnx" # boss fight
+]
+var CurrentLevelIndex : int = 0
 
 # GAME OBJECTS
 var Player : PlayerController
@@ -19,7 +29,7 @@ var Enemies : Array[Enemy] = []
 var ExitDoor : Door
 
 func _ready() -> void:
-	var reticleScene = preload("uid://coc7hs1qlq1oc")
+	var reticleScene = preload("uid://coc7hs1qlq1oc") #res/Scenes/Player/Reticle.tscn
 	Reticle = reticleScene.instantiate()
 	add_child(Reticle)
 
@@ -28,7 +38,6 @@ func _ready() -> void:
 func RemoveEnemy(enemy : Enemy) -> bool:
 	Enemies.remove_at(Enemies.find(enemy))
 	if(Enemies.size() == 0):
-		print("Room Clear!")
 		const KEY_SCENE = preload("uid://dnelr7g3e0fwn")
 		var key : Node2D = KEY_SCENE.instantiate()
 		add_child(key)

@@ -5,23 +5,31 @@ enum sacrificeType{SPEED, HEALTH, DAMAGE, ATTACK}
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	sceneLink = GM.GameScene1
+	sceneLink = GM.Levels[GM.CurrentLevelIndex+1]
 
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	pass
-	
-func _on_button_pressed():
+func _on_pressed():
+	# speed
 	if buttonType == sacrificeType.SPEED:
 		GM.PlayerSpeedMod /= GM.SacrificePercent
+	# health
 	if buttonType == sacrificeType.HEALTH:
 		GM.PlayerHealthMod /= GM.SacrificePercent
+		if(GM.PlayerCurrentHealth > (GM.PlayerMaxHealth * GM.PlayerHealthMod)):
+			GM.PlayerCurrentHealth = (GM.PlayerMaxHealth * GM.PlayerHealthMod)
+	# damage
 	if buttonType == sacrificeType.DAMAGE:
 		GM.PlayerDamageMod /= GM.SacrificePercent
+	# attackSpeed
 	if buttonType == sacrificeType.ATTACK:
 		GM.BulletSpeedMod /= GM.SacrificePercent
+	
+	GM.CurrentLevelIndex += 1
+	
+	######### TEMPORARY UNTIL LAYERING LOGIC IS FINAL ##########
+	MUSIC_PLAYER.updateNumLayers(GM.CurrentLevelIndex + 1)
+	#############################################################
+	
+	Input.set_mouse_mode(Input.MOUSE_MODE_HIDDEN)
+	print(str(GM.CurrentLevelIndex))
+	_on_button_pressed()
 	get_parent().queue_free()
-	super()
-	
-	
