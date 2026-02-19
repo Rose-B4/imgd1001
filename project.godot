@@ -87,6 +87,7 @@ config/icon="res://icon.png"
 
 GM="*uid://cc48y3dw2t11y"
 MUSIC_PLAYER="*uid://diveummx4h4ew"
+CrtShaderOverlay="*uid://dcn0fmbrwylng"
 
 [display]
 
