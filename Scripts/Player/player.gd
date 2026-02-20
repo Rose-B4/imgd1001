@@ -5,7 +5,7 @@ extends CharacterBody2D
 signal healthDepleated
 
 const SACRIFICEUI = preload("res://Scenes/UI/Sacrifice.tscn")
-const KEY_PARTICLE = preload("uid://djsgtdakn353b")
+const BLOOD_PARTICLE = preload("res://Scenes/Particles/BloodParticle.tscn")
 
 #Replace all with references to game manager values
 #GM.PlayerSpeedMod
@@ -42,7 +42,7 @@ func take_damage(damage_taken: float):
 	
 	invincible = true
 	$PlayerSprite.modulate = Color(1.0, 0.0, 0.0)
-	var bloodParticle : Node2D = KEY_PARTICLE.instantiate()
+	var bloodParticle : Node2D = BLOOD_PARTICLE.instantiate()
 	bloodParticle.global_position = global_position
 	get_parent().add_child(bloodParticle)
 
