@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://draqokli7xhec"]
+
+[ext_resource type="Script" uid="uid://dox6jhv1bqtvi" path="res://Scripts/Enemies/Enemy.gd" id="1_qw0x7"]
+[ext_resource type="Texture2D" uid="uid://pmkij3cfg6yj" path="res://Art/PlaceHolder/placeholder.png" id="2_82hrn"]
+[ext_resource type="Script" uid="uid://dgwvjk2n3ppbi" path="res://Scripts/Enemies/Movement/eMovement_NoMovement.gd" id="3_qw0x7"]
+[ext_resource type="Script" uid="uid://br2by5nate77j" path="res://Scripts/Enemies/EnemyAttack.gd" id="4_glh3b"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wv7yy"]
+
+[node name="TrackPlayer_NoAttack" type="CharacterBody2D" unique_id=1510504867]
+collision_layer = 2
+collision_mask = 3
+input_pickable = true
+script = ExtResource("1_qw0x7")
+
+[node name="SolidCollider" type="CollisionShape2D" parent="." unique_id=666651556]
+shape = SubResource("RectangleShape2D_wv7yy")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=554575529]
+modulate = Color(0.16666675, 1, 0, 1)
+position = Vector2(-9.536743e-07, 0)
+scale = Vector2(0.040160637, 0.04494382)
+texture = ExtResource("2_82hrn")
+
+[node name="Movement" type="Node2D" parent="." unique_id=1677228728]
+script = ExtResource("3_qw0x7")
+moveSpeed = 0.0
+
+[node name="Attack" type="Node2D" parent="." unique_id=2064391427]
+script = ExtResource("4_glh3b")

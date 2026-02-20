@@ -33,9 +33,9 @@ grow_vertical = 2
 theme_override_font_sizes/normal_font_size = 65
 bbcode_enabled = true
 text = "[font_size=120]Credits:[/font_size]
-Gianna - Character Artist
 Rose - Audio Designer, Programmer
 Jackson - Programmer, Environment/UI Artist
+Gianna - Character Artist
 
 [font_size=120]Special Thanks:[/font_size]
 Professor Duplessis
@@ -45,10 +45,11 @@ Bashar Alqassar
 Godot
 Piskel
 Reaper
+
+[font_size=120]Additional Tools Used:[/font_size]
 Native Instruments: Kontakt 8
 Dream Vortex Studio: DVS Guitar
-
-
+Timothy Lottes: CRTLottes for Godot 4.x
 
 
 
