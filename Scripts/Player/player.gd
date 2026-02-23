@@ -41,6 +41,7 @@ func take_damage(damage_taken: float):
 		return
 	
 	invincible = true
+	$Camera.apply_shake()
 	$PlayerSprite.modulate = Color(1.0, 0.0, 0.0)
 	var bloodParticle : Node2D = BLOOD_PARTICLE.instantiate()
 	bloodParticle.global_position = global_position
