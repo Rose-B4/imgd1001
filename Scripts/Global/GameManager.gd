@@ -15,10 +15,17 @@ var SacrificePercent: float = 1.5
 # GAME SCENES
 
 var Levels : Array[String] = [
-	"uid://butyanldedc1x", # level 0
-	"uid://h501y36mw5j8", # level 1
-	"uid://cusdou4rcl6t5", # level 2
+	"uid://dw1c268flxubv", # level 0 - dummy
+	"uid://lh5d6j3de4co", # level 2 - intro charger
+	"uid://cww0xfgidkqac", # level 3 - intro shooter
+	"uid://cfc7dm056vdqm", # level 4 - skull tomb
+	"uid://cndw4l3p0u67n", # level 5 - pyramid
 	"uid://3oqagkgp6vnx" # boss fight
+]
+@onready var MusicSwaps : Array[int] = [
+	1,
+	3,
+	Levels.size() - 1
 ]
 var CurrentLevelIndex : int = 0
 

@@ -25,11 +25,9 @@ func _on_pressed():
 	
 	GM.CurrentLevelIndex += 1
 	
-	######### TEMPORARY UNTIL LAYERING LOGIC IS FINAL ##########
-	MUSIC_PLAYER.updateNumLayers(GM.CurrentLevelIndex + 1)
-	#############################################################
-	
 	Input.set_mouse_mode(Input.MOUSE_MODE_HIDDEN)
 	print(str(GM.CurrentLevelIndex))
 	_on_button_pressed()
 	get_parent().queue_free()
+	if(GM.MusicSwaps.has(GM.CurrentLevelIndex)):
+		MUSIC_PLAYER.addNextLayer()

@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cqo74a1nqs0dq"]
 
-[ext_resource type="Script" uid="uid://bqx5lb8tx8w0k" path="res://scripts/LevelObjects/Door.gd" id="1_vmqxy"]
+[ext_resource type="Script" uid="uid://bqx5lb8tx8w0k" path="res://Scripts/LevelObjects/Door.gd" id="1_vmqxy"]
 [ext_resource type="Texture2D" uid="uid://hjwuwbuvoidi" path="res://Art/Levels/LockedDoor.png" id="2_vmqxy"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_nda4y"]
