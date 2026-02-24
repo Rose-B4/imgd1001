@@ -15,9 +15,9 @@ radial_accel_max = 99.99999
 
 [node name="GPUParticles2D" type="GPUParticles2D" unique_id=19754690]
 modulate = Color(1, 0, 0.06666667, 1)
-amount = 150
-lifetime = 12.49
-explosiveness = 0.07
+amount = 300
+lifetime = 0.68
+speed_scale = 1.07
 process_material = SubResource("ParticleProcessMaterial_hisyu")
 script = ExtResource("1_woth1")
 
