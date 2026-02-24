@@ -8,6 +8,7 @@
 [ext_resource type="AudioStream" uid="uid://b4xdkik08thvk" path="res://Audio/Music/battleTheme-leadGuitar.ogg" id="6_f4fat"]
 
 [node name="MusicPlayer" type="Node" unique_id=279688699]
+process_mode = 3
 script = ExtResource("1_lgn8y")
 
 [node name="drums" type="AudioStreamPlayer2D" parent="." unique_id=2070526387]

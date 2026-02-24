@@ -33,7 +33,23 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_font_sizes/normal_font_size = 40
 bbcode_enabled = true
-text = "[font_size=100]Sprint 4:[/font_size]
+text = "[font_size=100]Sprint 5:[/font_size]
+- Added particles
+    - Player bullets
+    - Enemy bullets
+    - Player take damage
+- Added screenshake
+- Added several new levels
+- Added CRT shader
+    - Made dissabled by default
+    - Added toggle to title screen and pause menu
+- Added pause menu
+- Added volume slider
+- Added new enemy type: turret
+- Tweaked several values
+- Updated how level loading interacts with layered music
+
+[font_size=100]Sprint 4:[/font_size]
 - Updated level tileset
 - Added vertical mixing for music
 - Updated music
@@ -130,7 +146,7 @@ sceneLink = "uid://dq2e1hsdajhr5"
 [node name="TextBox" parent="Control/SceneLoadButton" index="0" unique_id=524753991]
 text = "Back"
 
-[node name="Label" type="Label" parent="Control" unique_id=1108353141]
+[node name="Scroll" type="Label" parent="Control" unique_id=1108353141]
 layout_mode = 0
 offset_left = 1803.0
 offset_top = 942.0

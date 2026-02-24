@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://djsgtdakn353b"]
 
-[ext_resource type="Script" uid="uid://bnw5hchbsnuc2" path="res://scripts/LevelObjects/Particle.gd" id="1_woth1"]
+[ext_resource type="Script" uid="uid://bnw5hchbsnuc2" path="res://Scripts/LevelObjects/Particle.gd" id="1_woth1"]
 
 [sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_hisyu"]
 particle_flag_disable_z = true
@@ -12,6 +12,7 @@ initial_velocity_max = 294.44998
 gravity = Vector3(0, 0, 0)
 radial_accel_min = -2.2351742e-06
 radial_accel_max = 99.99999
+scale_max = 5.0
 
 [node name="GPUParticles2D" type="GPUParticles2D" unique_id=19754690]
 modulate = Color(1, 0, 0.06666667, 1)
@@ -22,7 +23,7 @@ process_material = SubResource("ParticleProcessMaterial_hisyu")
 script = ExtResource("1_woth1")
 
 [node name="Timer" type="Timer" parent="." unique_id=1927367616]
-wait_time = 0.1
+wait_time = 0.2
 one_shot = true
 autostart = true
 
