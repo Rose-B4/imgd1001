@@ -1,4 +1,4 @@
-[gd_scene format=3 uid="uid://draqokli7xhec"]
+[gd_scene format=3 uid="uid://bpb0wq5p1v0q"]
 
 [ext_resource type="Script" uid="uid://dox6jhv1bqtvi" path="res://Scripts/Enemies/Enemy.gd" id="1_qw0x7"]
 [ext_resource type="Texture2D" uid="uid://pmkij3cfg6yj" path="res://Art/PlaceHolder/placeholder.png" id="2_82hrn"]
@@ -7,7 +7,7 @@
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wv7yy"]
 
-[node name="TrackPlayer_NoAttack" type="CharacterBody2D" unique_id=1510504867]
+[node name="Dummy" type="CharacterBody2D" unique_id=1510504867]
 collision_layer = 2
 collision_mask = 3
 input_pickable = true
