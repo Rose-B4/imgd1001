@@ -26,9 +26,3 @@ texture = ExtResource("2_vmqxy")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=872884986]
 shape = SubResource("RectangleShape2D_6ox51")
-
-[node name="Label" type="Label" parent="." unique_id=412002495]
-offset_left = -67.0
-offset_top = -12.0
-offset_right = -10.0
-offset_bottom = 11.0

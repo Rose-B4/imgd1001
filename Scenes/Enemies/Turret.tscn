@@ -1,4 +1,4 @@
-[gd_scene format=3 uid="uid://cv0al61aaeucc"]
+[gd_scene format=3 uid="uid://dbcoplh8t7ngt"]
 
 [ext_resource type="Script" uid="uid://dox6jhv1bqtvi" path="res://Scripts/Enemies/Enemy.gd" id="1_13ohc"]
 [ext_resource type="Texture2D" uid="uid://pmkij3cfg6yj" path="res://Art/PlaceHolder/placeholder.png" id="2_axepj"]
