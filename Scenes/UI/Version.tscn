@@ -48,6 +48,7 @@ text = "[font_size=100]Sprint 5:[/font_size]
 - Added new enemy type: turret
 - Tweaked several values
 - Updated how level loading interacts with layered music
+- Bugfixes (lots)
 
 [font_size=100]Sprint 4:[/font_size]
 - Updated level tileset

@@ -28,7 +28,7 @@ func _physics_process(delta: float):
 		get_tree().paused = !get_tree().paused
 		const PAUSE_MENU = preload("uid://bqwe7ki34qngj")
 		var menu = PAUSE_MENU.instantiate()
-		get_tree().root.add_child(menu)
+		add_child(menu)
 	var direction = Input.get_vector("move_left", "move_right", "move_up", "move_down")
 	velocity = (direction * speed * GM.PlayerSpeedMod) * delta
 	if canMove == true:

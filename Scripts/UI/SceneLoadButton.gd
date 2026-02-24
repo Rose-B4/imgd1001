@@ -6,6 +6,7 @@ extends TextureButton
 @export var hideCursorOnPress : bool = false
 
 func _on_button_pressed():
+	get_tree().paused = false
 	if(hideCursorOnPress):
 		Input.set_mouse_mode(Input.MOUSE_MODE_HIDDEN)
 	if(sceneLink != ""):

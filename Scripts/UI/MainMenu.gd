@@ -24,3 +24,11 @@ func _on_resume_pressed() -> void:
 	Input.mouse_mode = Input.MOUSE_MODE_HIDDEN
 	GM.PlaySound("uid://b7tbmbkf7w1lr")
 	queue_free()
+	
+func resetGame() -> void:
+	GM.PlayerHealthMod = 1
+	GM.PlayerSpeedMod = 1
+	GM.PlayerDamageMod = 1
+	GM.BulletSpeedMod = 1
+	GM.PlayerCurrentHealth = GM.PlayerMaxHealth
+	MUSIC_PLAYER.updateNumLayers(1)
