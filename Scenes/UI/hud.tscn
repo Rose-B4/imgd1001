@@ -60,8 +60,9 @@ offset_bottom = 184.0
 theme_override_fonts/font = ExtResource("7_mqf2c")
 theme_override_font_sizes/font_size = 20
 text = "WASD - Move
-LBM - Shoot
-E- Interact"
+LMB - Shoot
+E- Use Key
+ESC - Pause"
 
 [node name="HealthBar" parent="Control" unique_id=1693335232 instance=ExtResource("2_ux5h0")]
 layout_mode = 0
