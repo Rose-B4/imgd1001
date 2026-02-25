@@ -1,6 +1,6 @@
-[gd_scene format=3 uid="uid://bcex5dh1h4yfe"]
+[gd_scene format=3 uid="uid://dcn0fmbrwylng"]
 
-[ext_resource type="Material" path="res://Art/Shader/crt_shader.tres" id="1_l41ya"]
+[ext_resource type="Material" uid="uid://cdnpnuk1h404b" path="res://Art/Shader/crt_shader.tres" id="1_l41ya"]
 
 [node name="CrtShaderOverlay" type="CanvasLayer" unique_id=1754636427]
 layer = 20

@@ -32,3 +32,4 @@ func resetGame() -> void:
 	GM.BulletSpeedMod = 1
 	GM.PlayerCurrentHealth = GM.PlayerMaxHealth
 	MUSIC_PLAYER.updateNumLayers(1)
+	GM.Enemies.clear()

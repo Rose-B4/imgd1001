@@ -30,7 +30,7 @@ func takeDamage(damage : float = 1):
 	maxHealth-=damage
 	if(maxHealth <= 0):
 		GM.RemoveEnemy(self)
-		const PARTICLE = preload("uid://bral0hb52eard")
+		const PARTICLE = preload("res://Scenes/Particles/EnemyDeathParticle.tscn")
 		var newParticle = PARTICLE.instantiate()
 		get_parent().add_child(newParticle)
 		newParticle.global_position = global_position

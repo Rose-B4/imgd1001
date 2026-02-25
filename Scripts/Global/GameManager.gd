@@ -15,12 +15,12 @@ var SacrificePercent: float = 1.5
 # GAME SCENES
 
 var Levels : Array[String] = [
-	"uid://dw1c268flxubv", # level 0 - dummy
-	"uid://lh5d6j3de4co", # level 2 - intro charger
-	"uid://cww0xfgidkqac", # level 3 - intro shooter
-	"uid://cfc7dm056vdqm", # level 4 - skull tomb
-	"uid://cndw4l3p0u67n", # level 5 - pyramid
-	"uid://3oqagkgp6vnx" # boss fight
+	"res://Scenes/Levels/Level0-Dummy.tscn", # level 0 - dummy
+	"res://Scenes/Levels/Level2-IntroCharger.tscn", # level 2 - intro charger
+	"res://Scenes/Levels/Level3-IntroShooter.tscn", # level 3 - intro shooter
+	"res://Scenes/Levels/Level4-SkullTomb.tscn", # level 4 - skull tomb
+	"res://Scenes/Levels/Level5-Pyramid.tscn", # level 5 - pyramid
+	"res://Scenes/Levels/BossArena.tscn" # boss fight
 ]
 @onready var MusicSwaps : Array[int] = [
 	1,
@@ -47,7 +47,7 @@ func RemoveEnemy(enemy : Enemy) -> bool:
 	if(Enemies.size() == 0):
 		const KEY_SCENE = preload("uid://dnelr7g3e0fwn")
 		var key : Node2D = KEY_SCENE.instantiate()
-		add_child(key)
+		Player.get_parent().add_child(key)
 		key.global_position = enemy.global_position
 		return true
 	return false

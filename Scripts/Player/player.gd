@@ -26,7 +26,7 @@ func _physics_process(delta: float):
 	if(Input.is_action_just_pressed("pause")):
 		GM.PlaySound("uid://cum8qrp0a6l87")
 		get_tree().paused = !get_tree().paused
-		const PAUSE_MENU = preload("uid://bqwe7ki34qngj")
+		const PAUSE_MENU = preload("res://Scenes/UI/PauseMenu.tscn")
 		var menu = PAUSE_MENU.instantiate()
 		add_child(menu)
 	var direction = Input.get_vector("move_left", "move_right", "move_up", "move_down")
