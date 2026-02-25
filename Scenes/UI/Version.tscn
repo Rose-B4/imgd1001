@@ -38,7 +38,9 @@ text = "[font_size=100]Sprint 5:[/font_size]
     - Player bullets
     - Enemy bullets
     - Player take damage
+    - Enemy death
 - Added screenshake
+- Added indication of player's invulnerability frames
 - Added several new levels
 - Added CRT shader
     - Made dissabled by default
@@ -48,6 +50,7 @@ text = "[font_size=100]Sprint 5:[/font_size]
 - Added new enemy type: turret
 - Tweaked several values
 - Updated how level loading interacts with layered music
+- Remade several items in the tileset
 - Bugfixes (lots)
 
 [font_size=100]Sprint 4:[/font_size]
