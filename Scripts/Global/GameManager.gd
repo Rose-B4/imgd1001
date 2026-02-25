@@ -32,7 +32,7 @@ var CurrentLevelIndex : int = 0
 # GAME OBJECTS
 var Player : PlayerController
 var Hud : HUD
-var Reticle : Node2D
+var Reticle : CanvasLayer
 var Enemies : Array[Enemy] = []
 var ExitDoor : Door
 
