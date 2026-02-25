@@ -12,15 +12,17 @@ initial_velocity_max = 294.44998
 gravity = Vector3(0, 0, 0)
 radial_accel_min = -2.2351742e-06
 radial_accel_max = 99.99999
+scale_max = 5.0
+color = Color(0.64445984, 0.52512807, 0, 1)
 
 [node name="GPUParticles2D" type="GPUParticles2D" unique_id=19754690]
-amount = 143
+amount = 50
 lifetime = 0.1
 process_material = SubResource("ParticleProcessMaterial_hisyu")
 script = ExtResource("1_ovplu")
 
 [node name="Timer" type="Timer" parent="." unique_id=1927367616]
-wait_time = 0.1
+wait_time = 0.15
 one_shot = true
 autostart = true
 

@@ -30,10 +30,10 @@ func takeDamage(damage : float = 1):
 	maxHealth-=damage
 	if(maxHealth <= 0):
 		GM.RemoveEnemy(self)
-		const EXPLOSION = preload("uid://dhmhmrth6rdce")
-		var newExplosion = EXPLOSION.instantiate()
-		get_parent().add_child(newExplosion)
-		newExplosion.global_position = global_position
+		const PARTICLE = preload("res://Scenes/Particles/EnemyDeathParticle.tscn")
+		var newParticle = PARTICLE.instantiate()
+		get_parent().add_child(newParticle)
+		newParticle.global_position = global_position
 		queue_free()
 
 func _on_contact_damage_hitbox_entered(body: Node2D) -> void:

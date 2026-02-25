@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://dbcoplh8t7ngt"]
+
+[ext_resource type="Script" uid="uid://dox6jhv1bqtvi" path="res://Scripts/Enemies/Enemy.gd" id="1_13ohc"]
+[ext_resource type="Texture2D" uid="uid://pmkij3cfg6yj" path="res://Art/PlaceHolder/placeholder.png" id="2_axepj"]
+[ext_resource type="Script" uid="uid://dgwvjk2n3ppbi" path="res://Scripts/Enemies/Movement/eMovement_NoMovement.gd" id="3_13ohc"]
+[ext_resource type="Script" uid="uid://dcwy3dflesuut" path="res://Scripts/Enemies/Attacks/eAttack_ShootAtPlayer.gd" id="4_ninbd"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wv7yy"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ijyh8"]
+size = Vector2(22, 22)
+
+[node name="Turret" type="CharacterBody2D" unique_id=1656880378]
+collision_layer = 2
+collision_mask = 3
+input_pickable = true
+script = ExtResource("1_13ohc")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=329645741]
+shape = SubResource("RectangleShape2D_wv7yy")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1377294309]
+modulate = Color(0.83, 0.33200002, 0, 1)
+position = Vector2(-5.684342e-14, 0)
+scale = Vector2(0.040160637, 0.04494382)
+texture = ExtResource("2_axepj")
+
+[node name="AttackCooldown" type="Timer" parent="." unique_id=1978385680]
+autostart = true
+
+[node name="Movement" type="Node2D" parent="." unique_id=1749274038]
+script = ExtResource("3_13ohc")
+moveSpeed = 5000.0
+
+[node name="Attack" type="Node2D" parent="." unique_id=1348790470]
+script = ExtResource("4_ninbd")
+projectileUID = "uid://bualjj1tveisk"
+
+[node name="ContactDamageHitbox" type="Area2D" parent="." unique_id=211016367]
+collision_layer = 0
+collision_mask = 3
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ContactDamageHitbox" unique_id=1421178223]
+shape = SubResource("RectangleShape2D_ijyh8")
+
+[connection signal="timeout" from="AttackCooldown" to="." method="processAttack"]
+[connection signal="body_entered" from="ContactDamageHitbox" to="." method="_on_contact_damage_hitbox_entered"]

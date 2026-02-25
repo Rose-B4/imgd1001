@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://dpisqqfo4kok4"]
+
+[ext_resource type="Script" uid="uid://cc48y3dw2t11y" path="res://Scripts/Global/GameManager.gd" id="1_8nm8g"]
+
+[node name="GameManager" type="Node" unique_id=105648661]
+process_mode = 3
+script = ExtResource("1_8nm8g")
+metadata/_custom_type_script = "uid://cc48y3dw2t11y"

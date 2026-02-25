@@ -1,0 +1,22 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://cdnpnuk1h404b"]
+
+[ext_resource type="Shader" uid="uid://bxjr71h430k6q" path="res://Art/Shader/crt_shader.gdshader" id="1_2ak1r"]
+
+[resource]
+shader = ExtResource("1_2ak1r")
+shader_parameter/screen_size = Vector2(1920, 1080)
+shader_parameter/viewport_size = Vector2(1920, 1080)
+shader_parameter/hardScan = 0.0
+shader_parameter/hardPix = 0.0
+shader_parameter/warpX = 0.0050000002375
+shader_parameter/warpY = 0.0050000002375
+shader_parameter/maskDark = 0.40000000596048
+shader_parameter/maskLight = 1.40000002086168
+shader_parameter/scaleInLinearGamma = true
+shader_parameter/shadowMask = 3
+shader_parameter/brightBoost = 0.65000000968578
+shader_parameter/hardBloomPix = -1.4999999925494
+shader_parameter/hardBloomScan = -1.0
+shader_parameter/bloomAmount = 0.0
+shader_parameter/shape = 10.0
+shader_parameter/doBloom = true

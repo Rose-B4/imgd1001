@@ -1,6 +1,9 @@
 class_name Key
 extends Area2D
 
+func _ready() -> void:
+	$AnimationPlayer.play("keyLoad")
+
 func _on_body_entered(body: Node2D) -> void:
 	if(body is PlayerController):
 		# instantiate the particle effect
