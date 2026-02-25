@@ -33,3 +33,4 @@ func resetGame() -> void:
 	GM.PlayerCurrentHealth = GM.PlayerMaxHealth
 	MUSIC_PLAYER.updateNumLayers(1)
 	GM.Enemies.clear()
+	GM.CurrentLevelIndex = 0
