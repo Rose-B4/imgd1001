@@ -16,5 +16,6 @@ func _on_body_entered(body: Node2D) -> void:
 		if(GM.ExitDoor):
 			GM.ExitDoor.unlock()
 		
+		GM.Hud.addKey()
 		# destroy the key
 		queue_free()

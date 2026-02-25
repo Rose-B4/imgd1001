@@ -198,7 +198,8 @@ theme_override_font_sizes/font_size = 100
 text = "Paused"
 horizontal_alignment = 1
 
-[node name="HSlider" type="HSlider" parent="Control" unique_id=87632309]
+[node name="VolumeSlider" type="HSlider" parent="Control" unique_id=87632309]
+unique_name_in_owner = true
 layout_mode = 1
 anchors_preset = 7
 anchor_left = 0.5
@@ -218,7 +219,7 @@ max_value = 1.0
 step = 0.01
 value = 1.0
 
-[node name="VolumeText" type="Label" parent="Control/HSlider" unique_id=1328687470]
+[node name="VolumeText" type="Label" parent="Control/VolumeSlider" unique_id=1328687470]
 layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
@@ -237,6 +238,6 @@ horizontal_alignment = 1
 [connection signal="pressed" from="Control/Buttons/Resume" to="." method="_on_resume_pressed"]
 [connection signal="pressed" from="Control/Buttons/Quit" to="." method="_on_quit_pressed"]
 [connection signal="pressed" from="Control/Buttons/ShaderToggle" to="." method="_on_shader_toggle_pressed"]
-[connection signal="value_changed" from="Control/HSlider" to="." method="_on_volume_changed"]
+[connection signal="value_changed" from="Control/VolumeSlider" to="." method="_on_volume_changed"]
 
 [editable path="Control/Buttons/MainMenu"]
