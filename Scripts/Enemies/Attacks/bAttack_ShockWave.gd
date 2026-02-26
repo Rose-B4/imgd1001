@@ -23,6 +23,7 @@ func RunAttack(i) -> void:
 	attack.get_child(1).get_child(0).disabled = false
 	attack.get_child(1).get_child(1).visible = true
 	
+	GM.Player.shake_screen(8)
 	
 	await AttackFinished(i == 0)
 	
