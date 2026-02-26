@@ -1,6 +1,6 @@
 extends BossAttack
 
-@export var attackStartup = 2
+@export var attackStartup : float = 2
 @export var numSlams = 1
 
 func ProcessAttack() -> void:
@@ -14,6 +14,8 @@ func RunAttack(i) -> void:
 	attack.position = Vector2.ZERO
 	var playerOffset : float = atan2(GM.Player.global_position.y - global_position.y, GM.Player.global_position.x - global_position.x) * (180.0/PI)
 	attack.rotation_degrees = ((360/numSlams)* i) + playerOffset
+	
+	attack.find_child("AnimationPlayer").play("AttackFadeIn", -1, 1/attackStartup)
 	
 	await get_tree().create_timer(attackStartup, false).timeout
 	

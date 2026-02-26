@@ -112,8 +112,8 @@ tile_set = SubResource("TileSet_jl27h")
 [node name="Player" parent="." unique_id=608566511 instance=ExtResource("2_p8uem")]
 position = Vector2(947, 681)
 
-[node name="Boss" parent="." unique_id=1483192719 instance=ExtResource("3_m47pf")]
-position = Vector2(940, 530)
-
 [node name="EntranceDoor" parent="." unique_id=1496817238 instance=ExtResource("4_jl27h")]
 position = Vector2(944, 719)
+
+[node name="Boss" parent="." unique_id=1483192719 instance=ExtResource("3_m47pf")]
+position = Vector2(943, 528)
