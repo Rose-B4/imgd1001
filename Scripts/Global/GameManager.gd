@@ -15,16 +15,18 @@ var SacrificePercent: float = 1.5
 # GAME SCENES
 
 var Levels : Array[String] = [
-	"res://Scenes/Levels/Level0-Dummy.tscn", # level 0 - dummy
-	"res://Scenes/Levels/Level2-IntroCharger.tscn", # level 2 - intro charger
-	"res://Scenes/Levels/Level3-IntroShooter.tscn", # level 3 - intro shooter
-	"res://Scenes/Levels/Level4-SkullTomb.tscn", # level 4 - skull tomb
-	"res://Scenes/Levels/Level5-Pyramid.tscn", # level 5 - pyramid
+	"res://Scenes/Levels/GamePath/Level0-Tuitorial.tscn", # opening tutorial
+	"res://Scenes/Levels/Level0-Dummy.tscn", # training dummy
+	"res://Scenes/Levels/GamePath/Level1-Turrets.tscn", # turret demo
+	"res://Scenes/Levels/Level2-IntroCharger.tscn", # charger demo
+	"res://Scenes/Levels/Level3-IntroShooter.tscn", # shooter demo
+	"res://Scenes/Levels/Level4-SkullTomb.tscn", # skull tomb
+	"res://Scenes/Levels/Level5-Pyramid.tscn", # pyramid
 	"res://Scenes/Levels/BossArena.tscn" # boss fight
 ]
 @onready var MusicSwaps : Array[int] = [
-	1,
-	3,
+	2,
+	Levels.size() / 2,
 	Levels.size() - 1
 ]
 var CurrentLevelIndex : int = 0

@@ -8,7 +8,7 @@ extends Area2D
 var velocity : Vector2
 
 func _ready() -> void:
-	await get_tree().create_timer(secondsAlive).timeout
+	await get_tree().create_timer(secondsAlive, false).timeout
 	queue_free()
 
 func _physics_process(delta: float) -> void:

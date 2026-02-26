@@ -30,9 +30,9 @@ shape = SubResource("RectangleShape2D_6ox51")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=2059062230]
 offset_left = -42.0
-offset_top = -30.666668
+offset_top = -26.666668
 offset_right = 43.333336
-offset_bottom = -12.666668
+offset_bottom = -8.666668
 script = ExtResource("2_0bd8e")
 
 [node name="Label" type="Label" parent="ColorRect" unique_id=390463093]

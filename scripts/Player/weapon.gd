@@ -29,5 +29,6 @@ func shoot():
 	bullet_instance.rotation = rotation
 	GM.PlaySound("uid://cspt1w6718fwi")
 	canShoot = false
-	await get_tree().create_timer(attackCooldown / GM.BulletSpeedMod).timeout
+	GM.Player.shake_screen(1.5)
+	await get_tree().create_timer(attackCooldown / GM.BulletSpeedMod, false).timeout
 	canShoot = true

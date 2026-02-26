@@ -6,6 +6,6 @@ extends EnemyAttack
 @export var weight : int = 1
 
 func AttackFinished(restartAttackSelection : bool = true) -> void:
-	await get_tree().create_timer(endLag).timeout
+	await get_tree().create_timer(endLag, false).timeout
 	if(restartAttackSelection):
 		%Attack.ProcessAttack()

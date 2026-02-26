@@ -13,7 +13,7 @@
 [node name="Boss" type="CharacterBody2D" unique_id=1483192719]
 collision_layer = 0
 script = ExtResource("1_26idx")
-maxHealth = 10.0
+maxHealth = 100.0
 metadata/_custom_type_script = "uid://dox6jhv1bqtvi"
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=667392413]
@@ -30,13 +30,17 @@ script = ExtResource("3_h5ksp")
 
 [node name="Attack0" type="Node2D" parent="Attack" unique_id=134118710]
 script = ExtResource("5_ycikm")
+attackStartup = 1
 numSlams = 6
+endLag = 0.5
 
 [node name="Attack1" type="Node2D" parent="Attack" unique_id=776661404]
 script = ExtResource("5_oh6af")
+attackStartup = 1
 
 [node name="Attack2" type="Node2D" parent="Attack" unique_id=1351692234]
 script = ExtResource("6_oh6af")
+attackStartup = 1
 
 [node name="Movement" type="Node2D" parent="." unique_id=746351381]
 script = ExtResource("3_b1s5r")

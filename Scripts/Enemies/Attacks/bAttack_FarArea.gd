@@ -8,7 +8,7 @@ func ProcessAttack() -> void:
 	add_child(attack)
 	attack.position = Vector2.ZERO
 	
-	await get_tree().create_timer(attackStartup).timeout
+	await get_tree().create_timer(attackStartup, false).timeout
 	
 	attack.get_child(1).get_child(0).disabled = false
 	attack.get_child(1).get_child(1).visible = true

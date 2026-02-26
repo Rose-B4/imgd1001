@@ -15,8 +15,9 @@ func RunAttack(i) -> void:
 	var playerOffset : float = atan2(GM.Player.global_position.y - global_position.y, GM.Player.global_position.x - global_position.x) * (180.0/PI)
 	attack.rotation_degrees = ((360/numSlams)* i) + playerOffset
 	
-	await get_tree().create_timer(attackStartup).timeout
+	await get_tree().create_timer(attackStartup, false).timeout
 	
+	#GM.Player
 	attack.get_child(1).get_child(0).disabled = false
 	attack.get_child(1).get_child(1).visible = true
 	

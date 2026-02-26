@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://cqo74a1nqs0dq" path="res://Scenes/LevelObjects/exitDoor.tscn" id="4_5o7av"]
 [ext_resource type="PackedScene" uid="uid://cfo4h4cl20km4" path="res://Scenes/Player/player.tscn" id="5_l7baa"]
 [ext_resource type="PackedScene" uid="uid://bpb0wq5p1v0q" path="res://Scenes/Enemies/Tutorial_Dummy.tscn" id="6_iitkw"]
+[ext_resource type="PackedScene" uid="uid://dqj4m4bokk5or" path="res://Scenes/LevelObjects/sign.tscn" id="7_xl2aq"]
 
 [node name="Level" type="Node2D" unique_id=421532593]
 script = ExtResource("1_n8rxh")
@@ -37,3 +38,12 @@ position = Vector2(944, 679)
 
 [node name="Dummy" parent="." unique_id=1510504867 instance=ExtResource("6_iitkw")]
 position = Vector2(944, 528)
+
+[node name="Sign" parent="." unique_id=548049663 instance=ExtResource("7_xl2aq")]
+position = Vector2(943, 617)
+
+[node name="Label" parent="Sign/ColorRect" parent_id_path=PackedInt32Array(548049663, 2059062230) index="0" unique_id=390463093]
+text = "Shoot Enemies To
+Defeat Them"
+
+[editable path="Sign"]

@@ -10,13 +10,13 @@ var shake_strength: float = 0.0
 func _ready() -> void:
 	pass # Replace with function body.
 
-func apply_shake():
-	shake_strength = randomStrength
+func apply_shake(amount = randomStrength):
+	shake_strength = amount
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
+func _physics_process(delta: float) -> void:
 	if shake_strength > 0:
-		shake_strength = lerpf(shake_strength,0,shakeFade * delta)
+		shake_strength = move_toward(shake_strength,0,shakeFade * delta)
 		
 		offset = randomOffset()
 	
