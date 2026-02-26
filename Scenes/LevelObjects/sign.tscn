@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dqj4m4bokk5or"]
 
-[ext_resource type="Script" uid="uid://bhm4pockxchr0" path="res://Scenes/LevelObjects/sign.gd" id="2_0bd8e"]
+[ext_resource type="Script" uid="uid://bhm4pockxchr0" path="res://Scripts/LevelObjects/sign.gd" id="2_0bd8e"]
 [ext_resource type="FontFile" uid="uid://c4jxb57ig3hx1" path="res://PixelOperator8-Bold.ttf" id="2_8jpbu"]
 [ext_resource type="Texture2D" uid="uid://dnmlgocxqp6ff" path="res://Art/Levels/sign.png" id="2_vdo2p"]
 

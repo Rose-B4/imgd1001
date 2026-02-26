@@ -3,7 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://cjpagy6ovw7xl" path="res://Art/Levels/SacHealthOff.png" id="1_s520j"]
 [ext_resource type="Texture2D" uid="uid://dhuomu5k6vb22" path="res://Art/Levels/SacHealthOn.png" id="2_imijf"]
 [ext_resource type="FontFile" uid="uid://c4jxb57ig3hx1" path="res://PixelOperator8-Bold.ttf" id="3_imijf"]
-[ext_resource type="Script" uid="uid://drrftmhn2k74s" path="res://scripts/UI/sacrificeButton.gd" id="3_nni40"]
+[ext_resource type="Script" uid="uid://drrftmhn2k74s" path="res://Scripts/UI/sacrificeButton.gd" id="3_nni40"]
 
 [node name="SacrificeButton" type="TextureButton" unique_id=1908446139]
 anchors_preset = 8
