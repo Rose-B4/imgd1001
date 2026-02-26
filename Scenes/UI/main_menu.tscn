@@ -222,8 +222,8 @@ theme_override_styles/slider = SubResource("StyleBoxFlat_k33u3")
 theme_override_styles/grabber_area = SubResource("StyleBoxFlat_lrjdf")
 theme_override_styles/grabber_area_highlight = SubResource("StyleBoxFlat_wqme5")
 max_value = 1.0
-step = 0.01
-value = 1.0
+step = 0.05
+value = 0.5
 
 [node name="VolumeText" type="Label" parent="Control/VolumeSlider" unique_id=1328687470]
 layout_mode = 1

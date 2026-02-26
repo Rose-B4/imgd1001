@@ -4,7 +4,8 @@ extends Node
 
 func _ready() -> void:
 	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
-	%VolumeSlider.value = db_to_linear(AudioServer.get_bus_volume_db(audioBus))
+	if(%VolumeSlider):
+		%VolumeSlider.value = db_to_linear(AudioServer.get_bus_volume_db(audioBus))
 	
 
 func _on_quit_pressed() -> void:

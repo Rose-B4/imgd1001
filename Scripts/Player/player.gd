@@ -55,13 +55,20 @@ func take_damage(damage_taken: float):
 
 	GM.PlayerCurrentHealth -= damage_taken
 	GM.PlaySound("uid://cc6d7wsgujlsi")
+	
+	if(GM.PlayerCurrentHealth <= 0):
+		const GAMEOVER_SCREEN = preload("res://Scenes/UI/GameOver.tscn")
+		var gameOver = GAMEOVER_SCREEN.instantiate()
+		get_parent().add_child(gameOver)
+		get_tree().paused = true
+		$PlayerSprite.visible = false
+		healthDepleated.emit()
+	
 	await get_tree().create_timer(1.0).timeout
 	invincible = false
 	$PlayerSprite.modulate = Color(1.0, 1.0, 1.0, 1.0)
 		
 	
-	if(GM.PlayerCurrentHealth <= 0):
-		healthDepleated.emit()
 		
 func tactical_zoom():
 	while($Camera.zoom.x < 20):

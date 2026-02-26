@@ -68,6 +68,7 @@ script = ExtResource("1_ohjlr")
 shape = SubResource("CapsuleShape2D_ohjlr")
 
 [node name="Camera" type="Camera2D" parent="." unique_id=650726712]
+process_mode = 3
 zoom = Vector2(2.8, 2.8)
 script = ExtResource("2_htcer")
 randomStrength = 20.0

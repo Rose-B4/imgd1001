@@ -33,7 +33,15 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_font_sizes/normal_font_size = 40
 bbcode_enabled = true
-text = "[font_size=100]Sprint 5:[/font_size]
+text = "[font_size=100]Sprint 6:[/font_size]
+- Changed \"Play\" to \"START\"
+- Key now displays on HUD after collection
+- Reticle no longer gets hidden by HUD elements
+- Several tweaks to levels
+- Added \"GO\" text above exit door when unlocked
+- Volume slider now displays propper value when reloading scenes
+
+[font_size=100]Sprint 5:[/font_size]
 - Added particles
     - Player bullets
     - Enemy bullets
