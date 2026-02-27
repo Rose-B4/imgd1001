@@ -7,7 +7,7 @@ func _ready() -> void:
 func _on_body_entered(body: Node2D) -> void:
 	if(body is PlayerController):
 		# play a sound
-		# GM.PlaySound("uid://cxnb7l00np6oo")
+		GM.PlaySound("uid://uu3anrrsrtn", -3.0)
 		
 		# create a particle effect
 		const KEY_PARTICLE = preload("uid://dsd7ayj7bvwig")

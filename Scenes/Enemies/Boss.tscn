@@ -28,19 +28,28 @@ shape = SubResource("RectangleShape2D_l82wv")
 unique_name_in_owner = true
 script = ExtResource("3_h5ksp")
 
-[node name="Attack0" type="Node2D" parent="Attack" unique_id=134118710]
+[node name="8Way" type="Node2D" parent="Attack" unique_id=134118710]
 script = ExtResource("5_ycikm")
 attackStartup = 1.5
+numSlams = 8
+endLag = 0.5
+
+[node name="6Way" type="Node2D" parent="Attack" unique_id=1519996059]
+script = ExtResource("5_ycikm")
+attackStartup = 1.2
 numSlams = 6
 endLag = 0.5
 
-[node name="Attack1" type="Node2D" parent="Attack" unique_id=776661404]
+[node name="Far" type="Node2D" parent="Attack" unique_id=776661404]
+position = Vector2(0, 2)
 script = ExtResource("5_oh6af")
 attackStartup = 1.5
+weight = 2
 
-[node name="Attack2" type="Node2D" parent="Attack" unique_id=1351692234]
+[node name="Close" type="Node2D" parent="Attack" unique_id=1351692234]
 script = ExtResource("6_oh6af")
 attackStartup = 1.5
+weight = 2
 
 [node name="Movement" type="Node2D" parent="." unique_id=746351381]
 script = ExtResource("3_b1s5r")

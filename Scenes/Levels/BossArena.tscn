@@ -1,13 +1,11 @@
 [gd_scene format=4 uid="uid://dijre10fnieo1"]
 
-[ext_resource type="Script" uid="uid://b8450iy11hd0w" path="res://Scripts/Debug/rose.gd" id="1_jl27h"]
 [ext_resource type="PackedScene" uid="uid://cfo4h4cl20km4" path="res://Scenes/Player/player.tscn" id="2_p8uem"]
 [ext_resource type="TileSet" uid="uid://djvik8cio51a5" path="res://Art/Levels/mainTileset.tres" id="2_sd7j6"]
 [ext_resource type="PackedScene" uid="uid://closblp6vmci3" path="res://Scenes/Enemies/Boss.tscn" id="3_m47pf"]
 [ext_resource type="PackedScene" uid="uid://4pcwdbcdu1xg" path="res://Scenes/LevelObjects/entranceDoor.tscn" id="4_jl27h"]
 
 [node name="Level" type="Node2D" unique_id=421532593]
-script = ExtResource("1_jl27h")
 
 [node name="Floor" type="TileMapLayer" parent="." unique_id=1956685091]
 z_index = -10
