@@ -10,3 +10,16 @@ func _ready() -> void:
 	set_collision_mask_value(2, true)
 	await get_tree().create_timer(3.0, false).timeout
 	%Attack.ProcessAttack()
+
+func takeDamage(damage : float = 1):
+	maxHealth-=damage
+	if(maxHealth <= 0):
+		#GM.RemoveEnemy(self)
+		const PARTICLE = preload("uid://nbbkbgjpjxbb")
+		var newParticle = PARTICLE.instantiate()
+		get_parent().add_child(newParticle)
+		newParticle.global_position = global_position
+		
+		GM.Victory()
+		
+		queue_free()
