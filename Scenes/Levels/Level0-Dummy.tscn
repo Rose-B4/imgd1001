@@ -9,7 +9,6 @@
 [ext_resource type="PackedScene" uid="uid://dqj4m4bokk5or" path="res://Scenes/LevelObjects/sign.tscn" id="7_xl2aq"]
 
 [node name="Level" type="Node2D" unique_id=421532593]
-script = ExtResource("1_n8rxh")
 
 [node name="Floor" type="TileMapLayer" parent="." unique_id=1956685091]
 z_index = -10

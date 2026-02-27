@@ -1,6 +1,5 @@
 [gd_scene format=4 uid="uid://lh5d6j3de4co"]
 
-[ext_resource type="Script" uid="uid://b8450iy11hd0w" path="res://scripts/Debug/rose.gd" id="1_hfmfg"]
 [ext_resource type="TileSet" uid="uid://djvik8cio51a5" path="res://Art/Levels/mainTileset.tres" id="2_0470s"]
 [ext_resource type="PackedScene" uid="uid://4pcwdbcdu1xg" path="res://Scenes/LevelObjects/entranceDoor.tscn" id="3_314fr"]
 [ext_resource type="PackedScene" uid="uid://cqo74a1nqs0dq" path="res://Scenes/LevelObjects/exitDoor.tscn" id="4_amq7e"]
@@ -8,7 +7,6 @@
 [ext_resource type="PackedScene" uid="uid://cfapkonrvnur6" path="res://Scenes/Enemies/TrackPlayer_NoAttack.tscn" id="6_hfmfg"]
 
 [node name="Level" type="Node2D" unique_id=421532593]
-script = ExtResource("1_hfmfg")
 
 [node name="Floor" type="TileMapLayer" parent="." unique_id=1956685091]
 z_index = -10

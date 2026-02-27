@@ -56,6 +56,14 @@ func RemoveEnemy(enemy : Enemy) -> bool:
 		return true
 	return false
 
+func Victory() -> void:
+	await get_tree().create_timer(1.5, false).timeout
+	get_tree().paused = true
+	const VICTORYSCREEN = preload("uid://rhhtb8jgg7wh")
+	var victoryScreen = VICTORYSCREEN.instantiate()
+	GM.Player.add_child(victoryScreen)
+
+
 func PlaySound(sound: String, volume_db:=0.0, pitch_scale:=1.0, max_polyphony:=1, bus:="Master"):
 	# instantiate the audio emitter
 	var soundinstance = AudioStreamPlayer.new()

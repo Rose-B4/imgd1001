@@ -1,6 +1,5 @@
 [gd_scene format=4 uid="uid://dft5e4xqlvdh3"]
 
-[ext_resource type="Script" uid="uid://b8450iy11hd0w" path="res://Scripts/Debug/rose.gd" id="1_n8rxh"]
 [ext_resource type="TileSet" uid="uid://djvik8cio51a5" path="res://Art/Levels/mainTileset.tres" id="2_eukxe"]
 [ext_resource type="PackedScene" uid="uid://4pcwdbcdu1xg" path="res://Scenes/LevelObjects/entranceDoor.tscn" id="3_tcg70"]
 [ext_resource type="PackedScene" uid="uid://cqo74a1nqs0dq" path="res://Scenes/LevelObjects/exitDoor.tscn" id="4_5o7av"]
@@ -9,7 +8,6 @@
 [ext_resource type="PackedScene" uid="uid://dqj4m4bokk5or" path="res://Scenes/LevelObjects/sign.tscn" id="7_s6o62"]
 
 [node name="Level" type="Node2D" unique_id=421532593]
-script = ExtResource("1_n8rxh")
 
 [node name="Floor" type="TileMapLayer" parent="." unique_id=1956685091]
 z_index = -10
@@ -77,17 +75,26 @@ text = "What You Looking For?
 EASTER EGGS?
 There Are None Here..."
 
-[node name="Sign-EasterEgg2" parent="." unique_id=855934888 instance=ExtResource("7_s6o62")]
+[node name="Sign-GoEast" parent="." unique_id=855934888 instance=ExtResource("7_s6o62")]
 position = Vector2(1647, 528)
 
-[node name="Label" parent="Sign-EasterEgg2/ColorRect" parent_id_path=PackedInt32Array(855934888, 2059062230) index="0" unique_id=390463093]
+[node name="Label" parent="Sign-GoEast/ColorRect" parent_id_path=PackedInt32Array(855934888, 2059062230) index="0" unique_id=390463093]
 text = "Where Are You Going?
 The Temple Is North-
 West Of Here...."
+
+[node name="Sign-GoAlone" parent="." unique_id=1772270253 instance=ExtResource("7_s6o62")]
+position = Vector2(373, 874)
+
+[node name="Label" parent="Sign-GoAlone/ColorRect" parent_id_path=PackedInt32Array(1772270253, 2059062230) index="0" unique_id=390463093]
+text = "It Is Dangerous
+To Go Alone!
+Leave This!"
 
 [editable path="Sign-WASD"]
 [editable path="Sign-Keys"]
 [editable path="Sign-Warning"]
 [editable path="Sign-WiseGuy"]
 [editable path="Sign-EasterEgg"]
-[editable path="Sign-EasterEgg2"]
+[editable path="Sign-GoEast"]
+[editable path="Sign-GoAlone"]
