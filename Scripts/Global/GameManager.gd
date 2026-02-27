@@ -22,6 +22,7 @@ var Levels : Array[String] = [
 	"res://Scenes/Levels/Level3-IntroShooter.tscn", # shooter demo
 	"res://Scenes/Levels/Level4-SkullTomb.tscn", # skull tomb
 	"res://Scenes/Levels/Level5-Pyramid.tscn", # pyramid
+	"res://Scenes/Levels/GamePath/Level-Oasis.tscn", #ungodly amount of turrets
 	"res://Scenes/Levels/BossArena.tscn" # boss fight
 ]
 @onready var MusicSwaps : Array[int] = [
