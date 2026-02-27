@@ -77,17 +77,26 @@ text = "What You Looking For?
 EASTER EGGS?
 There Are None Here..."
 
-[node name="Sign-EasterEgg2" parent="." unique_id=855934888 instance=ExtResource("7_s6o62")]
+[node name="Sign-GoEast" parent="." unique_id=855934888 instance=ExtResource("7_s6o62")]
 position = Vector2(1647, 528)
 
-[node name="Label" parent="Sign-EasterEgg2/ColorRect" parent_id_path=PackedInt32Array(855934888, 2059062230) index="0" unique_id=390463093]
+[node name="Label" parent="Sign-GoEast/ColorRect" parent_id_path=PackedInt32Array(855934888, 2059062230) index="0" unique_id=390463093]
 text = "Where Are You Going?
 The Temple Is North-
 West Of Here...."
+
+[node name="Sign-GoAlone" parent="." unique_id=1772270253 instance=ExtResource("7_s6o62")]
+position = Vector2(373, 874)
+
+[node name="Label" parent="Sign-GoAlone/ColorRect" parent_id_path=PackedInt32Array(1772270253, 2059062230) index="0" unique_id=390463093]
+text = "It Is Dangerous
+To Go Alone!
+Leave This!"
 
 [editable path="Sign-WASD"]
 [editable path="Sign-Keys"]
 [editable path="Sign-Warning"]
 [editable path="Sign-WiseGuy"]
 [editable path="Sign-EasterEgg"]
-[editable path="Sign-EasterEgg2"]
+[editable path="Sign-GoEast"]
+[editable path="Sign-GoAlone"]
