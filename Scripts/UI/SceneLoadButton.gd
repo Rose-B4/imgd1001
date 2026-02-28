@@ -7,6 +7,7 @@ extends TextureButton
 
 func _on_button_pressed():
 	get_tree().paused = false
+	GM.Enemies.clear()
 	if(hideCursorOnPress):
 		Input.set_mouse_mode(Input.MOUSE_MODE_HIDDEN)
 	if(sceneLink != ""):

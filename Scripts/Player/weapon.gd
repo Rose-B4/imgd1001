@@ -23,6 +23,8 @@ func _process(delta: float) -> void:
 		shoot()
 
 func shoot():
+	if(!GM.Player.canMove):
+		return
 	var bullet_instance = BULLET.instantiate()
 	get_tree().root.add_child(bullet_instance)
 	bullet_instance.global_position = global_position

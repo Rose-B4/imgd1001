@@ -22,7 +22,11 @@ var Levels : Array[String] = [
 	"res://Scenes/Levels/Level3-IntroShooter.tscn", # shooter demo
 	"res://Scenes/Levels/Level4-SkullTomb.tscn", # skull tomb
 	"res://Scenes/Levels/Level5-Pyramid.tscn", # pyramid
-	"res://Scenes/Levels/GamePath/Level-Oasis.tscn", #ungodly amount of turrets
+	"res://Scenes/Levels/GamePath/Level-Oasis.tscn", # oasis (ungodly amount of turrets)
+	"res://Scenes/Levels/Level-Flask.tscn", # upside down flask
+	"res://Scenes/Levels/Level-HShape.tscn", # H shape
+	"res://Scenes/Levels/Level-Spiral.tscn", # spiral
+	"res://Scenes/Levels/Level-WideFace.tscn", # wide face (geomatry dash)
 	"res://Scenes/Levels/BossArena.tscn" # boss fight
 ]
 @onready var MusicSwaps : Array[int] = [

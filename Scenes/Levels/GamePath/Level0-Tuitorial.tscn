@@ -32,13 +32,13 @@ position = Vector2(947.00006, 1611)
 position = Vector2(944.00006, 299)
 
 [node name="Player" parent="." unique_id=608566511 instance=ExtResource("5_l7baa")]
-position = Vector2(934, 689.00006)
+position = Vector2(944, 686)
 
 [node name="Key" parent="." unique_id=1110280370 instance=ExtResource("6_tum4x")]
 position = Vector2(944, 366)
 
 [node name="Sign-WASD" parent="." unique_id=548049663 instance=ExtResource("7_s6o62")]
-position = Vector2(911.00006, 689)
+position = Vector2(944, 655)
 
 [node name="Label" parent="Sign-WASD/ColorRect" parent_id_path=PackedInt32Array(548049663, 2059062230) index="0" unique_id=390463093]
 text = "WASD - Move

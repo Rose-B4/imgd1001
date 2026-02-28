@@ -36,9 +36,6 @@ position = Vector2(944, 251)
 [node name="Player" parent="." unique_id=608566511 instance=ExtResource("5_jkfo1")]
 position = Vector2(600.00006, 624)
 
-[node name="Turret" parent="." unique_id=1656880378 instance=ExtResource("6_t7o6e")]
-position = Vector2(816, 402)
-
 [node name="KeepDistance_Shoot" parent="." unique_id=2045516486 instance=ExtResource("6_2hhes")]
 position = Vector2(1264, 626)
 
