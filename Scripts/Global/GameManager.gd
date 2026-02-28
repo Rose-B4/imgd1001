@@ -10,7 +10,7 @@ var BulletSpeedMod: float = 1.0
 @export var PlayerMaxHealth : float = 100
 @onready var PlayerCurrentHealth : float = PlayerMaxHealth
 
-var SacrificePercent: float = 1.5
+@export var SacrificePercent: float = 0.75
 
 # GAME SCENES
 

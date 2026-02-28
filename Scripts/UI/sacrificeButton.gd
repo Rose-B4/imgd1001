@@ -10,18 +10,18 @@ func _ready() -> void:
 func _on_pressed():
 	# speed
 	if buttonType == sacrificeType.SPEED:
-		GM.PlayerSpeedMod /= GM.SacrificePercent
+		GM.PlayerSpeedMod *= GM.SacrificePercent
 	# health
 	if buttonType == sacrificeType.HEALTH:
-		GM.PlayerHealthMod /= GM.SacrificePercent
+		GM.PlayerHealthMod *= GM.SacrificePercent
 		if(GM.PlayerCurrentHealth > (GM.PlayerMaxHealth * GM.PlayerHealthMod)):
 			GM.PlayerCurrentHealth = (GM.PlayerMaxHealth * GM.PlayerHealthMod)
 	# damage
 	if buttonType == sacrificeType.DAMAGE:
-		GM.PlayerDamageMod /= GM.SacrificePercent
+		GM.PlayerDamageMod *= GM.SacrificePercent
 	# attackSpeed
 	if buttonType == sacrificeType.ATTACK:
-		GM.BulletSpeedMod /= GM.SacrificePercent
+		GM.BulletSpeedMod *= GM.SacrificePercent
 	
 	GM.CurrentLevelIndex += 1
 	
