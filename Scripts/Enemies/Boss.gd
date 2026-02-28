@@ -19,7 +19,7 @@ func takeDamage(damage : float = 1):
 		var newParticle = PARTICLE.instantiate()
 		get_parent().add_child(newParticle)
 		newParticle.global_position = global_position
-		
+		GM.Player.shake_screen(20)
 		GM.Victory()
 		
 		queue_free()

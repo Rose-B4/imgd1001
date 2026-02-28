@@ -23,7 +23,6 @@ process_material = SubResource("ParticleProcessMaterial_hisyu")
 script = ExtResource("1_0ja2d")
 
 [node name="Timer" type="Timer" parent="." unique_id=1927367616]
-wait_time = 1.45
 one_shot = true
 autostart = true
 

@@ -16,14 +16,14 @@ scale_max = 5.0
 
 [node name="GPUParticles2D" type="GPUParticles2D" unique_id=19754690]
 modulate = Color(1, 0, 0.06666667, 1)
-amount = 300
-lifetime = 0.68
+amount = 400
+lifetime = 0.2
 speed_scale = 1.07
 process_material = SubResource("ParticleProcessMaterial_hisyu")
 script = ExtResource("1_woth1")
 
 [node name="Timer" type="Timer" parent="." unique_id=1927367616]
-wait_time = 0.2
+wait_time = 0.1
 one_shot = true
 autostart = true
 
