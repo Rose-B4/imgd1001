@@ -1,12 +1,12 @@
 [gd_scene format=4 uid="uid://dw1c268flxubv"]
 
-[ext_resource type="Script" uid="uid://b8450iy11hd0w" path="res://scripts/Debug/rose.gd" id="1_n8rxh"]
 [ext_resource type="TileSet" uid="uid://djvik8cio51a5" path="res://Art/Levels/mainTileset.tres" id="2_eukxe"]
 [ext_resource type="PackedScene" uid="uid://4pcwdbcdu1xg" path="res://Scenes/LevelObjects/entranceDoor.tscn" id="3_tcg70"]
 [ext_resource type="PackedScene" uid="uid://cqo74a1nqs0dq" path="res://Scenes/LevelObjects/exitDoor.tscn" id="4_5o7av"]
 [ext_resource type="PackedScene" uid="uid://cfo4h4cl20km4" path="res://Scenes/Player/player.tscn" id="5_l7baa"]
 [ext_resource type="PackedScene" uid="uid://bpb0wq5p1v0q" path="res://Scenes/Enemies/Tutorial_Dummy.tscn" id="6_iitkw"]
 [ext_resource type="PackedScene" uid="uid://dqj4m4bokk5or" path="res://Scenes/LevelObjects/sign.tscn" id="7_xl2aq"]
+[ext_resource type="PackedScene" uid="uid://ki743owxq1ti" path="res://Scenes/LevelObjects/contactDamageTrap.tscn" id="7_y4imu"]
 
 [node name="Level" type="Node2D" unique_id=421532593]
 
@@ -44,5 +44,11 @@ position = Vector2(943, 617)
 [node name="Label" parent="Sign/ColorRect" parent_id_path=PackedInt32Array(548049663, 2059062230) index="0" unique_id=390463093]
 text = "Shoot Enemies To
 Defeat Them"
+
+[node name="ContactDamageTrap" parent="." unique_id=1336071698 instance=ExtResource("7_y4imu")]
+position = Vector2(784, 528)
+
+[node name="ContactDamageTrap2" parent="." unique_id=91155846 instance=ExtResource("7_y4imu")]
+position = Vector2(1104, 528)
 
 [editable path="Sign"]
