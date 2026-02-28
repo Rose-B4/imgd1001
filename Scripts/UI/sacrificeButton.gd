@@ -25,7 +25,7 @@ func _on_pressed():
 	
 	GM.CurrentLevelIndex += 1
 	
-	Input.set_mouse_mode(Input.MOUSE_MODE_HIDDEN)
+	#Input.set_mouse_mode(Input.MOUSE_MODE_HIDDEN)
 	print(str(GM.CurrentLevelIndex))
 	_on_button_pressed()
 	get_parent().get_parent().queue_free()

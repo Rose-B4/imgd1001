@@ -3,7 +3,7 @@ extends Node
 @onready var audioBus : int = AudioServer.get_bus_index("Master")
 
 func _ready() -> void:
-	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
+	#Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 	if(%VolumeSlider):
 		%VolumeSlider.value = db_to_linear(AudioServer.get_bus_volume_db(audioBus))
 	
@@ -24,7 +24,7 @@ func _on_volume_changed(value: float) -> void:
 
 func _on_resume_pressed() -> void:
 	get_tree().paused = false
-	Input.mouse_mode = Input.MOUSE_MODE_HIDDEN
+	#Input.mouse_mode = Input.MOUSE_MODE_HIDDEN
 	GM.PlaySound("uid://b7tbmbkf7w1lr")
 	queue_free()
 	

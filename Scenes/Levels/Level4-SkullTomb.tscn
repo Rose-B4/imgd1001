@@ -33,13 +33,13 @@ rotation = -1.5707964
 position = Vector2(944, 251)
 
 [node name="Player" parent="." unique_id=608566511 instance=ExtResource("5_6rkb2")]
-position = Vector2(742, 494.00003)
+position = Vector2(721, 496.00003)
 
 [node name="Turret" parent="." unique_id=1656880378 instance=ExtResource("6_mkhxp")]
 position = Vector2(752, 305)
 
 [node name="TrackPlayer_NoAttack" parent="." unique_id=1510504867 instance=ExtResource("7_nws7b")]
-position = Vector2(753, 688)
+position = Vector2(911, 688)
 
 [node name="Turret2" parent="." unique_id=2120562623 instance=ExtResource("6_mkhxp")]
 position = Vector2(943, 689)

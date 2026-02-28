@@ -8,12 +8,12 @@ extends TextureButton
 func _on_button_pressed():
 	get_tree().paused = false
 	GM.Enemies.clear()
-	if(hideCursorOnPress):
-		Input.set_mouse_mode(Input.MOUSE_MODE_HIDDEN)
+	#if(hideCursorOnPress):
+		#Input.set_mouse_mode(Input.MOUSE_MODE_HIDDEN)
 	if(sceneLink != ""):
 		if(sceneLink == "start"):
 			sceneLink = GM.Levels[0]
 		get_tree().change_scene_to_file(sceneLink)
 		GM.PlaySound(pressedSound)
 	else:
-		print("Scene not set")
+		printerr("Scene not set")

@@ -25,5 +25,5 @@ func _physics_process(_delta: float) -> void:
 		# play locked sound
 		return
 	GM.Player.tactical_zoom()
-	Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
+	#Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
 	# instantate sacrifice menu

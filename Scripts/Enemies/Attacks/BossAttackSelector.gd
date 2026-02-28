@@ -9,14 +9,14 @@ func _ready() -> void:
 		if(child is BossAttack):
 			for i in range(0,child.weight):
 				availableAttacks.append(child)
-	print(availableAttacks)
+	#print(availableAttacks)
 
 func ProcessAttack() -> void:
 	var selectedAttack = randi() % availableAttacks.size()
-	print("chose: "+str(selectedAttack))
+	print("chose attack: "+str(selectedAttack))
 	while(selectedAttack == lastAttack[0] && selectedAttack == lastAttack[1]):
 		selectedAttack = randi() % availableAttacks.size()
-		print("rerolled: "+str(selectedAttack))
+		print("rerolled for attack: "+str(selectedAttack))
 	lastAttack[1] = lastAttack[0]
 	lastAttack[0] = selectedAttack
 	availableAttacks[selectedAttack].ProcessAttack()

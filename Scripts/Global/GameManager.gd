@@ -15,11 +15,13 @@ var SacrificePercent: float = 1.5
 # GAME SCENES
 
 var Levels : Array[String] = [
+	########### OPENING SEQUENCE ###########
 	"res://Scenes/Levels/GamePath/Level0-Tuitorial.tscn", # opening tutorial
 	"res://Scenes/Levels/Level0-Dummy.tscn", # training dummy
 	"res://Scenes/Levels/GamePath/Level1-Turrets.tscn", # turret demo
 	"res://Scenes/Levels/Level2-IntroCharger.tscn", # charger demo
 	"res://Scenes/Levels/Level3-IntroShooter.tscn", # shooter demo
+	########### GENERAL LEVELS ###########
 	"res://Scenes/Levels/Level4-SkullTomb.tscn", # skull tomb
 	"res://Scenes/Levels/Level5-Pyramid.tscn", # pyramid
 	"res://Scenes/Levels/GamePath/Level-Oasis.tscn", # oasis (ungodly amount of turrets)
@@ -27,6 +29,7 @@ var Levels : Array[String] = [
 	"res://Scenes/Levels/Level-HShape.tscn", # H shape
 	"res://Scenes/Levels/Level-Spiral.tscn", # spiral
 	"res://Scenes/Levels/Level-WideFace.tscn", # wide face (geomatry dash)
+	########### BOSS FIGHT ###########
 	"res://Scenes/Levels/BossArena.tscn" # boss fight
 ]
 @onready var MusicSwaps : Array[int] = [
@@ -47,6 +50,7 @@ func _ready() -> void:
 	var reticleScene = preload("uid://coc7hs1qlq1oc") #res/Scenes/Player/Reticle.tscn
 	Reticle = reticleScene.instantiate()
 	add_child(Reticle)
+	Input.mouse_mode = Input.MOUSE_MODE_HIDDEN
 
 # called by enemies whenever they die. removes the enemy from the array of enemies
 # and instantiates a key if there are no enemies left in the room
