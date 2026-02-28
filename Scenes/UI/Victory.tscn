@@ -119,11 +119,12 @@ grow_vertical = 0
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_fonts/font = ExtResource("5_5vo0r")
 theme_override_font_sizes/font_size = 40
-text = "With the God of Music defeated, the mind controlled
-townsfolk can return to their peaceful lives.
+text = "The God Of Music has been defeated
+and the mind controlled townsfolk can
+ return to their peaceful lives.
 
-Many sacrifices were made to get here today, but
-they were not in vain!"
+Many sacrifices were made to get here today,
+but they were not in vain!"
 horizontal_alignment = 1
 
 [connection signal="pressed" from="Control/Buttons/MainMenu" to="." method="resetGame"]
