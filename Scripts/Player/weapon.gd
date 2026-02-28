@@ -26,7 +26,7 @@ func shoot():
 	if(!GM.Player.canMove):
 		return
 	var bullet_instance = BULLET.instantiate()
-	get_tree().root.add_child(bullet_instance)
+	get_parent().get_parent().add_child(bullet_instance)
 	bullet_instance.global_position = global_position
 	bullet_instance.rotation = rotation
 	GM.PlaySound("uid://cspt1w6718fwi")

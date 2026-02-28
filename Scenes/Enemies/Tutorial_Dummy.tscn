@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bpb0wq5p1v0q"]
 
-[ext_resource type="Script" uid="uid://dox6jhv1bqtvi" path="res://Scripts/Enemies/Enemy.gd" id="1_qw0x7"]
+[ext_resource type="Script" uid="uid://cqv7qisdu27f3" path="res://Scripts/Enemies/trainingDummy.gd" id="1_qw0x7"]
 [ext_resource type="Texture2D" uid="uid://pmkij3cfg6yj" path="res://Art/PlaceHolder/placeholder.png" id="2_82hrn"]
 [ext_resource type="Script" uid="uid://dgwvjk2n3ppbi" path="res://Scripts/Enemies/Movement/eMovement_NoMovement.gd" id="3_qw0x7"]
 [ext_resource type="Script" uid="uid://br2by5nate77j" path="res://Scripts/Enemies/EnemyAttack.gd" id="4_glh3b"]
