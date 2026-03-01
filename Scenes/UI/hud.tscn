@@ -61,7 +61,7 @@ texture = ExtResource("5_vsu76")
 [node name="Label2" parent="Control/ATKSpeedStat" index="1" unique_id=2127252856]
 text = "ATK Speed"
 
-[node name="Label" type="Label" parent="Control" unique_id=1913531353]
+[node name="KeyBinds" type="Label" parent="Control" unique_id=1913531353]
 layout_mode = 1
 offset_left = 21.0
 offset_top = 115.0

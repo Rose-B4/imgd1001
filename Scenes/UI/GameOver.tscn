@@ -103,6 +103,8 @@ theme_override_font_sizes/font_size = 100
 text = "Game Over"
 horizontal_alignment = 1
 
+[node name="Node" type="Node" parent="." unique_id=1911230755]
+
 [connection signal="pressed" from="Control/Buttons/MainMenu" to="." method="resetGame"]
 [connection signal="pressed" from="Control/Buttons/Quit" to="." method="_on_quit_pressed"]
 

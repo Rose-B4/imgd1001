@@ -97,7 +97,7 @@ texture_normal = ExtResource("5_ftsii")
 texture_hover = ExtResource("6_lg1h6")
 stretch_mode = 4
 
-[node name="Label" type="Label" parent="Control/ShaderToggle" unique_id=1632872719]
+[node name="Text" type="Label" parent="Control/ShaderToggle" unique_id=1632872719]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0

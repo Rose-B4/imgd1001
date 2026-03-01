@@ -38,10 +38,10 @@ position = Vector2(944, 679)
 [node name="Dummy" parent="." unique_id=1510504867 instance=ExtResource("6_iitkw")]
 position = Vector2(944, 528)
 
-[node name="Sign" parent="." unique_id=548049663 instance=ExtResource("7_xl2aq")]
+[node name="Sign-Tip" parent="." unique_id=548049663 instance=ExtResource("7_xl2aq")]
 position = Vector2(943, 617)
 
-[node name="Label" parent="Sign/ColorRect" parent_id_path=PackedInt32Array(548049663, 2059062230) index="0" unique_id=390463093]
+[node name="Label" parent="Sign-Tip/ColorRect" parent_id_path=PackedInt32Array(548049663, 2059062230) index="0" unique_id=390463093]
 text = "Shoot Enemies To
 Defeat Them"
 
@@ -51,4 +51,4 @@ position = Vector2(784, 528)
 [node name="ContactDamageTrap2" parent="." unique_id=91155846 instance=ExtResource("7_y4imu")]
 position = Vector2(1104, 528)
 
-[editable path="Sign"]
+[editable path="Sign-Tip"]

@@ -34,6 +34,7 @@ grow_vertical = 2
 theme_override_font_sizes/normal_font_size = 40
 bbcode_enabled = true
 text = "[font_size=100]Sprint 6:[/font_size]
+-
 - Changed \"Play\" to \"START\"
 - Key now displays on HUD after collection
 - Reticle no longer gets hidden by HUD elements
@@ -156,7 +157,7 @@ grow_horizontal = 0
 grow_vertical = 1
 sceneLink = "uid://dq2e1hsdajhr5"
 
-[node name="TextBox" parent="Control/SceneLoadButton" index="0" unique_id=524753991]
+[node name="Text" parent="Control/SceneLoadButton" index="0" unique_id=524753991]
 text = "Back"
 
 [node name="Scroll" type="Label" parent="Control" unique_id=1108353141]

@@ -106,7 +106,7 @@ grow_horizontal = 2
 grow_vertical = 0
 color = Color(0.6499996, 0, 1, 0.28235295)
 
-[node name="Label" type="Label" parent="Control/TitleText" unique_id=1509768417]
+[node name="Text" type="Label" parent="Control/TitleText" unique_id=1509768417]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0

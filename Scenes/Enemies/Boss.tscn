@@ -52,7 +52,7 @@ attackStartup = 1.5
 [node name="Movement" type="Node2D" parent="." unique_id=746351381]
 script = ExtResource("3_b1s5r")
 
-[node name="Label" type="Label" parent="." unique_id=2034486664]
+[node name="Labels" type="Label" parent="." unique_id=2034486664]
 offset_left = -64.0
 offset_top = -12.0
 offset_right = -9.0

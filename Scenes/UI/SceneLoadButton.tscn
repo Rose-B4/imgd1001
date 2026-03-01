@@ -23,7 +23,7 @@ texture_hover = ExtResource("2_k42mu")
 stretch_mode = 4
 script = ExtResource("3_k42mu")
 
-[node name="TextBox" type="Label" parent="." unique_id=524753991]
+[node name="Text" type="Label" parent="." unique_id=524753991]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0

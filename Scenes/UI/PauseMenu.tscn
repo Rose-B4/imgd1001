@@ -96,7 +96,7 @@ grow_horizontal = 1
 grow_vertical = 1
 sceneLink = "uid://dq2e1hsdajhr5"
 
-[node name="TextBox" parent="Control/Buttons/MainMenu" index="0" unique_id=524753991]
+[node name="Text" parent="Control/Buttons/MainMenu" index="0" unique_id=524753991]
 text = "Main
 Menu"
 
@@ -114,7 +114,7 @@ texture_normal = ExtResource("7_e6kvg")
 texture_hover = ExtResource("8_rkfds")
 stretch_mode = 4
 
-[node name="TextBox" type="Label" parent="Control/Buttons/Resume" unique_id=142351425]
+[node name="Text" type="Label" parent="Control/Buttons/Resume" unique_id=142351425]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0

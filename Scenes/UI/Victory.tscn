@@ -58,7 +58,7 @@ grow_horizontal = 1
 grow_vertical = 1
 sceneLink = "uid://dq2e1hsdajhr5"
 
-[node name="TextBox" parent="Control/Buttons/MainMenu" index="0" unique_id=524753991]
+[node name="Text" parent="Control/Buttons/MainMenu" index="0" unique_id=524753991]
 text = "Main
 Menu"
 
@@ -87,7 +87,7 @@ text = "Quit"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Title" type="Label" parent="Control" unique_id=1949011953]
+[node name="VictoryText" type="Label" parent="Control" unique_id=1949011953]
 layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
@@ -121,7 +121,7 @@ theme_override_fonts/font = ExtResource("5_5vo0r")
 theme_override_font_sizes/font_size = 40
 text = "The God Of Music has been defeated
 and the mind controlled townsfolk can
- return to their peaceful lives.
+return to their peaceful lives.
 
 Many sacrifices were made to get here today,
 but they were not in vain!"

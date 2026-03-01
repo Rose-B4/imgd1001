@@ -5,7 +5,7 @@
 [ext_resource type="FontFile" uid="uid://c4jxb57ig3hx1" path="res://PixelOperator8-Bold.ttf" id="3_imijf"]
 [ext_resource type="Script" uid="uid://drrftmhn2k74s" path="res://Scripts/UI/sacrificeButton.gd" id="3_nni40"]
 
-[node name="SacrificeButton" type="TextureButton" unique_id=1908446139]
+[node name="SacrificeButtons" type="TextureButton" unique_id=1908446139]
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
