@@ -1,16 +1,70 @@
 [gd_scene format=3 uid="uid://ki743owxq1ti"]
 
-[ext_resource type="Script" uid="uid://bbt2gdx6tt8dt" path="res://Scripts/LevelObjects/ContactDamageTrap.gd" id="1_u837o"]
-[ext_resource type="Texture2D" uid="uid://pmkij3cfg6yj" path="res://Art/PlaceHolder/placeholder.png" id="2_500y0"]
+[ext_resource type="Script" uid="uid://bbt2gdx6tt8dt" path="res://scripts/LevelObjects/ContactDamageTrap.gd" id="1_u837o"]
+[ext_resource type="Texture2D" uid="uid://tggckc2xd8ad" path="res://Art/Levels/SpikeSprite.png" id="2_u837o"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_500y0"]
+atlas = ExtResource("2_u837o")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_81akm"]
+atlas = ExtResource("2_u837o")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_henkc"]
+atlas = ExtResource("2_u837o")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v6hho"]
+atlas = ExtResource("2_u837o")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f5mdf"]
+atlas = ExtResource("2_u837o")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tnfbv"]
+atlas = ExtResource("2_u837o")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_oy66u"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_500y0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_81akm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_henkc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v6hho")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f5mdf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tnfbv")
+}],
+"loop": true,
+"name": &"Spikes",
+"speed": 10.0
+}]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_81akm"]
 
 [node name="ContactDamageTrap" type="Area2D" unique_id=1336071698]
 script = ExtResource("1_u837o")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=765151172]
-scale = Vector2(0.04791961, 0.04791961)
-texture = ExtResource("2_500y0")
+[node name="Sprite2D" type="AnimatedSprite2D" parent="." unique_id=581806963]
+z_index = -1
+texture_filter = 1
+sprite_frames = SubResource("SpriteFrames_oy66u")
+animation = &"Spikes"
+autoplay = "Spikes"
+frame_progress = 0.05418874
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=30681763]
 shape = SubResource("RectangleShape2D_81akm")

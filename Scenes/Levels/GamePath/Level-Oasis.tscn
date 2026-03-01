@@ -1,12 +1,13 @@
 [gd_scene format=4 uid="uid://dylo4cdbp3x0y"]
 
-[ext_resource type="Script" uid="uid://b8450iy11hd0w" path="res://Scripts/Debug/rose.gd" id="1_u1s0q"]
+[ext_resource type="Script" uid="uid://b8450iy11hd0w" path="res://scripts/Debug/rose.gd" id="1_u1s0q"]
 [ext_resource type="TileSet" uid="uid://djvik8cio51a5" path="res://Art/Levels/mainTileset.tres" id="2_fjlm2"]
 [ext_resource type="PackedScene" uid="uid://4pcwdbcdu1xg" path="res://Scenes/LevelObjects/entranceDoor.tscn" id="3_s7pma"]
 [ext_resource type="PackedScene" uid="uid://cqo74a1nqs0dq" path="res://Scenes/LevelObjects/exitDoor.tscn" id="4_14x24"]
 [ext_resource type="PackedScene" uid="uid://cfo4h4cl20km4" path="res://Scenes/Player/player.tscn" id="5_k0v1r"]
 [ext_resource type="PackedScene" uid="uid://dbcoplh8t7ngt" path="res://Scenes/Enemies/Turret.tscn" id="6_ffi78"]
 [ext_resource type="PackedScene" uid="uid://dnelr7g3e0fwn" path="res://Scenes/LevelObjects/Key.tscn" id="7_fjlm2"]
+[ext_resource type="PackedScene" uid="uid://ki743owxq1ti" path="res://Scenes/LevelObjects/contactDamageTrap.tscn" id="8_s7pma"]
 
 [node name="Level" type="Node2D" unique_id=421532593]
 script = ExtResource("1_u1s0q")
@@ -80,5 +81,8 @@ position = Vector2(1132, 115)
 
 [node name="Key" parent="." unique_id=1110280370 instance=ExtResource("7_fjlm2")]
 position = Vector2(945, 593)
+
+[node name="ContactDamageTrap" parent="." unique_id=1336071698 instance=ExtResource("8_s7pma")]
+position = Vector2(944, 432)
 
 [editable path="Turret"]
