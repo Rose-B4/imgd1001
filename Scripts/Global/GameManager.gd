@@ -41,6 +41,7 @@ var CurrentLevelIndex : int = 0
 
 # GAME OBJECTS
 var Player : PlayerController
+var Camera : MainCamera
 var Hud : HUD
 var Reticle : CanvasLayer
 var Enemies : Array[Enemy] = []

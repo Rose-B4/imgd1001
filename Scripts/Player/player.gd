@@ -20,6 +20,7 @@ var canMove = true
 
 func _ready() -> void:
 	GM.Player = self
+	%Camera.room_start_zoom()
 
 # fixed update
 func _physics_process(delta: float):
@@ -73,23 +74,6 @@ func take_damage(damage_taken: float):
 	
 func shake_screen(amount = %Camera.randomStrength):
 	%Camera.apply_shake(amount)
-		
+	
 func tactical_zoom():
-	while($Camera.zoom.x < 20):
-		$Camera.zoom.x += 1
-		$Camera.zoom.y += 1
-		await get_tree().create_timer(0.02, false).timeout
-		
-	canMove = false
-	await get_tree().create_timer(1.0, false).timeout
-	var sacrifice_instance = SACRIFICEUI.instantiate()
-	get_tree().root.add_child(sacrifice_instance)
-	
-	#for i in range(15):
-		#$Camera2D.zoom.x -= 1
-		#$Camera2D.zoom.y -= 1
-		#await get_tree().create_timer(0.02).timeout
-	
-func _process(delta: float) -> void:
-	if Input.is_action_just_pressed("sacrifice"):
-		tactical_zoom()
+	%Camera.tactical_zoom()

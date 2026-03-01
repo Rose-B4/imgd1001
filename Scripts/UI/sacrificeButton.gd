@@ -26,7 +26,8 @@ func _on_pressed():
 	GM.CurrentLevelIndex += 1
 	
 	#Input.set_mouse_mode(Input.MOUSE_MODE_HIDDEN)
-	print(str(GM.CurrentLevelIndex))
+	#print(str(GM.CurrentLevelIndex))
+	await GM.Camera.finish_zoom()
 	_on_button_pressed()
 	get_parent().get_parent().queue_free()
 	if(GM.MusicSwaps.has(GM.CurrentLevelIndex)):

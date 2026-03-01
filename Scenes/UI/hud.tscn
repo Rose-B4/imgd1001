@@ -9,6 +9,7 @@
 [ext_resource type="FontFile" uid="uid://c4jxb57ig3hx1" path="res://PixelOperator8-Bold.ttf" id="7_mqf2c"]
 
 [node name="Hud" type="CanvasLayer" unique_id=161797737]
+process_mode = 3
 script = ExtResource("1_sprlj")
 
 [node name="Control" type="Control" parent="." unique_id=1832204424]

@@ -10,6 +10,7 @@
 [ext_resource type="Texture2D" uid="uid://ylhnvu304k46" path="res://Art/Levels/SacBulletDamageOn.png" id="8_077nn"]
 
 [node name="Sacrifice" type="CanvasLayer" unique_id=1738324396]
+process_mode = 3
 
 [node name="Control" type="Control" parent="." unique_id=562314861]
 texture_filter = 1
