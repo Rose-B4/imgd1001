@@ -27,8 +27,9 @@ func _on_pressed():
 	
 	#Input.set_mouse_mode(Input.MOUSE_MODE_HIDDEN)
 	#print(str(GM.CurrentLevelIndex))
+	GM.PlaySound(pressedSound)
 	await GM.Camera.finish_zoom()
 	_on_button_pressed()
-	get_parent().get_parent().queue_free()
+	#get_parent().get_parent().queue_free()
 	if(GM.MusicSwaps.has(GM.CurrentLevelIndex)):
 		MUSIC_PLAYER.addNextLayer()

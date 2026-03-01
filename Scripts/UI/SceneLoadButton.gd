@@ -5,7 +5,7 @@ extends TextureButton
 @export var pressedSound : String = "uid://cum8qrp0a6l87"
 @export var hideCursorOnPress : bool = false
 
-func _on_button_pressed():
+func _on_button_pressed(playSFX : bool = true):
 	get_tree().paused = false
 	GM.Enemies.clear()
 	#if(hideCursorOnPress):
@@ -14,6 +14,7 @@ func _on_button_pressed():
 		if(sceneLink == "start"):
 			sceneLink = GM.Levels[0]
 		get_tree().change_scene_to_file(sceneLink)
-		GM.PlaySound(pressedSound)
+		if(playSFX):
+			GM.PlaySound(pressedSound)
 	else:
 		printerr("Scene not set")
