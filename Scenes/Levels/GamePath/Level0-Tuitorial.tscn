@@ -38,7 +38,8 @@ position = Vector2(944, 655)
 
 [node name="Label" parent="Sign-WASD/ColorRect" parent_id_path=PackedInt32Array(548049663, 2059062230) index="0" unique_id=390463093]
 text = "WASD - Move
-Hold Left Click - Shoot"
+Hold Left Click - Shoot
+ "
 
 [node name="Sign-Keys" parent="." unique_id=1075865039 instance=ExtResource("7_s6o62")]
 position = Vector2(976.00006, 429)
@@ -46,7 +47,8 @@ position = Vector2(976.00006, 429)
 [node name="Label" parent="Sign-Keys/ColorRect" parent_id_path=PackedInt32Array(1075865039, 2059062230) index="0" unique_id=390463093]
 text = "Collect Keys! 
 Once Collected, Walk Up
-To A Door And Press E"
+To A Door And Press E
+ "
 
 [node name="Sign-Warning" parent="." unique_id=561740516 instance=ExtResource("7_s6o62")]
 position = Vector2(880, 334)
@@ -54,14 +56,16 @@ position = Vector2(880, 334)
 [node name="Label" parent="Sign-Warning/ColorRect" parent_id_path=PackedInt32Array(561740516, 2059062230) index="0" unique_id=390463093]
 text = "Be Warned!
 The Temple's Doors
-Extract A Heavy Toll"
+Extract A Heavy Toll
+ "
 
 [node name="Sign-WiseGuy" parent="." unique_id=261367386 instance=ExtResource("7_s6o62")]
 position = Vector2(1009.00006, 975)
 
 [node name="Label" parent="Sign-WiseGuy/ColorRect" parent_id_path=PackedInt32Array(261367386, 2059062230) index="0" unique_id=390463093]
 text = "Bet You Think You Are
-A Wise Guy, Dontcha"
+A Wise Guy, Dontcha
+ "
 
 [node name="Sign-EasterEgg" parent="." unique_id=460883639 instance=ExtResource("7_s6o62")]
 position = Vector2(270, 400)
@@ -69,7 +73,8 @@ position = Vector2(270, 400)
 [node name="Label" parent="Sign-EasterEgg/ColorRect" parent_id_path=PackedInt32Array(460883639, 2059062230) index="0" unique_id=390463093]
 text = "What You Looking For?
 EASTER EGGS?
-There Are None Here..."
+There Are None Here...
+ "
 
 [node name="Sign-GoEast" parent="." unique_id=855934888 instance=ExtResource("7_s6o62")]
 position = Vector2(1647, 528)
@@ -77,7 +82,8 @@ position = Vector2(1647, 528)
 [node name="Label" parent="Sign-GoEast/ColorRect" parent_id_path=PackedInt32Array(855934888, 2059062230) index="0" unique_id=390463093]
 text = "Where Are You Going?
 The Temple Is North-
-West Of Here...."
+West Of Here....
+ "
 
 [node name="Sign-GoAlone" parent="." unique_id=1772270253 instance=ExtResource("7_s6o62")]
 position = Vector2(368, 879)
@@ -85,7 +91,8 @@ position = Vector2(368, 879)
 [node name="Label" parent="Sign-GoAlone/ColorRect" parent_id_path=PackedInt32Array(1772270253, 2059062230) index="0" unique_id=390463093]
 text = "It Is Dangerous
 To Go Alone!
-Leave This!"
+Leave This!
+ "
 
 [editable path="Sign-WASD"]
 [editable path="Sign-Keys"]
