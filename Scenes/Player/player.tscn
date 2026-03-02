@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://chp1i1t6i8v15" path="res://Scripts/Player/player.gd" id="1_ohjlr"]
 [ext_resource type="Script" uid="uid://bxywthv1o5dv8" path="res://Scripts/Player/camera.gd" id="2_htcer"]
 [ext_resource type="PackedScene" uid="uid://bl301k3ivp44q" path="res://Scenes/UI/hud.tscn" id="2_mtuoh"]
+[ext_resource type="Texture2D" uid="uid://dtn8ieremkxyx" path="res://Art/Player/imgd-player-back-walk.png" id="3_0u5uq"]
 [ext_resource type="Texture2D" uid="uid://cop3rgdrnmyk7" path="res://Art/Player/imgd-player-front-walk (1).png" id="3_dd0ac"]
 [ext_resource type="Script" uid="uid://l2l0awj8jwy5" path="res://Scripts/Player/weapon.gd" id="3_mtuoh"]
 [ext_resource type="Texture2D" uid="uid://gy0641vsi34t" path="res://Art/Player/imgd-player-side-walk.png" id="4_0u5uq"]
@@ -10,6 +11,30 @@
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ohjlr"]
 radius = 8.0
 height = 32.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rcvs5"]
+atlas = ExtResource("3_0u5uq")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h8ma5"]
+atlas = ExtResource("3_0u5uq")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eksi1"]
+atlas = ExtResource("3_0u5uq")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jincj"]
+atlas = ExtResource("3_0u5uq")
+region = Rect2(32, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rqdc0"]
+atlas = ExtResource("3_0u5uq")
+region = Rect2(0, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qr1w5"]
+atlas = ExtResource("3_0u5uq")
+region = Rect2(32, 64, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_jlvik"]
 atlas = ExtResource("3_dd0ac")
@@ -61,6 +86,29 @@ region = Rect2(32, 64, 32, 32)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_n5ynl"]
 animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rcvs5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h8ma5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eksi1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jincj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rqdc0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qr1w5")
+}],
+"loop": true,
+"name": &"walk_back",
+"speed": 10.0
+}, {
 "frames": [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_jlvik")
@@ -134,7 +182,7 @@ color = Color(0, 0, 0, 1)
 [node name="PlayerSprite" type="AnimatedSprite2D" parent="." unique_id=424559763]
 texture_filter = 1
 sprite_frames = SubResource("SpriteFrames_n5ynl")
-animation = &"walk_front"
+animation = &"walk_back"
 
 [node name="Weapon" type="Node2D" parent="." unique_id=225805631]
 script = ExtResource("3_mtuoh")

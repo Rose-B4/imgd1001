@@ -7,16 +7,12 @@ extends Node
 var timeAlive = 0
 
 func _ready() -> void:
-	print("HI")
 	#Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 	if($Control/Buttons/Resume):
 		$Control/Buttons/Resume.grab_focus()
-		print("Resume")
 	elif($Control/Buttons/Play):
 		$Control/Buttons/Play.grab_focus()
-		print("Play")
 	elif($Control/Buttons/MainMenu):
-		print("MainMenu")
 		$Control/Buttons/MainMenu.grab_focus()
 
 

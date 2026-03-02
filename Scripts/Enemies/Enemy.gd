@@ -31,7 +31,11 @@ func _physics_process(delta: float) -> void:
 		$Sprite2D.play("walk_side")
 		$Sprite2D.flip_h = velocity.x < 0
 	elif (abs(velocity.x) < abs(velocity.y)):
-		$Sprite2D.play("walk_front")
+		if(velocity.y > 0):
+			$Sprite2D.play("walk_front")
+		else:
+			$Sprite2D.play("walk_back")
+			
 	
 func processAttack() -> void:
 	attack.ProcessAttack()

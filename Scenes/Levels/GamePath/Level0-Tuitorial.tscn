@@ -30,9 +30,6 @@ position = Vector2(944.00006, 299)
 [node name="Player" parent="." unique_id=608566511 instance=ExtResource("5_l7baa")]
 position = Vector2(944, 688)
 
-[node name="Key" parent="." unique_id=1110280370 instance=ExtResource("6_tum4x")]
-position = Vector2(944, 366)
-
 [node name="Sign-WASD" parent="." unique_id=548049663 instance=ExtResource("7_s6o62")]
 position = Vector2(944, 655)
 
@@ -88,6 +85,9 @@ position = Vector2(368, 879)
 text = "It Is Dangerous
 To Go Alone!
 Leave This!"
+
+[node name="Key" parent="." unique_id=1110280370 instance=ExtResource("6_tum4x")]
+position = Vector2(944, 368)
 
 [editable path="Sign-WASD"]
 [editable path="Sign-Keys"]

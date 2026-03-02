@@ -31,7 +31,7 @@ func _physics_process(delta: float):
 		var menu = PAUSE_MENU.instantiate()
 		add_child(menu)
 	var direction = Input.get_vector("move_left", "move_right", "move_up", "move_down")
-	velocity = (direction * speed * GM.PlayerSpeedMod) * delta
+	velocity = direction * speed * GM.PlayerSpeedMod * delta
 	if canMove == true:
 		move_and_slide()
 	
@@ -39,7 +39,10 @@ func _physics_process(delta: float):
 		$PlayerSprite.play("walk_side");
 		$PlayerSprite.flip_h = velocity.x < 0
 	elif (velocity.length() > 0 && canMove && abs(velocity.x) <= abs(velocity.y)):
-		$PlayerSprite.play("walk_front");
+		if(velocity.y > 0):
+			$PlayerSprite.play("walk_front")
+		elif(velocity.y < 0):
+			$PlayerSprite.play("walk_back")
 	else:
 		$PlayerSprite.pause()
 	
