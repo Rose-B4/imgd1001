@@ -94,8 +94,11 @@ offset_bottom = 69.0
 grow_horizontal = 0
 grow_vertical = 0
 scale = Vector2(0.5, 0.5)
+focus_neighbor_left = NodePath("../FullscreenToggle")
+focus_neighbor_top = NodePath("../Buttons/Quit")
 texture_normal = ExtResource("5_ftsii")
 texture_hover = ExtResource("6_lg1h6")
+texture_focused = ExtResource("6_lg1h6")
 stretch_mode = 4
 
 [node name="Text" type="RichTextLabel" parent="Control/ShaderToggle" unique_id=903926225]
@@ -127,8 +130,12 @@ offset_bottom = 69.0
 grow_horizontal = 0
 grow_vertical = 0
 scale = Vector2(0.5, 0.5)
+focus_neighbor_left = NodePath("../Buttons/Quit")
+focus_neighbor_top = NodePath("../Buttons/Quit")
+focus_neighbor_right = NodePath("../ShaderToggle")
 texture_normal = ExtResource("5_ftsii")
 texture_hover = ExtResource("6_lg1h6")
+texture_focused = ExtResource("6_lg1h6")
 stretch_mode = 4
 
 [node name="Text" type="RichTextLabel" parent="Control/FullscreenToggle" unique_id=2134468163]
@@ -171,8 +178,10 @@ offset_right = 60.0
 offset_bottom = 167.25003
 grow_vertical = 1
 scale = Vector2(1.5, 1.5)
+focus_neighbor_bottom = NodePath("../Version")
 texture_normal = ExtResource("2_4fgt5")
 texture_hover = ExtResource("3_j4kqa")
+texture_focused = ExtResource("3_j4kqa")
 sceneLink = "start"
 pressedSound = "uid://b7tbmbkf7w1lr"
 hideCursorOnPress = true
@@ -188,6 +197,10 @@ anchor_bottom = 1.0
 offset_top = -192.0
 offset_bottom = 0.0
 grow_vertical = 0
+focus_neighbor_left = NodePath("../Credits")
+focus_neighbor_top = NodePath("../Play")
+focus_neighbor_right = NodePath("../Quit")
+focus_neighbor_bottom = NodePath("../../VolumeSlider")
 sceneLink = "uid://k6ymoihod1g3"
 
 [node name="Text" parent="Control/Buttons/Version" index="0" unique_id=2038441203]
@@ -206,6 +219,9 @@ offset_right = 240.0
 offset_bottom = 0.0
 grow_horizontal = 1
 grow_vertical = 0
+focus_neighbor_top = NodePath("../Play")
+focus_neighbor_right = NodePath("../Version")
+focus_neighbor_bottom = NodePath("../../VolumeSlider")
 sceneLink = "uid://dbd85fcutlkim"
 
 [node name="Text" parent="Control/Buttons/Credits" index="0" unique_id=2038441203]
@@ -222,8 +238,13 @@ offset_left = -240.0
 offset_top = -192.0
 grow_horizontal = 0
 grow_vertical = 0
+focus_neighbor_left = NodePath("../Version")
+focus_neighbor_top = NodePath("../Play")
+focus_neighbor_right = NodePath("../../FullscreenToggle")
+focus_neighbor_bottom = NodePath("../../VolumeSlider")
 texture_normal = ExtResource("5_ftsii")
 texture_hover = ExtResource("6_lg1h6")
+texture_focused = ExtResource("6_lg1h6")
 stretch_mode = 4
 
 [node name="Quit Label" type="RichTextLabel" parent="Control/Buttons/Quit" unique_id=56474429]
@@ -253,6 +274,7 @@ offset_top = -49.0
 offset_right = 217.0
 grow_horizontal = 2
 grow_vertical = 0
+focus_neighbor_top = NodePath("../Buttons/Version")
 theme_override_styles/slider = SubResource("StyleBoxFlat_k33u3")
 theme_override_styles/grabber_area = SubResource("StyleBoxFlat_lrjdf")
 theme_override_styles/grabber_area_highlight = SubResource("StyleBoxFlat_wqme5")

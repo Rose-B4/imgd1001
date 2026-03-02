@@ -2,11 +2,28 @@ extends Node
 
 @onready var audioBus : int = AudioServer.get_bus_index("Master")
 
+@export var closeOnEscape : bool = false
+
+var timeAlive = 0
+
 func _ready() -> void:
 	#Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
+	if($Control/Buttons/Resume):
+		$Control/Buttons/Resume.grab_focus()
+	elif($Control/Buttons/Play):
+		$Control/Buttons/Play.grab_focus()
+	elif($Control/Buttons/MainMenu):
+		$Control/Buttons/MainMenu.grab_focus()
+
+
+	
 	if(%VolumeSlider):
 		%VolumeSlider.value = db_to_linear(AudioServer.get_bus_volume_db(audioBus))
 	
+func _process(delta: float) -> void:
+	timeAlive += delta
+	if(Input.is_action_just_pressed("pause") && closeOnEscape && timeAlive > 0.1):
+		_on_resume_pressed()
 
 func _on_quit_pressed() -> void:
 	GM.PlaySound("uid://cum8qrp0a6l87")

@@ -19,6 +19,7 @@ grow_horizontal = 2
 grow_vertical = 2
 texture_normal = ExtResource("1_s520j")
 texture_hover = ExtResource("2_imijf")
+texture_focused = ExtResource("2_imijf")
 stretch_mode = 5
 script = ExtResource("3_nni40")
 buttonType = 1
