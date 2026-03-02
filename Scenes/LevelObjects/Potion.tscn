@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://er4snc082fho"]
+
+[ext_resource type="Script" uid="uid://ccwwl8j34e10v" path="res://scripts/LevelObjects/potion.gd" id="1_wv1o5"]
+[ext_resource type="Texture2D" uid="uid://dvgfmy6vtvjji" path="res://Art/DemoArt/slime_body.png" id="2_qd2gf"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_qd2gf"]
+
+[node name="Potion" type="Area2D" unique_id=1179281800]
+script = ExtResource("1_wv1o5")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1385588528]
+scale = Vector2(0.19444445, 0.18888889)
+texture = ExtResource("2_qd2gf")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1199787473]
+z_index = -1
+shape = SubResource("CircleShape2D_qd2gf")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
