@@ -105,7 +105,7 @@ animations = [{
 }],
 "loop": true,
 "name": &"walk_side",
-"speed": 5.0
+"speed": 10.0
 }]
 
 [node name="Player" type="CharacterBody2D" unique_id=608566511]
@@ -134,7 +134,7 @@ color = Color(0, 0, 0, 1)
 [node name="PlayerSprite" type="AnimatedSprite2D" parent="." unique_id=424559763]
 texture_filter = 1
 sprite_frames = SubResource("SpriteFrames_n5ynl")
-animation = &"walk_side"
+animation = &"walk_front"
 
 [node name="Weapon" type="Node2D" parent="." unique_id=225805631]
 script = ExtResource("3_mtuoh")
