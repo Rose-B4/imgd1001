@@ -58,7 +58,7 @@ grow_horizontal = 1
 grow_vertical = 1
 sceneLink = "uid://dq2e1hsdajhr5"
 
-[node name="TextBox" parent="Control/Buttons/MainMenu" index="0" unique_id=524753991]
+[node name="Text" parent="Control/Buttons/MainMenu" index="0" unique_id=2038441203]
 text = "Main
 Menu"
 
@@ -74,20 +74,21 @@ texture_normal = ExtResource("6_2n5ke")
 texture_hover = ExtResource("7_ntirp")
 stretch_mode = 4
 
-[node name="Quit Label" type="Label" parent="Control/Buttons/Quit" unique_id=16311625]
+[node name="Quit Label" type="RichTextLabel" parent="Control/Buttons/Quit" unique_id=1464726954]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_fonts/font = ExtResource("5_pu2ms")
-theme_override_font_sizes/font_size = 30
+mouse_filter = 2
+theme_override_fonts/normal_font = ExtResource("5_pu2ms")
+theme_override_font_sizes/normal_font_size = 30
 text = "Quit"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Title" type="Label" parent="Control" unique_id=1949011953]
+[node name="Title" type="RichTextLabel" parent="Control" unique_id=1627748402]
 layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
@@ -97,13 +98,12 @@ offset_top = 135.0
 offset_right = 881.5
 offset_bottom = 236.0
 grow_horizontal = 2
-theme_override_colors/font_color = Color(1, 0, 1, 1)
-theme_override_fonts/font = ExtResource("5_pu2ms")
-theme_override_font_sizes/font_size = 100
+mouse_filter = 2
+theme_override_colors/default_color = Color(1, 0, 1, 1)
+theme_override_fonts/normal_font = ExtResource("5_pu2ms")
+theme_override_font_sizes/normal_font_size = 100
 text = "Game Over"
 horizontal_alignment = 1
-
-[node name="Node" type="Node" parent="." unique_id=1911230755]
 
 [connection signal="pressed" from="Control/Buttons/MainMenu" to="." method="resetGame"]
 [connection signal="pressed" from="Control/Buttons/Quit" to="." method="_on_quit_pressed"]

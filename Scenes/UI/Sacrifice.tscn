@@ -52,7 +52,7 @@ texture_normal = ExtResource("7_06680")
 texture_hover = ExtResource("8_077nn")
 buttonType = 2
 
-[node name="TextBox" parent="Control/DamageSacrifice" index="0" unique_id=1947435519]
+[node name="TextBox" parent="Control/DamageSacrifice" index="0" unique_id=1221776301]
 text = "DAMAGE"
 
 [node name="SpeedSacrifice" parent="Control" unique_id=532986082 instance=ExtResource("3_25oe0")]
@@ -72,7 +72,7 @@ texture_normal = ExtResource("3_7e4le")
 texture_hover = ExtResource("4_gfkqu")
 buttonType = 0
 
-[node name="TextBox" parent="Control/SpeedSacrifice" index="0" unique_id=1947435519]
+[node name="TextBox" parent="Control/SpeedSacrifice" index="0" unique_id=1221776301]
 text = "SPEED"
 
 [node name="ATKSoeedSacrifice" parent="Control" unique_id=1846556321 instance=ExtResource("3_25oe0")]
@@ -92,7 +92,7 @@ texture_normal = ExtResource("5_7bsk0")
 texture_hover = ExtResource("6_bv4ov")
 buttonType = 3
 
-[node name="TextBox" parent="Control/ATKSoeedSacrifice" index="0" unique_id=1947435519]
+[node name="TextBox" parent="Control/ATKSoeedSacrifice" index="0" unique_id=1221776301]
 text = "ATK SPEED"
 
 [node name="TitleText" type="ColorRect" parent="Control" unique_id=1523406769]
@@ -106,15 +106,15 @@ grow_horizontal = 2
 grow_vertical = 0
 color = Color(0.6499996, 0, 1, 0.28235295)
 
-[node name="Text" type="Label" parent="Control/TitleText" unique_id=1509768417]
+[node name="Text" type="RichTextLabel" parent="Control/TitleText" unique_id=217853438]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_fonts/font = ExtResource("5_ta6b7")
-theme_override_font_sizes/font_size = 47
+theme_override_fonts/normal_font = ExtResource("5_ta6b7")
+theme_override_font_sizes/normal_font_size = 47
 text = "One Cannot Make Progress Without Sacrifice
 Choose Something To Lose"
 horizontal_alignment = 1

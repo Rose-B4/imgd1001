@@ -157,16 +157,16 @@ grow_horizontal = 0
 grow_vertical = 1
 sceneLink = "uid://dq2e1hsdajhr5"
 
-[node name="Text" parent="Control/SceneLoadButton" index="0" unique_id=524753991]
+[node name="Text" parent="Control/SceneLoadButton" index="0" unique_id=2038441203]
 text = "Back"
 
-[node name="Scroll" type="Label" parent="Control" unique_id=1108353141]
+[node name="Scroll" type="RichTextLabel" parent="Control" unique_id=1008587841]
 layout_mode = 0
 offset_left = 1803.0
 offset_top = 942.0
 offset_right = 1882.0
 offset_bottom = 1074.0
-theme_override_font_sizes/font_size = 30
+theme_override_font_sizes/normal_font_size = 30
 text = "Scroll
 |
 V"
