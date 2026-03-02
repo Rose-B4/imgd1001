@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bualjj1tveisk"]
 
-[ext_resource type="Script" uid="uid://bam1vnak5jxif" path="res://Scripts/Enemies/EnemyProjectile.gd" id="1_wa8lj"]
+[ext_resource type="Script" uid="uid://bam1vnak5jxif" path="res://scripts/Enemies/EnemyProjectile.gd" id="1_wa8lj"]
 [ext_resource type="Texture2D" uid="uid://btvmtakyd7mq1" path="res://Art/Enemy/enemy_atk0.png" id="2_wa8lj"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_wa8lj"]
@@ -28,7 +28,7 @@ alpha_curve = SubResource("CurveTexture_vatw8")
 [node name="EnemyProjectile" type="Area2D" unique_id=1481300981]
 input_pickable = false
 script = ExtResource("1_wa8lj")
-speed = 250
+speed = 175.0
 damage = 5.0
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=778787263]
