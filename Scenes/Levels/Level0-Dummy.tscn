@@ -23,7 +23,7 @@ tile_set = ExtResource("2_eukxe")
 
 [node name="Decorations" type="TileMapLayer" parent="." unique_id=1556574096]
 texture_filter = 1
-tile_map_data = PackedByteArray("AAAYABUAAAAFAAEAAAAhAA0AAAAFAAEAAAAZAAwAAAAFAAEAAAAjABQAAAAHAAMAAFAjAAwAAAAHAAMAAFAjAA8AAAAHAAMAAFAZAAoAAAAHAAMAAAAhAAoAAAAHAAMAAAAfAAoAAAAHAAMAAAAZABYAAAAHAAMAADAgABYAAAAHAAMAADAXABAAAAAHAAMAAGAXABMAAAAHAAMAAGAXABIAAAAHAAMAAGAXAAwAAAAHAAMAAGAiABMAAAAGAAEAAAAYAA8AAAAGAAEAAAAgAAsAAAAGAAEAAAAZABIAAAAFAAIAAAAgABIAAAAFAAIAAAAcAA4AAAAFAAIAAAA=")
+tile_map_data = PackedByteArray("AAAYABUAAAAFAAEAAAAhAA0AAAAFAAEAAAAjABQAAAAHAAMAAFAjAAwAAAAHAAMAAFAjAA8AAAAHAAMAAFAZAAoAAAAHAAMAAAAhAAoAAAAHAAMAAAAfAAoAAAAHAAMAAAAZABYAAAAHAAMAADAgABYAAAAHAAMAADAXABAAAAAHAAMAAGAXABMAAAAHAAMAAGAXABIAAAAHAAMAAGAXAAwAAAAHAAMAAGAiABMAAAAGAAEAAAAYAA8AAAAGAAEAAAAgAAsAAAAGAAEAAAAZABIAAAAFAAIAAAAgABIAAAAFAAIAAAAcAA4AAAAFAAIAAAA=")
 tile_set = ExtResource("2_eukxe")
 
 [node name="EntranceDoor" parent="." unique_id=1496817238 instance=ExtResource("3_tcg70")]
@@ -41,14 +41,20 @@ position = Vector2(944, 528)
 [node name="Sign-Tip" parent="." unique_id=548049663 instance=ExtResource("7_xl2aq")]
 position = Vector2(943, 617)
 
-[node name="Label" parent="Sign-Tip/ColorRect" parent_id_path=PackedInt32Array(548049663, 2059062230) index="0" unique_id=390463093]
+[node name="Label" parent="Sign-Tip/ColorRect" parent_id_path=PackedInt32Array(548049663, 2059062230) index="0" unique_id=117059843]
 text = "Shoot Enemies To
 Defeat Them"
 
 [node name="ContactDamageTrap" parent="." unique_id=1336071698 instance=ExtResource("7_y4imu")]
-position = Vector2(784, 528)
+position = Vector2(816, 656)
 
 [node name="ContactDamageTrap2" parent="." unique_id=91155846 instance=ExtResource("7_y4imu")]
-position = Vector2(1104, 528)
+position = Vector2(1072, 656)
+
+[node name="ContactDamageTrap3" parent="." unique_id=1208198264 instance=ExtResource("7_y4imu")]
+position = Vector2(816, 400)
+
+[node name="ContactDamageTrap4" parent="." unique_id=968064759 instance=ExtResource("7_y4imu")]
+position = Vector2(1072, 400)
 
 [editable path="Sign-Tip"]
