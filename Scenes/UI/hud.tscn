@@ -36,7 +36,7 @@ offset_right = -157.0
 offset_bottom = 154.0
 texture = ExtResource("3_vsu76")
 
-[node name="Label2" parent="Control/DamageStat" index="1" unique_id=2127252856]
+[node name="Title" parent="Control/DamageStat" index="1" unique_id=652378399]
 text = "Damage"
 
 [node name="SpeedStat" parent="Control" unique_id=280648447 instance=ExtResource("2_ny26j")]
@@ -47,7 +47,7 @@ offset_right = -307.0
 offset_bottom = 154.0
 texture = ExtResource("4_ux5h0")
 
-[node name="Label2" parent="Control/SpeedStat" index="1" unique_id=2127252856]
+[node name="Title" parent="Control/SpeedStat" index="1" unique_id=652378399]
 text = "Speed"
 
 [node name="ATKSpeedStat" parent="Control" unique_id=1163224162 instance=ExtResource("2_ny26j")]
@@ -58,21 +58,23 @@ offset_right = -457.0
 offset_bottom = 154.0
 texture = ExtResource("5_vsu76")
 
-[node name="Label2" parent="Control/ATKSpeedStat" index="1" unique_id=2127252856]
+[node name="Title" parent="Control/ATKSpeedStat" index="1" unique_id=652378399]
 text = "ATK Speed"
 
-[node name="KeyBinds" type="Label" parent="Control" unique_id=1913531353]
+[node name="KeyBinds" type="RichTextLabel" parent="Control" unique_id=1586418468]
 layout_mode = 1
 offset_left = 21.0
 offset_top = 115.0
 offset_right = 733.0
-offset_bottom = 184.0
-theme_override_fonts/font = ExtResource("7_mqf2c")
-theme_override_font_sizes/font_size = 20
+offset_bottom = 251.0
+mouse_filter = 2
+theme_override_fonts/normal_font = ExtResource("7_mqf2c")
+theme_override_font_sizes/normal_font_size = 20
 text = "WASD - Move
 LMB - Shoot
 E- Use Key
 ESC - Pause"
+scroll_active = false
 
 [node name="HealthBar" parent="Control" unique_id=1693335232 instance=ExtResource("2_ux5h0")]
 layout_mode = 0

@@ -57,7 +57,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="Title" type="Label" parent="Control" unique_id=1949011953]
+[node name="Title" type="RichTextLabel" parent="Control" unique_id=1583620198]
 layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
@@ -67,9 +67,10 @@ offset_top = 135.0
 offset_right = 881.5
 offset_bottom = 236.0
 grow_horizontal = 2
-theme_override_colors/font_color = Color(1, 0, 1, 1)
-theme_override_fonts/font = ExtResource("4_anmaw")
-theme_override_font_sizes/font_size = 100
+mouse_filter = 2
+theme_override_colors/default_color = Color(1, 0, 1, 1)
+theme_override_fonts/normal_font = ExtResource("4_anmaw")
+theme_override_font_sizes/normal_font_size = 100
 text = "Beatdown Breakdown"
 horizontal_alignment = 1
 
@@ -97,15 +98,16 @@ texture_normal = ExtResource("5_ftsii")
 texture_hover = ExtResource("6_lg1h6")
 stretch_mode = 4
 
-[node name="Text" type="Label" parent="Control/ShaderToggle" unique_id=1632872719]
+[node name="Text" type="RichTextLabel" parent="Control/ShaderToggle" unique_id=903926225]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_fonts/font = ExtResource("4_anmaw")
-theme_override_font_sizes/font_size = 21
+mouse_filter = 2
+theme_override_fonts/normal_font = ExtResource("4_anmaw")
+theme_override_font_sizes/normal_font_size = 20
 text = "Toggle
 CRT Shader"
 horizontal_alignment = 1
@@ -142,8 +144,7 @@ sceneLink = "start"
 pressedSound = "uid://b7tbmbkf7w1lr"
 hideCursorOnPress = true
 
-[node name="TextBox" parent="Control/Buttons/Play" index="0" unique_id=524753991]
-theme_override_font_sizes/font_size = 40
+[node name="Text" parent="Control/Buttons/Play" index="0" unique_id=2038441203]
 text = "START"
 
 [node name="Version" parent="Control/Buttons" unique_id=222593659 instance=ExtResource("5_lrjdf")]
@@ -156,7 +157,7 @@ offset_bottom = 0.0
 grow_vertical = 0
 sceneLink = "uid://k6ymoihod1g3"
 
-[node name="TextBox" parent="Control/Buttons/Version" index="0" unique_id=524753991]
+[node name="Text" parent="Control/Buttons/Version" index="0" unique_id=2038441203]
 text = "Version"
 
 [node name="Credits" parent="Control/Buttons" unique_id=1203754329 instance=ExtResource("5_lrjdf")]
@@ -174,7 +175,7 @@ grow_horizontal = 1
 grow_vertical = 0
 sceneLink = "uid://dbd85fcutlkim"
 
-[node name="TextBox" parent="Control/Buttons/Credits" index="0" unique_id=524753991]
+[node name="Text" parent="Control/Buttons/Credits" index="0" unique_id=2038441203]
 text = "Credits"
 
 [node name="Quit" type="TextureButton" parent="Control/Buttons" unique_id=1214246378]
@@ -192,15 +193,16 @@ texture_normal = ExtResource("5_ftsii")
 texture_hover = ExtResource("6_lg1h6")
 stretch_mode = 4
 
-[node name="Quit Label" type="Label" parent="Control/Buttons/Quit" unique_id=16311625]
+[node name="Quit Label" type="RichTextLabel" parent="Control/Buttons/Quit" unique_id=56474429]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_fonts/font = ExtResource("4_anmaw")
-theme_override_font_sizes/font_size = 30
+mouse_filter = 2
+theme_override_fonts/normal_font = ExtResource("4_anmaw")
+theme_override_font_sizes/normal_font_size = 30
 text = "Quit"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -225,7 +227,7 @@ max_value = 1.0
 step = 0.05
 value = 0.5
 
-[node name="VolumeText" type="Label" parent="Control/VolumeSlider" unique_id=1328687470]
+[node name="VolumeText" type="RichTextLabel" parent="Control/VolumeSlider" unique_id=1479633361]
 layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
@@ -234,9 +236,10 @@ offset_left = -230.75
 offset_right = 230.75
 offset_bottom = 86.0
 grow_horizontal = 2
-theme_override_colors/font_color = Color(1, 0, 1, 1)
-theme_override_fonts/font = ExtResource("4_anmaw")
-theme_override_font_sizes/font_size = 20
+mouse_filter = 2
+theme_override_colors/default_color = Color(1, 0, 1, 1)
+theme_override_fonts/normal_font = ExtResource("4_anmaw")
+theme_override_font_sizes/normal_font_size = 20
 text = "Volume"
 horizontal_alignment = 1
 
