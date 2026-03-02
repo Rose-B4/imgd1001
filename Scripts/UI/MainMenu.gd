@@ -15,6 +15,10 @@ func _on_quit_pressed() -> void:
 
 func _on_shader_toggle_pressed() -> void:
 	CrtShaderOverlay.visible = !CrtShaderOverlay.visible
+	
+func _on_fullscreen_pressed() -> void:
+	var mode = DisplayServer.WINDOW_MODE_FULLSCREEN if DisplayServer.window_get_mode() == DisplayServer.WINDOW_MODE_WINDOWED || DisplayServer.window_get_mode() == DisplayServer.WINDOW_MODE_MAXIMIZED else DisplayServer.WINDOW_MODE_WINDOWED 
+	DisplayServer.window_set_mode(mode)
 
 
 func _on_volume_changed(value: float) -> void:

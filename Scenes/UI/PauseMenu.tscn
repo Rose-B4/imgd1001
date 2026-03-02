@@ -156,15 +156,16 @@ vertical_alignment = 1
 
 [node name="ShaderToggle" type="TextureButton" parent="Control/Buttons" unique_id=763866180]
 layout_mode = 1
-anchors_preset = 7
-anchor_left = 0.5
+anchors_preset = 3
+anchor_left = 1.0
 anchor_top = 1.0
-anchor_right = 0.5
+anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = -120.0
-offset_top = -192.0
-offset_right = 120.0
-grow_horizontal = 2
+offset_left = -388.1085
+offset_top = -192.00012
+offset_right = -148.10852
+offset_bottom = -0.00012207031
+grow_horizontal = 0
 grow_vertical = 0
 texture_normal = ExtResource("4_p8na2")
 texture_hover = ExtResource("5_1uuo4")
@@ -182,6 +183,35 @@ theme_override_fonts/normal_font = ExtResource("2_qjuxo")
 theme_override_font_sizes/normal_font_size = 20
 text = "Toggle
 CRT Shader"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="FullscreenToggle" type="TextureButton" parent="Control/Buttons" unique_id=459682552]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 148.11
+offset_top = -192.00012
+offset_right = 388.11
+offset_bottom = -0.00012207031
+grow_vertical = 0
+texture_normal = ExtResource("4_p8na2")
+texture_hover = ExtResource("5_1uuo4")
+stretch_mode = 4
+
+[node name="Label" type="RichTextLabel" parent="Control/Buttons/FullscreenToggle" unique_id=715167741]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_fonts/normal_font = ExtResource("2_qjuxo")
+theme_override_font_sizes/normal_font_size = 20
+text = "Toggle
+FullScreen"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -243,6 +273,7 @@ horizontal_alignment = 1
 [connection signal="pressed" from="Control/Buttons/Resume" to="." method="_on_resume_pressed"]
 [connection signal="pressed" from="Control/Buttons/Quit" to="." method="_on_quit_pressed"]
 [connection signal="pressed" from="Control/Buttons/ShaderToggle" to="." method="_on_shader_toggle_pressed"]
+[connection signal="pressed" from="Control/Buttons/FullscreenToggle" to="." method="_on_fullscreen_pressed"]
 [connection signal="value_changed" from="Control/VolumeSlider" to="." method="_on_volume_changed"]
 
 [editable path="Control/Buttons/MainMenu"]
