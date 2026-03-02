@@ -1,6 +1,8 @@
 class_name Enemy
 extends CharacterBody2D
 
+
+
 @export var maxHealth : float = 3
 @onready var currentHealth : float = maxHealth
 @export var contactDamage : float = 0
@@ -36,6 +38,8 @@ func processAttack() -> void:
 
 func takeDamage(damage : float = 1):
 	maxHealth-=damage
+	modulate = Color(1.0, 0.0, 0.0)
+
 	if(maxHealth <= 0):
 		GM.RemoveEnemy(self)
 		const PARTICLE = preload("res://Scenes/Particles/EnemyDeathParticle.tscn")
@@ -43,6 +47,8 @@ func takeDamage(damage : float = 1):
 		get_parent().add_child(newParticle)
 		newParticle.global_position = global_position
 		queue_free()
+	await get_tree().create_timer(.2, false).timeout
+	modulate = Color(1.0, 1.0, 1.0, 1.0)
 
 func _on_contact_damage_hitbox_entered(body: Node2D) -> void:
 	if(body is not PlayerController):
