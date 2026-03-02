@@ -30,4 +30,4 @@ position = Vector2(944, 719)
 position = Vector2(944, 679)
 
 [node name="Boss" parent="." unique_id=1483192719 instance=ExtResource("3_m47pf")]
-position = Vector2(944, 528)
+position = Vector2(944, 492)

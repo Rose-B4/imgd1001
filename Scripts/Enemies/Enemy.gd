@@ -23,6 +23,14 @@ func _physics_process(delta: float) -> void:
 	if(dealingContactDamage):
 		GM.Player.take_damage(contactDamage)
 	
+	if(velocity == Vector2.ZERO):
+		$Sprite2D.pause()
+	elif (abs(velocity.x) > abs(velocity.y)):
+		$Sprite2D.play("walk_side")
+		$Sprite2D.flip_h = velocity.x < 0
+	elif (abs(velocity.x) < abs(velocity.y)):
+		$Sprite2D.play("walk_front")
+	
 func processAttack() -> void:
 	attack.ProcessAttack()
 

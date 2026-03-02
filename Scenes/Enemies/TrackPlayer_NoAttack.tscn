@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cfapkonrvnur6"]
 
 [ext_resource type="Script" uid="uid://dox6jhv1bqtvi" path="res://Scripts/Enemies/Enemy.gd" id="1_qspba"]
-[ext_resource type="Texture2D" uid="uid://pmkij3cfg6yj" path="res://Art/PlaceHolder/placeholder.png" id="2_t2khi"]
+[ext_resource type="SpriteFrames" uid="uid://c0j12sf605me2" path="res://Art/Enemy/RedEnemy.tres" id="2_qspba"]
 [ext_resource type="Script" uid="uid://co2u0v41gp2w3" path="res://Scripts/Enemies/Movement/eMovement_WalkTowardsPlayer.gd" id="3_ggvb7"]
 [ext_resource type="Script" uid="uid://br2by5nate77j" path="res://Scripts/Enemies/EnemyAttack.gd" id="4_6x03r"]
 
@@ -11,6 +11,7 @@
 size = Vector2(22, 22)
 
 [node name="TrackPlayer_NoAttack" type="CharacterBody2D" unique_id=1510504867]
+texture_filter = 1
 collision_layer = 2
 collision_mask = 3
 input_pickable = true
@@ -20,11 +21,11 @@ contactDamage = 5.0
 [node name="SolidCollider" type="CollisionShape2D" parent="." unique_id=666651556]
 shape = SubResource("RectangleShape2D_wv7yy")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=554575529]
-modulate = Color(0.8666668, 0, 1, 1)
+[node name="Sprite2D" type="AnimatedSprite2D" parent="." unique_id=652453876]
+texture_filter = 1
 position = Vector2(-9.536743e-07, 0)
-scale = Vector2(0.040160637, 0.04494382)
-texture = ExtResource("2_t2khi")
+sprite_frames = ExtResource("2_qspba")
+animation = &"walk_side"
 
 [node name="Movement" type="Node2D" parent="." unique_id=1677228728]
 script = ExtResource("3_ggvb7")
