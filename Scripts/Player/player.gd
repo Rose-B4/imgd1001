@@ -58,6 +58,8 @@ func take_damage(damage_taken: float):
 	get_parent().add_child(bloodParticle)
 
 	GM.PlayerCurrentHealth -= damage_taken
+	if(GM.PlayerCurrentHealth > 0 && GM.PlayerCurrentHealth < 1):
+		GM.PlayerCurrentHealth = 1
 	GM.PlaySound("uid://cc6d7wsgujlsi",3)
 	
 	await get_tree().process_frame

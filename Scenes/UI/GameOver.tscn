@@ -72,6 +72,7 @@ offset_bottom = 192.0
 grow_horizontal = 0
 texture_normal = ExtResource("6_2n5ke")
 texture_hover = ExtResource("7_ntirp")
+texture_focused = ExtResource("7_ntirp")
 stretch_mode = 4
 
 [node name="Quit Label" type="RichTextLabel" parent="Control/Buttons/Quit" unique_id=1464726954]

@@ -37,8 +37,8 @@ position = Vector2(944, 366)
 position = Vector2(944, 655)
 
 [node name="Label" parent="Sign-WASD/ColorRect" parent_id_path=PackedInt32Array(548049663, 2059062230) index="0" unique_id=117059843]
-text = "WASD - Move
-Hold Left Click - Shoot"
+text = "[WASD]-Move
+Hold [Left Click]-Shoot"
 
 [node name="Sign-Keys" parent="." unique_id=1075865039 instance=ExtResource("7_s6o62")]
 position = Vector2(976.00006, 429)
@@ -46,7 +46,7 @@ position = Vector2(976.00006, 429)
 [node name="Label" parent="Sign-Keys/ColorRect" parent_id_path=PackedInt32Array(1075865039, 2059062230) index="0" unique_id=117059843]
 text = "Collect Keys! 
 Once Collected, Walk Up
-To A Door And Press E
+To A Door And Press [E]
 "
 
 [node name="Sign-Warning" parent="." unique_id=561740516 instance=ExtResource("7_s6o62")]
