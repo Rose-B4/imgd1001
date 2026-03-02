@@ -35,7 +35,7 @@ offset_right = 43.333336
 offset_bottom = -8.666668
 script = ExtResource("2_0bd8e")
 
-[node name="Label" type="Label" parent="ColorRect" unique_id=390463093]
+[node name="Label" type="RichTextLabel" parent="ColorRect" unique_id=117059843]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -45,13 +45,12 @@ offset_bottom = 162.0
 grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(0.1, 0.1)
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_fonts/font = ExtResource("2_8jpbu")
-theme_override_font_sizes/font_size = 40
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_fonts/normal_font = ExtResource("2_8jpbu")
+theme_override_font_sizes/normal_font_size = 40
 text = "I am signed"
 horizontal_alignment = 1
 vertical_alignment = 1
-autowrap_mode = 3
 
 [connection signal="body_entered" from="Area2D" to="ColorRect" method="_on_area_2d_body_entered"]
 [connection signal="body_exited" from="Area2D" to="ColorRect" method="_on_area_2d_body_exited"]
