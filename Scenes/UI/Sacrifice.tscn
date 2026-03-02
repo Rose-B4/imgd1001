@@ -50,6 +50,7 @@ grow_horizontal = 0
 grow_vertical = 1
 texture_normal = ExtResource("7_06680")
 texture_hover = ExtResource("8_077nn")
+texture_focused = ExtResource("8_077nn")
 buttonType = 2
 
 [node name="TextBox" parent="Control/DamageSacrifice" index="0" unique_id=1221776301]
@@ -70,6 +71,7 @@ grow_horizontal = 1
 grow_vertical = 0
 texture_normal = ExtResource("3_7e4le")
 texture_hover = ExtResource("4_gfkqu")
+texture_focused = ExtResource("4_gfkqu")
 buttonType = 0
 
 [node name="TextBox" parent="Control/SpeedSacrifice" index="0" unique_id=1221776301]
@@ -90,6 +92,7 @@ grow_horizontal = 0
 grow_vertical = 0
 texture_normal = ExtResource("5_7bsk0")
 texture_hover = ExtResource("6_bv4ov")
+texture_focused = ExtResource("6_bv4ov")
 buttonType = 3
 
 [node name="TextBox" parent="Control/ATKSoeedSacrifice" index="0" unique_id=1221776301]

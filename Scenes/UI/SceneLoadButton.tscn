@@ -20,6 +20,7 @@ grow_horizontal = 2
 grow_vertical = 2
 texture_normal = ExtResource("1_ibyub")
 texture_hover = ExtResource("2_k42mu")
+texture_focused = ExtResource("2_k42mu")
 stretch_mode = 4
 script = ExtResource("3_k42mu")
 
@@ -30,6 +31,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+focus_mode = 0
 mouse_filter = 2
 theme_override_fonts/normal_font = ExtResource("3_33y02")
 theme_override_font_sizes/normal_font_size = 30

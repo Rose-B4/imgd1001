@@ -6,6 +6,7 @@ enum sacrificeType{SPEED, HEALTH, DAMAGE, ATTACK}
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	sceneLink = GM.Levels[GM.CurrentLevelIndex+1]
+	super()
 
 func _on_pressed():
 	# speed

@@ -48,6 +48,7 @@ corner_detail = 6
 process_mode = 3
 layer = 10
 script = ExtResource("1_85qas")
+closeOnEscape = true
 
 [node name="Control" type="Control" parent="." unique_id=190806013]
 texture_filter = 1
@@ -81,6 +82,39 @@ offset_bottom = 239.0
 grow_horizontal = 2
 grow_vertical = 2
 
+[node name="Resume" type="TextureButton" parent="Control/Buttons" unique_id=1203754329]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -120.0
+offset_right = 120.0
+offset_bottom = 192.0
+grow_horizontal = 2
+focus_neighbor_left = NodePath("../MainMenu")
+focus_neighbor_right = NodePath("../Quit")
+focus_neighbor_bottom = NodePath("../FullscreenToggle")
+texture_normal = ExtResource("7_e6kvg")
+texture_hover = ExtResource("8_rkfds")
+texture_focused = ExtResource("8_rkfds")
+stretch_mode = 4
+
+[node name="Text" type="RichTextLabel" parent="Control/Buttons/Resume" unique_id=459358356]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+mouse_filter = 2
+theme_override_fonts/normal_font = ExtResource("2_qjuxo")
+theme_override_font_sizes/normal_font_size = 30
+text = "Resume"
+horizontal_alignment = 1
+vertical_alignment = 1
+
 [node name="MainMenu" parent="Control/Buttons" unique_id=148043645 instance=ExtResource("6_kpum6")]
 layout_mode = 1
 anchors_preset = 0
@@ -94,39 +128,17 @@ offset_right = 240.0
 offset_bottom = 192.0
 grow_horizontal = 1
 grow_vertical = 1
+focus_neighbor_left = NodePath("../Quit")
+focus_neighbor_right = NodePath("../Resume")
+focus_neighbor_bottom = NodePath("../FullscreenToggle")
+texture_focused = ExtResource("5_1uuo4")
 sceneLink = "uid://dq2e1hsdajhr5"
+pressedSound = "uid://cum8qrp0a6l87"
+hideCursorOnPress = false
 
 [node name="Text" parent="Control/Buttons/MainMenu" index="0" unique_id=2038441203]
 text = "Main
 Menu"
-
-[node name="Resume" type="TextureButton" parent="Control/Buttons" unique_id=1203754329]
-texture_filter = 1
-layout_mode = 1
-anchors_preset = 5
-anchor_left = 0.5
-anchor_right = 0.5
-offset_left = -120.0
-offset_right = 120.0
-offset_bottom = 192.0
-grow_horizontal = 2
-texture_normal = ExtResource("7_e6kvg")
-texture_hover = ExtResource("8_rkfds")
-stretch_mode = 4
-
-[node name="Text" type="RichTextLabel" parent="Control/Buttons/Resume" unique_id=459358356]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-mouse_filter = 2
-theme_override_fonts/normal_font = ExtResource("2_qjuxo")
-theme_override_font_sizes/normal_font_size = 30
-text = "Resume"
-horizontal_alignment = 1
-vertical_alignment = 1
 
 [node name="Quit" type="TextureButton" parent="Control/Buttons" unique_id=1214246378]
 layout_mode = 1
@@ -136,8 +148,12 @@ anchor_right = 1.0
 offset_left = -240.0
 offset_bottom = 192.0
 grow_horizontal = 0
+focus_neighbor_left = NodePath("../Resume")
+focus_neighbor_right = NodePath("../MainMenu")
+focus_neighbor_bottom = NodePath("../ShaderToggle")
 texture_normal = ExtResource("4_p8na2")
 texture_hover = ExtResource("5_1uuo4")
+texture_focused = ExtResource("5_1uuo4")
 stretch_mode = 4
 
 [node name="Quit Label" type="RichTextLabel" parent="Control/Buttons/Quit" unique_id=1654784575]
@@ -147,6 +163,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+focus_mode = 0
 mouse_filter = 2
 theme_override_fonts/normal_font = ExtResource("2_qjuxo")
 theme_override_font_sizes/normal_font_size = 30
@@ -167,8 +184,12 @@ offset_right = -148.10852
 offset_bottom = -0.00012207031
 grow_horizontal = 0
 grow_vertical = 0
+focus_neighbor_left = NodePath("../FullscreenToggle")
+focus_neighbor_top = NodePath("../Resume")
+focus_neighbor_bottom = NodePath("../../VolumeSlider")
 texture_normal = ExtResource("4_p8na2")
 texture_hover = ExtResource("5_1uuo4")
+texture_focused = ExtResource("5_1uuo4")
 stretch_mode = 4
 
 [node name="Label" type="RichTextLabel" parent="Control/Buttons/ShaderToggle" unique_id=862380941]
@@ -178,6 +199,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+focus_mode = 0
 mouse_filter = 2
 theme_override_fonts/normal_font = ExtResource("2_qjuxo")
 theme_override_font_sizes/normal_font_size = 20
@@ -196,8 +218,11 @@ offset_top = -192.00012
 offset_right = 388.11
 offset_bottom = -0.00012207031
 grow_vertical = 0
+focus_neighbor_right = NodePath("../ShaderToggle")
+focus_neighbor_bottom = NodePath("../../VolumeSlider")
 texture_normal = ExtResource("4_p8na2")
 texture_hover = ExtResource("5_1uuo4")
+texture_focused = ExtResource("5_1uuo4")
 stretch_mode = 4
 
 [node name="Label" type="RichTextLabel" parent="Control/Buttons/FullscreenToggle" unique_id=715167741]
@@ -207,6 +232,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+focus_mode = 0
 mouse_filter = 2
 theme_override_fonts/normal_font = ExtResource("2_qjuxo")
 theme_override_font_sizes/normal_font_size = 20
@@ -225,6 +251,7 @@ offset_top = 135.0
 offset_right = 881.5
 offset_bottom = 236.0
 grow_horizontal = 2
+focus_mode = 0
 mouse_filter = 2
 theme_override_colors/default_color = Color(1, 0, 1, 1)
 theme_override_fonts/normal_font = ExtResource("2_qjuxo")
@@ -262,6 +289,7 @@ offset_left = -230.75
 offset_right = 230.75
 offset_bottom = 86.0
 grow_horizontal = 2
+focus_mode = 0
 mouse_filter = 2
 theme_override_colors/default_color = Color(1, 0, 1, 1)
 theme_override_fonts/normal_font = ExtResource("2_qjuxo")
@@ -269,8 +297,8 @@ theme_override_font_sizes/normal_font_size = 20
 text = "Volume"
 horizontal_alignment = 1
 
-[connection signal="pressed" from="Control/Buttons/MainMenu" to="." method="resetGame"]
 [connection signal="pressed" from="Control/Buttons/Resume" to="." method="_on_resume_pressed"]
+[connection signal="pressed" from="Control/Buttons/MainMenu" to="." method="resetGame"]
 [connection signal="pressed" from="Control/Buttons/Quit" to="." method="_on_quit_pressed"]
 [connection signal="pressed" from="Control/Buttons/ShaderToggle" to="." method="_on_shader_toggle_pressed"]
 [connection signal="pressed" from="Control/Buttons/FullscreenToggle" to="." method="_on_fullscreen_pressed"]
