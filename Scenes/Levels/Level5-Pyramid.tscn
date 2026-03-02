@@ -27,7 +27,7 @@ tile_map_data = PackedByteArray("AAAWABcAAAAHAAQAADAXABcAAAAHAAQAADAYABcAAAAHAAQ
 tile_set = ExtResource("2_08nsw")
 
 [node name="EntranceDoor" parent="." unique_id=1496817238 instance=ExtResource("3_t7o6e")]
-position = Vector2(571.99994, 623.00006)
+position = Vector2(572, 624.00006)
 rotation = -1.5707964
 
 [node name="ExitDoor" parent="." unique_id=312382461 instance=ExtResource("4_1fd5t")]

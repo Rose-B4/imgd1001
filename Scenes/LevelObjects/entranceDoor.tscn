@@ -10,7 +10,7 @@ scale = Vector2(1.5, 1.5)
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=138726062]
 texture_filter = 1
 position = Vector2(-1.4901161e-08, 5.9604645e-08)
-scale = Vector2(0.625, 0.625)
+scale = Vector2(0.67, 0.67)
 texture = ExtResource("2_1te1l")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1170975176]
