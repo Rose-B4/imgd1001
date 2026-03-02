@@ -1,12 +1,48 @@
 [gd_scene format=3 uid="uid://closblp6vmci3"]
 
 [ext_resource type="Script" uid="uid://2ilveb4m1ru8" path="res://Scripts/Enemies/Boss.gd" id="1_26idx"]
-[ext_resource type="Texture2D" uid="uid://pmkij3cfg6yj" path="res://Art/PlaceHolder/placeholder.png" id="2_wetjm"]
+[ext_resource type="Texture2D" uid="uid://brecil4cwa2xf" path="res://Art/Boss/imgd-boss-attack.png" id="2_oh6af"]
 [ext_resource type="Script" uid="uid://dgwvjk2n3ppbi" path="res://Scripts/Enemies/Movement/eMovement_NoMovement.gd" id="3_b1s5r"]
 [ext_resource type="Script" uid="uid://cx6mv60v2fmet" path="res://Scripts/Enemies/Attacks/BossAttackSelector.gd" id="3_h5ksp"]
 [ext_resource type="Script" uid="uid://2kmsjkrjg6ll" path="res://Scripts/Enemies/Attacks/bAttack_FarArea.gd" id="5_oh6af"]
 [ext_resource type="Script" uid="uid://wexppel7enkc" path="res://Scripts/Enemies/Attacks/bAttack_ShockWave.gd" id="5_ycikm"]
 [ext_resource type="Script" uid="uid://c6m53n43s7ah0" path="res://Scripts/Enemies/Attacks/bAttack_CloseArea.gd" id="6_oh6af"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_awoao"]
+atlas = ExtResource("2_oh6af")
+region = Rect2(0, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ha1q6"]
+atlas = ExtResource("2_oh6af")
+region = Rect2(128, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ho2oa"]
+atlas = ExtResource("2_oh6af")
+region = Rect2(0, 128, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bq1cs"]
+atlas = ExtResource("2_oh6af")
+region = Rect2(128, 128, 128, 128)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_tpyyq"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_awoao")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ha1q6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ho2oa")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bq1cs")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_l82wv"]
 
@@ -16,10 +52,11 @@ script = ExtResource("1_26idx")
 maxHealth = 100.0
 metadata/_custom_type_script = "uid://dox6jhv1bqtvi"
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=667392413]
+[node name="Sprite2D" type="AnimatedSprite2D" parent="." unique_id=186404817]
 modulate = Color(1, 0.23000002, 0.23000002, 1)
-scale = Vector2(0.036231823, 0.036231823)
-texture = ExtResource("2_wetjm")
+texture_filter = 1
+scale = Vector2(0.2, 0.2)
+sprite_frames = SubResource("SpriteFrames_tpyyq")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=438902098]
 shape = SubResource("RectangleShape2D_l82wv")
@@ -51,11 +88,3 @@ attackStartup = 1.5
 
 [node name="Movement" type="Node2D" parent="." unique_id=746351381]
 script = ExtResource("3_b1s5r")
-
-[node name="Labels" type="RichTextLabel" parent="." unique_id=116928792]
-offset_left = -64.0
-offset_top = -12.0
-offset_right = -9.0
-offset_bottom = 11.0
-text = "Boss ->"
-horizontal_alignment = 2

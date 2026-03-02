@@ -35,8 +35,10 @@ func _physics_process(delta: float):
 	if canMove == true:
 		move_and_slide()
 	
-	if(velocity.length() > 0 && canMove):
-		$PlayerSprite.play("walk_animation");
+	if(velocity.length() > 0 && canMove && abs(velocity.x) > abs(velocity.y)):
+		$PlayerSprite.play("walk_side");
+	elif (velocity.length() > 0 && canMove && abs(velocity.x) <= abs(velocity.y)):
+		$PlayerSprite.play("walk_front");
 	else:
 		$PlayerSprite.pause()
 	
