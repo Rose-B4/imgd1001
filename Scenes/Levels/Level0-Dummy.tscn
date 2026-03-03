@@ -58,16 +58,23 @@ position = Vector2(848, 656)
 [node name="Label" parent="Sign-Trap/ColorRect" parent_id_path=PackedInt32Array(478013956, 2059062230) index="0" unique_id=117059843]
 text = "Watch Out For Traps!"
 
+[node name="Sign-Trap2" parent="." unique_id=166104260 instance=ExtResource("7_xl2aq")]
+position = Vector2(880.00006, 368)
+
+[node name="Label" parent="Sign-Trap2/ColorRect" parent_id_path=PackedInt32Array(166104260, 2059062230) index="0" unique_id=117059843]
+text = "The Last Enemy Will Drop A Key, But Some Rooms Have Keys Lying Around! Keep An Eye Out"
+
 [node name="Sign-Heal" parent="." unique_id=479215934 instance=ExtResource("7_xl2aq")]
-position = Vector2(848.00006, 368)
+position = Vector2(1104, 527)
 
 [node name="Label" parent="Sign-Heal/ColorRect" parent_id_path=PackedInt32Array(479215934, 2059062230) index="0" unique_id=117059843]
 text = "Collect Potions To Heal
 Half Of Your Max Health"
 
 [node name="Potion" parent="." unique_id=1179281800 instance=ExtResource("8_y4imu")]
-position = Vector2(815, 368)
+position = Vector2(1071, 527)
 
 [editable path="Sign-Tip"]
 [editable path="Sign-Trap"]
+[editable path="Sign-Trap2"]
 [editable path="Sign-Heal"]

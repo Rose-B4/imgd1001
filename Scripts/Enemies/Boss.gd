@@ -17,6 +17,7 @@ func _physics_process(_delta: float) -> void:
 
 func takeDamage(damage : float = 1):
 	maxHealth-=damage
+	modulate = Color(1.0, 0.0, 0.0)
 	if(maxHealth <= 0):
 		#GM.RemoveEnemy(self)
 		const PARTICLE = preload("uid://nbbkbgjpjxbb")
@@ -27,3 +28,5 @@ func takeDamage(damage : float = 1):
 		GM.Victory()
 		
 		queue_free()
+	await get_tree().create_timer(.2, false).timeout
+	modulate = Color(1.0, 1.0, 1.0, 1.0)

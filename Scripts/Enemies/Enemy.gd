@@ -6,6 +6,7 @@ extends CharacterBody2D
 @export var maxHealth : float = 3
 @onready var currentHealth : float = maxHealth
 @export var contactDamage : float = 0
+@export var canDropPotions : bool = true
 
 @onready var movement:EnemyMovement = $Movement
 @onready var attack:EnemyAttack = $Attack
@@ -51,6 +52,12 @@ func takeDamage(damage : float = 1):
 		get_parent().add_child(newParticle)
 		newParticle.global_position = global_position
 		queue_free()
+		
+		if(randi() % 10 == 0 && canDropPotions):
+			const POTION = preload("uid://er4snc082fho")
+			var newPotion = POTION.instantiate()
+			get_parent().add_child(newPotion)
+			newPotion.global_position = global_position
 	await get_tree().create_timer(.2, false).timeout
 	modulate = Color(1.0, 1.0, 1.0, 1.0)
 

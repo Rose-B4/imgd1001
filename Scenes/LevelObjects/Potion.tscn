@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://er4snc082fho"]
 
-[ext_resource type="Script" uid="uid://ccwwl8j34e10v" path="res://scripts/LevelObjects/potion.gd" id="1_wv1o5"]
+[ext_resource type="Script" uid="uid://ccwwl8j34e10v" path="res://Scripts/LevelObjects/potion.gd" id="1_wv1o5"]
 [ext_resource type="Texture2D" uid="uid://cuy2hxa3ltvyk" path="res://Art/LevelObjects/Potion-Sheet.png" id="2_qd2gf"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_obput"]

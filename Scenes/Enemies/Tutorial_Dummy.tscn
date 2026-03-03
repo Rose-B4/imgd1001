@@ -13,6 +13,7 @@ collision_layer = 2
 collision_mask = 3
 input_pickable = true
 script = ExtResource("1_qw0x7")
+canDropPotions = false
 
 [node name="SolidCollider" type="CollisionShape2D" parent="." unique_id=666651556]
 shape = SubResource("RectangleShape2D_wv7yy")
