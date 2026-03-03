@@ -2,7 +2,7 @@ class_name Potion
 extends Area2D
 
 func _ready() -> void:
-	pass
+	$Sprite2D.play("default")
 
 func _on_body_entered(body: Node2D) -> void:
 	if(body is PlayerController):
@@ -15,8 +15,10 @@ func _on_body_entered(body: Node2D) -> void:
 		particle.global_position = global_position
 		get_parent().add_child(particle)
 		
-		if (GM.PlayerCurrentHealth < 50):
-			GM.PlayerCurrentHealth += (GM.PlayerMaxHealth*.5) * GM.PlayerHealthMod
+		#if (GM.PlayerCurrentHealth < 50):
+		GM.PlayerCurrentHealth += ((GM.PlayerMaxHealth*.5) * GM.PlayerHealthMod)
+		if(GM.PlayerCurrentHealth > (GM.PlayerMaxHealth * GM.PlayerDamageMod)):
+			GM.PlayerCurrentHealth = (GM.PlayerMaxHealth * GM.PlayerHealthMod)
 		
 		# destroy the key
 		queue_free()
