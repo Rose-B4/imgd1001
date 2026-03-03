@@ -7,10 +7,10 @@ func _ready() -> void:
 func _on_body_entered(body: Node2D) -> void:
 	if(body is PlayerController):
 		# play a sound
-		GM.PlaySound("uid://uu3anrrsrtn")
+		GM.PlaySound("uid://bb3wtb1koifyr")
 		
 		# create a particle effect
-		const KEY_PARTICLE = preload("uid://dsd7ayj7bvwig")
+		const KEY_PARTICLE = preload("uid://brj67vo7jujwh")
 		var particle : Node2D = KEY_PARTICLE.instantiate()
 		particle.global_position = global_position
 		get_parent().add_child(particle)

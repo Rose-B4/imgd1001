@@ -7,6 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://bpb0wq5p1v0q" path="res://Scenes/Enemies/Tutorial_Dummy.tscn" id="6_iitkw"]
 [ext_resource type="PackedScene" uid="uid://dqj4m4bokk5or" path="res://Scenes/LevelObjects/sign.tscn" id="7_xl2aq"]
 [ext_resource type="PackedScene" uid="uid://ki743owxq1ti" path="res://Scenes/LevelObjects/contactDamageTrap.tscn" id="7_y4imu"]
+[ext_resource type="PackedScene" uid="uid://er4snc082fho" path="res://Scenes/LevelObjects/Potion.tscn" id="8_y4imu"]
 
 [node name="Level" type="Node2D" unique_id=421532593]
 
@@ -33,7 +34,7 @@ position = Vector2(944, 719)
 position = Vector2(944.00006, 314)
 
 [node name="Player" parent="." unique_id=608566511 instance=ExtResource("5_l7baa")]
-position = Vector2(944, 679)
+position = Vector2(944, 688)
 
 [node name="Dummy" parent="." unique_id=1510504867 instance=ExtResource("6_iitkw")]
 position = Vector2(944, 528)
@@ -51,10 +52,22 @@ position = Vector2(816, 656)
 [node name="ContactDamageTrap2" parent="." unique_id=91155846 instance=ExtResource("7_y4imu")]
 position = Vector2(1072, 656)
 
-[node name="ContactDamageTrap3" parent="." unique_id=1208198264 instance=ExtResource("7_y4imu")]
-position = Vector2(816, 400)
+[node name="Sign-Trap" parent="." unique_id=478013956 instance=ExtResource("7_xl2aq")]
+position = Vector2(848, 656)
 
-[node name="ContactDamageTrap4" parent="." unique_id=968064759 instance=ExtResource("7_y4imu")]
-position = Vector2(1072, 400)
+[node name="Label" parent="Sign-Trap/ColorRect" parent_id_path=PackedInt32Array(478013956, 2059062230) index="0" unique_id=117059843]
+text = "Watch Out For Traps!"
+
+[node name="Sign-Heal" parent="." unique_id=479215934 instance=ExtResource("7_xl2aq")]
+position = Vector2(848.00006, 368)
+
+[node name="Label" parent="Sign-Heal/ColorRect" parent_id_path=PackedInt32Array(479215934, 2059062230) index="0" unique_id=117059843]
+text = "Collect Potions To Heal
+Half Of Your Max Health"
+
+[node name="Potion" parent="." unique_id=1179281800 instance=ExtResource("8_y4imu")]
+position = Vector2(815, 368)
 
 [editable path="Sign-Tip"]
+[editable path="Sign-Trap"]
+[editable path="Sign-Heal"]
