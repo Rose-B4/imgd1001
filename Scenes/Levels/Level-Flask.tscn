@@ -48,7 +48,7 @@ position = Vector2(803, 211)
 position = Vector2(1189, 53)
 
 [node name="TrackPlayer_NoAttack2" parent="." unique_id=1409127329 instance=ExtResource("6_ryo7g")]
-position = Vector2(834, -75)
+position = Vector2(705, -69)
 
 [node name="Potion" parent="." unique_id=1179281800 instance=ExtResource("7_ryo7g")]
 position = Vector2(944, -20)

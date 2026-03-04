@@ -1,0 +1,294 @@
+[gd_scene format=4 uid="uid://bgbxs3ylpuug7"]
+
+[ext_resource type="TileSet" uid="uid://djvik8cio51a5" path="res://Art/Levels/mainTileset.tres" id="1_ti172"]
+[ext_resource type="PackedScene" uid="uid://4pcwdbcdu1xg" path="res://Scenes/LevelObjects/entranceDoor.tscn" id="2_5k557"]
+[ext_resource type="PackedScene" uid="uid://cqo74a1nqs0dq" path="res://Scenes/LevelObjects/exitDoor.tscn" id="3_rfmns"]
+[ext_resource type="PackedScene" uid="uid://cfo4h4cl20km4" path="res://Scenes/Player/player.tscn" id="4_wmgmr"]
+[ext_resource type="PackedScene" uid="uid://ki743owxq1ti" path="res://Scenes/LevelObjects/contactDamageTrap.tscn" id="5_5k557"]
+[ext_resource type="PackedScene" uid="uid://er4snc082fho" path="res://Scenes/LevelObjects/Potion.tscn" id="6_c6a3x"]
+[ext_resource type="PackedScene" uid="uid://dnelr7g3e0fwn" path="res://Scenes/LevelObjects/Key.tscn" id="7_rfmns"]
+
+[node name="Level" type="Node2D" unique_id=421532593]
+
+[node name="Floor" type="TileMapLayer" parent="." unique_id=1956685091]
+z_index = -10
+texture_filter = 1
+tile_map_data = PackedByteArray("AAAdABcAAAAAAAEAAAAdABYAAAAAAAEAAAAdABUAAAAAAAEAAAAdABQAAAAAAAEAAAAdABMAAAAAAAEAAAAdABIAAAAAAAEAAAAdABEAAAAAAAEAAAAdABAAAAAAAAEAAAAdAA8AAAAAAAEAAAAdAA4AAAAAAAEAAAAdAA0AAAAAAAEAAAAdAAwAAAAAAAEAAAAdAAsAAAAAAAEAAAAdAAoAAAAAAAEAAAAdAAkAAAAAAAEAAAAWAAkAAAAAAAEAAAAXAAkAAAAAAAEAAAAYAAkAAAAAAAEAAAAZAAkAAAAAAAEAAAAaAAkAAAAAAAEAAAAbAAkAAAAAAAEAAAAcAAkAAAAAAAEAAAAeAAkAAAAAAAEAAAAfAAkAAAAAAAEAAAAgAAkAAAAAAAEAAAAhAAkAAAAAAAEAAAAiAAkAAAAAAAEAAAAjAAkAAAAAAAEAAAAkAAkAAAAAAAEAAAAkAAoAAAAAAAEAAAAkAAsAAAAAAAEAAAAkAAwAAAAAAAEAAAAkAA0AAAAAAAEAAAAkAA4AAAAAAAEAAAAkAA8AAAAAAAEAAAAkABAAAAAAAAEAAAAkABEAAAAAAAEAAAAkABIAAAAAAAEAAAAWAAoAAAAAAAEAAAAWAAsAAAAAAAEAAAAWAAwAAAAAAAEAAAAWAA0AAAAAAAEAAAAWAA4AAAAAAAEAAAAWAA8AAAAAAAEAAAAWABAAAAAAAAEAAAAWABEAAAAAAAEAAAAWABIAAAAAAAEAAAAXABIAAAAAAAEAAAAWABMAAAAAAAEAAAAWABQAAAAAAAEAAAAWABUAAAAAAAEAAAAWABYAAAAAAAEAAAAWABcAAAAAAAEAAAAXABcAAAAAAAEAAAAYABcAAAAAAAEAAAAZABcAAAAAAAEAAAAaABcAAAAAAAEAAAAbABcAAAAAAAEAAAAcABcAAAAAAAEAAAAeABcAAAAAAAEAAAAfABcAAAAAAAEAAAAgABcAAAAAAAEAAAAhABcAAAAAAAEAAAAiABcAAAAAAAEAAAAjABcAAAAAAAEAAAAkABcAAAAAAAEAAAAkABYAAAAAAAEAAAAkABUAAAAAAAEAAAAkABQAAAAAAAEAAAAkABMAAAAAAAEAAAAXABMAAAAAAAEAAAAYABMAAAAAAAEAAAAZABMAAAAAAAEAAAAaABMAAAAAAAEAAAAbABMAAAAAAAEAAAAcABMAAAAAAAEAAAAXAAoAAAAAAAEAAAAXAAsAAAAAAAEAAAAXAAwAAAAAAAEAAAAXAA0AAAAAAAEAAAAXAA4AAAAAAAEAAAAXAA8AAAAAAAEAAAAXABAAAAAAAAEAAAAXABEAAAAAAAEAAAAXABQAAAAAAAEAAAAXABUAAAAAAAEAAAAXABYAAAAAAAEAAAAYAAoAAAAAAAEAAAAYAAsAAAAAAAEAAAAYAAwAAAAAAAEAAAAYAA0AAAAAAAEAAAAYAA4AAAAAAAEAAAAYAA8AAAAAAAEAAAAYABAAAAAAAAEAAAAYABEAAAAAAAEAAAAYABIAAAAAAAEAAAAYABQAAAAAAAEAAAAYABUAAAAAAAEAAAAYABYAAAAAAAEAAAAZAAoAAAAAAAEAAAAZAAsAAAAAAAEAAAAZAAwAAAAAAAEAAAAZAA0AAAAAAAEAAAAZAA4AAAAAAAEAAAAZAA8AAAAAAAEAAAAZABAAAAAAAAEAAAAZABEAAAAAAAEAAAAZABIAAAAAAAEAAAAZABQAAAAAAAEAAAAZABUAAAAAAAEAAAAZABYAAAAAAAEAAAAaAAoAAAAAAAEAAAAaAAsAAAAAAAEAAAAaAAwAAAAAAAEAAAAaAA0AAAAAAAEAAAAaAA4AAAAAAAEAAAAaAA8AAAAAAAEAAAAaABAAAAAAAAEAAAAaABEAAAAAAAEAAAAaABIAAAAAAAEAAAAaABQAAAAAAAEAAAAaABUAAAAAAAEAAAAaABYAAAAAAAEAAAAbAAoAAAAAAAEAAAAbAAsAAAAAAAEAAAAbAAwAAAAAAAEAAAAbAA0AAAAAAAEAAAAbAA4AAAAAAAEAAAAbAA8AAAAAAAEAAAAbABAAAAAAAAEAAAAbABEAAAAAAAEAAAAbABIAAAAAAAEAAAAbABQAAAAAAAEAAAAbABUAAAAAAAEAAAAbABYAAAAAAAEAAAAcAAoAAAAAAAEAAAAcAAsAAAAAAAEAAAAcAAwAAAAAAAEAAAAcAA0AAAAAAAEAAAAcAA4AAAAAAAEAAAAcAA8AAAAAAAEAAAAcABAAAAAAAAEAAAAcABEAAAAAAAEAAAAcABIAAAAAAAEAAAAcABQAAAAAAAEAAAAcABUAAAAAAAEAAAAcABYAAAAAAAEAAAAeAAoAAAAAAAEAAAAeAAsAAAAAAAEAAAAeAAwAAAAAAAEAAAAeAA0AAAAAAAEAAAAeAA4AAAAAAAEAAAAeAA8AAAAAAAEAAAAeABAAAAAAAAEAAAAeABEAAAAAAAEAAAAeABIAAAAAAAEAAAAeABMAAAAAAAEAAAAeABQAAAAAAAEAAAAeABUAAAAAAAEAAAAeABYAAAAAAAEAAAAfAAoAAAAAAAEAAAAfAAsAAAAAAAEAAAAfAAwAAAAAAAEAAAAfAA0AAAAAAAEAAAAfAA4AAAAAAAEAAAAfAA8AAAAAAAEAAAAfABAAAAAAAAEAAAAfABEAAAAAAAEAAAAfABIAAAAAAAEAAAAfABMAAAAAAAEAAAAfABQAAAAAAAEAAAAfABUAAAAAAAEAAAAfABYAAAAAAAEAAAAgAAoAAAAAAAEAAAAgAAsAAAAAAAEAAAAgAAwAAAAAAAEAAAAgAA0AAAAAAAEAAAAgAA4AAAAAAAEAAAAgAA8AAAAAAAEAAAAgABAAAAAAAAEAAAAgABEAAAAAAAEAAAAgABIAAAAAAAEAAAAgABMAAAAAAAEAAAAgABQAAAAAAAEAAAAgABUAAAAAAAEAAAAgABYAAAAAAAEAAAAhAAoAAAAAAAEAAAAhAAsAAAAAAAEAAAAhAAwAAAAAAAEAAAAhAA0AAAAAAAEAAAAhAA4AAAAAAAEAAAAhAA8AAAAAAAEAAAAhABAAAAAAAAEAAAAhABEAAAAAAAEAAAAhABIAAAAAAAEAAAAhABMAAAAAAAEAAAAhABQAAAAAAAEAAAAhABUAAAAAAAEAAAAhABYAAAAAAAEAAAAiAAoAAAAAAAEAAAAiAAsAAAAAAAEAAAAiAAwAAAAAAAEAAAAiAA0AAAAAAAEAAAAiAA4AAAAAAAEAAAAiAA8AAAAAAAEAAAAiABAAAAAAAAEAAAAiABEAAAAAAAEAAAAiABIAAAAAAAEAAAAiABMAAAAAAAEAAAAiABQAAAAAAAEAAAAiABUAAAAAAAEAAAAiABYAAAAAAAEAAAAjAAoAAAAAAAEAAAAjAAsAAAAAAAEAAAAjAAwAAAAAAAEAAAAjAA0AAAAAAAEAAAAjAA4AAAAAAAEAAAAjAA8AAAAAAAEAAAAjABAAAAAAAAEAAAAjABEAAAAAAAEAAAAjABIAAAAAAAEAAAAjABMAAAAAAAEAAAAjABQAAAAAAAEAAAAjABUAAAAAAAEAAAAjABYAAAAAAAEAAAAlAAkAAAAAAAEAAAAlAAoAAAAAAAEAAAAlAAsAAAAAAAEAAAAlAAwAAAAAAAEAAAAlAA0AAAAAAAEAAAAlAA4AAAAAAAEAAAAlAA8AAAAAAAEAAAAlABAAAAAAAAEAAAAlABEAAAAAAAEAAAAlABIAAAAAAAEAAAAlABMAAAAAAAEAAAAlABQAAAAAAAEAAAAlABUAAAAAAAEAAAAlABYAAAAAAAEAAAAlABcAAAAAAAEAAAAVAAkAAAAAAAEAAAAVAAoAAAAAAAEAAAAVAAsAAAAAAAEAAAAVAAwAAAAAAAEAAAAVAA0AAAAAAAEAAAAVAA4AAAAAAAEAAAAVAA8AAAAAAAEAAAAVABAAAAAAAAEAAAAVABEAAAAAAAEAAAAVABIAAAAAAAEAAAAVABMAAAAAAAEAAAAVABQAAAAAAAEAAAAVABUAAAAAAAEAAAAVABYAAAAAAAEAAAAVABcAAAAAAAEAAAA=")
+tile_set = ExtResource("1_ti172")
+
+[node name="Walls" type="TileMapLayer" parent="." unique_id=1973624723]
+texture_filter = 1
+tile_map_data = PackedByteArray("AAAeABcAAAAEAAQAAGAfABcAAAAAAAQAAGAgABcAAAAAAAQAAGAhABcAAAAAAAQAAGAiABcAAAAAAAQAAGAjABcAAAAAAAQAAGAcABcAAAAFAAQAAGAbABcAAAAAAAQAAGAaABcAAAAAAAQAAGAZABcAAAAAAAQAAGAYABcAAAAAAAQAAGAXABcAAAAAAAQAAGAWABcAAAAAAAQAAGAkABcAAAAAAAQAAGAVAAkAAAACAAQAAAAlAAkAAAACAAQAAFAlABcAAAACAAQAADAVABcAAAACAAQAAGAVABYAAAAAAAQAAAAVABUAAAAAAAQAAAAVABQAAAAAAAQAAAAVABMAAAAAAAQAAAAVABIAAAAAAAQAAAAVABEAAAAAAAQAAAAVABAAAAAAAAQAAAAVAA8AAAAAAAQAAAAVAA4AAAAAAAQAAAAVAA0AAAAAAAQAAAAVAAwAAAAAAAQAAAAVAAsAAAAAAAQAAAAVAAoAAAAAAAQAAAAmAAkAAAAAAAQAAAAmAAoAAAAAAAQAAAAmAAsAAAAAAAQAAAAmAAwAAAAAAAQAAAAmAA0AAAAAAAQAAAAmAA4AAAAAAAQAAAAmAA8AAAAAAAQAAAAmABAAAAAAAAQAAAAmABEAAAAAAAQAAAAmABIAAAAAAAQAAAAmABMAAAAAAAQAAAAmABQAAAAAAAQAAAAmABUAAAAAAAQAAAAmABYAAAAAAAQAAAAmABcAAAAAAAQAAAAlABgAAAAAAAQAAFAkABgAAAAAAAQAAFAjABgAAAAAAAQAAFAiABgAAAAAAAQAAFAhABgAAAAAAAQAAFAgABgAAAAAAAQAAFAfABgAAAAAAAQAAFAbABgAAAAAAAQAAFAaABgAAAAAAAQAAFAZABgAAAAAAAQAAFAYABgAAAAAAAQAAFAXABgAAAAAAAQAAFAWABgAAAAAAAQAAFAVABgAAAAAAAQAAFAUABcAAAAAAAQAADAUABYAAAAAAAQAADAUABUAAAAAAAQAADAUABQAAAAAAAQAADAUABMAAAAAAAQAADAUABIAAAAAAAQAADAUABEAAAAAAAQAADAUABAAAAAAAAQAADAUAA8AAAAAAAQAADAUAA4AAAAAAAQAADAUAA0AAAAAAAQAADAUAAwAAAAAAAQAADAUAAsAAAAAAAQAADAUAAoAAAAAAAQAADAUAAkAAAAAAAQAADAUAAgAAAADAAQAAGAVAAgAAAAAAAQAAGAWAAgAAAAAAAQAAGAXAAgAAAAAAAQAAGAYAAgAAAAAAAQAAGAZAAgAAAAAAAQAAGAaAAgAAAAAAAQAAGAbAAgAAAAAAAQAAGAfAAgAAAAAAAQAAGAgAAgAAAAAAAQAAGAhAAgAAAAAAAQAAGAiAAgAAAAAAAQAAGAjAAgAAAAAAAQAAGAkAAgAAAAAAAQAAGAlAAgAAAAAAAQAAGAkAAkAAAAAAAQAAFAjAAkAAAAAAAQAAFAiAAkAAAAAAAQAAFAhAAkAAAAAAAQAAFAgAAkAAAAAAAQAAFAfAAkAAAAAAAQAAFAbAAkAAAAAAAQAAFAaAAkAAAAAAAQAAFAZAAkAAAAAAAQAAFAYAAkAAAAAAAQAAFAXAAkAAAAAAAQAAFAWAAkAAAAAAAQAAFAmAAgAAAADAAQAAAAUABgAAAADAAQAADAmABgAAAADAAQAAFAcABgAAAAEAAQAAFAeABgAAAAFAAQAAFAlABYAAAAAAAQAADAlABUAAAAAAAQAADAlABQAAAAAAAQAADAlABMAAAAAAAQAADAlABIAAAAAAAQAADAlABEAAAAAAAQAADAlABAAAAAAAAQAADAlAA8AAAAAAAQAADAlAA4AAAAAAAQAADAlAA0AAAAAAAQAADAlAAwAAAAAAAQAADAlAAsAAAAAAAQAADAlAAoAAAAAAAQAADAcAAkAAAAEAAQAAFAeAAgAAAAEAAQAAGAeAAkAAAAFAAQAAFAcAAgAAAAFAAQAAGA=")
+tile_set = ExtResource("1_ti172")
+
+[node name="Decorations" type="TileMapLayer" parent="." unique_id=1556574096]
+texture_filter = 1
+tile_map_data = PackedByteArray("AAAaABgAAAAHAAQAAAAiABgAAAAHAAQAAAAjABgAAAAHAAQAAAAVABgAAAAHAAQAAAAUABQAAAAHAAQAAFAUABUAAAAHAAQAAFAlAA4AAAAHAAQAAFAlAA8AAAAHAAQAAFAlABIAAAAHAAQAAFAlABUAAAAHAAQAAFAlAAsAAAAHAAQAAFAlAAgAAAAHAAQAADAkAAgAAAAHAAQAADAjAAgAAAAHAAQAADAgAAgAAAAHAAQAADAaAAgAAAAHAAQAADAZABcAAAAHAAQAADAiABcAAAAHAAQAADAhABcAAAAHAAQAADAmABQAAAAHAAQAAGAmAA0AAAAHAAQAAGAmAA4AAAAHAAQAAGAVAAsAAAAHAAQAAGAVAAwAAAAHAAQAAGAVAA0AAAAHAAQAAGAVABEAAAAHAAQAAGAXABgAAAAHAAMAAAAgABgAAAAHAAMAAAAlABQAAAAHAAMAAFAlAA0AAAAHAAMAAFAlABAAAAAHAAMAAFAlAAoAAAAHAAMAAFAiAAkAAAAHAAMAAAAjAAkAAAAHAAMAAAAfAAkAAAAHAAMAAAAbAAkAAAAHAAMAAAAaAAkAAAAHAAMAAAAZAAkAAAAHAAMAAAAXAAkAAAAHAAMAAAAVAAoAAAAHAAMAAGAVAA4AAAAHAAMAAGAVABAAAAAHAAMAAGAVABIAAAAHAAMAAGAUABMAAAAHAAMAAFAUABYAAAAHAAMAAFAUAAoAAAAHAAMAAFAUAA0AAAAHAAMAAFA=")
+tile_set = ExtResource("1_ti172")
+
+[node name="EntranceDoor" parent="." unique_id=1496817238 instance=ExtResource("2_5k557")]
+position = Vector2(944.00006, 768)
+
+[node name="ExitDoor" parent="." unique_id=312382461 instance=ExtResource("3_rfmns")]
+position = Vector2(944, 293)
+
+[node name="Player" parent="." unique_id=608566511 instance=ExtResource("4_wmgmr")]
+position = Vector2(945, 735)
+
+[node name="ContactDamageTrap" parent="." unique_id=1336071698 instance=ExtResource("5_5k557")]
+position = Vector2(944, 688)
+
+[node name="ContactDamageTrap2" parent="." unique_id=1664695416 instance=ExtResource("5_5k557")]
+position = Vector2(976, 688)
+
+[node name="ContactDamageTrap3" parent="." unique_id=2069365716 instance=ExtResource("5_5k557")]
+position = Vector2(912, 688)
+
+[node name="ContactDamageTrap4" parent="." unique_id=991719370 instance=ExtResource("5_5k557")]
+position = Vector2(1008, 720)
+
+[node name="ContactDamageTrap5" parent="." unique_id=930846255 instance=ExtResource("5_5k557")]
+position = Vector2(848, 720)
+
+[node name="ContactDamageTrap6" parent="." unique_id=623890225 instance=ExtResource("5_5k557")]
+position = Vector2(848, 656)
+
+[node name="ContactDamageTrap7" parent="." unique_id=880079645 instance=ExtResource("5_5k557")]
+position = Vector2(912, 656)
+
+[node name="ContactDamageTrap8" parent="." unique_id=1014888052 instance=ExtResource("5_5k557")]
+position = Vector2(976, 624)
+
+[node name="ContactDamageTrap9" parent="." unique_id=1558369307 instance=ExtResource("5_5k557")]
+position = Vector2(1008, 624)
+
+[node name="ContactDamageTrap10" parent="." unique_id=2055593179 instance=ExtResource("5_5k557")]
+position = Vector2(1040, 656)
+
+[node name="ContactDamageTrap11" parent="." unique_id=2118849268 instance=ExtResource("5_5k557")]
+position = Vector2(848, 592)
+
+[node name="ContactDamageTrap12" parent="." unique_id=220168215 instance=ExtResource("5_5k557")]
+position = Vector2(912, 592)
+
+[node name="ContactDamageTrap13" parent="." unique_id=1935822272 instance=ExtResource("5_5k557")]
+position = Vector2(944, 560)
+
+[node name="ContactDamageTrap14" parent="." unique_id=1434098145 instance=ExtResource("5_5k557")]
+position = Vector2(880, 592)
+
+[node name="ContactDamageTrap15" parent="." unique_id=1628223800 instance=ExtResource("5_5k557")]
+position = Vector2(1072, 688)
+
+[node name="ContactDamageTrap16" parent="." unique_id=261366111 instance=ExtResource("5_5k557")]
+position = Vector2(1136, 688)
+
+[node name="ContactDamageTrap17" parent="." unique_id=1291626560 instance=ExtResource("5_5k557")]
+position = Vector2(1168, 688)
+
+[node name="ContactDamageTrap18" parent="." unique_id=2083609367 instance=ExtResource("5_5k557")]
+position = Vector2(1072, 656)
+
+[node name="ContactDamageTrap19" parent="." unique_id=1362890961 instance=ExtResource("5_5k557")]
+position = Vector2(1136, 624)
+
+[node name="ContactDamageTrap20" parent="." unique_id=1394989221 instance=ExtResource("5_5k557")]
+position = Vector2(1168, 592)
+
+[node name="ContactDamageTrap21" parent="." unique_id=1639817545 instance=ExtResource("5_5k557")]
+position = Vector2(1136, 592)
+
+[node name="ContactDamageTrap22" parent="." unique_id=1214195860 instance=ExtResource("5_5k557")]
+position = Vector2(816, 720)
+
+[node name="ContactDamageTrap23" parent="." unique_id=1993171249 instance=ExtResource("5_5k557")]
+position = Vector2(752, 720)
+
+[node name="ContactDamageTrap24" parent="." unique_id=1967029661 instance=ExtResource("5_5k557")]
+position = Vector2(752, 688)
+
+[node name="ContactDamageTrap25" parent="." unique_id=334734754 instance=ExtResource("5_5k557")]
+position = Vector2(720, 624)
+
+[node name="ContactDamageTrap26" parent="." unique_id=1023860316 instance=ExtResource("5_5k557")]
+position = Vector2(752, 624)
+
+[node name="ContactDamageTrap27" parent="." unique_id=1042485929 instance=ExtResource("5_5k557")]
+position = Vector2(816, 624)
+
+[node name="ContactDamageTrap28" parent="." unique_id=1915618211 instance=ExtResource("5_5k557")]
+position = Vector2(816, 656)
+
+[node name="ContactDamageTrap29" parent="." unique_id=517214173 instance=ExtResource("5_5k557")]
+position = Vector2(720, 592)
+
+[node name="ContactDamageTrap30" parent="." unique_id=1055204651 instance=ExtResource("5_5k557")]
+position = Vector2(720, 528)
+
+[node name="ContactDamageTrap31" parent="." unique_id=1128919684 instance=ExtResource("5_5k557")]
+position = Vector2(752, 528)
+
+[node name="ContactDamageTrap32" parent="." unique_id=1352145723 instance=ExtResource("5_5k557")]
+position = Vector2(784, 560)
+
+[node name="ContactDamageTrap33" parent="." unique_id=1130729797 instance=ExtResource("5_5k557")]
+position = Vector2(848, 560)
+
+[node name="ContactDamageTrap34" parent="." unique_id=2088154099 instance=ExtResource("5_5k557")]
+position = Vector2(816, 496)
+
+[node name="ContactDamageTrap35" parent="." unique_id=1467542122 instance=ExtResource("5_5k557")]
+position = Vector2(848, 496)
+
+[node name="ContactDamageTrap36" parent="." unique_id=810685533 instance=ExtResource("5_5k557")]
+position = Vector2(880, 560)
+
+[node name="ContactDamageTrap37" parent="." unique_id=1673123180 instance=ExtResource("5_5k557")]
+position = Vector2(944, 528)
+
+[node name="ContactDamageTrap38" parent="." unique_id=1366732117 instance=ExtResource("5_5k557")]
+position = Vector2(912, 496)
+
+[node name="ContactDamageTrap39" parent="." unique_id=1529180400 instance=ExtResource("5_5k557")]
+position = Vector2(944, 496)
+
+[node name="ContactDamageTrap40" parent="." unique_id=248857102 instance=ExtResource("5_5k557")]
+position = Vector2(976, 560)
+
+[node name="ContactDamageTrap41" parent="." unique_id=1414221942 instance=ExtResource("5_5k557")]
+position = Vector2(1040, 592)
+
+[node name="ContactDamageTrap42" parent="." unique_id=1269840230 instance=ExtResource("5_5k557")]
+position = Vector2(1168, 720)
+
+[node name="ContactDamageTrap43" parent="." unique_id=1750522483 instance=ExtResource("5_5k557")]
+position = Vector2(1072, 528)
+
+[node name="ContactDamageTrap44" parent="." unique_id=816497503 instance=ExtResource("5_5k557")]
+position = Vector2(1136, 528)
+
+[node name="ContactDamageTrap45" parent="." unique_id=1923086318 instance=ExtResource("5_5k557")]
+position = Vector2(1168, 496)
+
+[node name="ContactDamageTrap46" parent="." unique_id=427854844 instance=ExtResource("5_5k557")]
+position = Vector2(1168, 464)
+
+[node name="ContactDamageTrap47" parent="." unique_id=913853163 instance=ExtResource("5_5k557")]
+position = Vector2(1104, 464)
+
+[node name="ContactDamageTrap48" parent="." unique_id=2027095043 instance=ExtResource("5_5k557")]
+position = Vector2(1072, 464)
+
+[node name="ContactDamageTrap49" parent="." unique_id=1433853701 instance=ExtResource("5_5k557")]
+position = Vector2(1072, 496)
+
+[node name="ContactDamageTrap50" parent="." unique_id=2050445031 instance=ExtResource("5_5k557")]
+position = Vector2(1040, 528)
+
+[node name="ContactDamageTrap51" parent="." unique_id=1165639306 instance=ExtResource("5_5k557")]
+position = Vector2(976, 496)
+
+[node name="ContactDamageTrap52" parent="." unique_id=720375371 instance=ExtResource("5_5k557")]
+position = Vector2(1008, 464)
+
+[node name="ContactDamageTrap53" parent="." unique_id=1976649998 instance=ExtResource("5_5k557")]
+position = Vector2(976, 464)
+
+[node name="ContactDamageTrap54" parent="." unique_id=1057422781 instance=ExtResource("5_5k557")]
+position = Vector2(752, 496)
+
+[node name="ContactDamageTrap55" parent="." unique_id=531134973 instance=ExtResource("5_5k557")]
+position = Vector2(752, 464)
+
+[node name="ContactDamageTrap56" parent="." unique_id=361219171 instance=ExtResource("5_5k557")]
+position = Vector2(784, 432)
+
+[node name="ContactDamageTrap57" parent="." unique_id=1270108810 instance=ExtResource("5_5k557")]
+position = Vector2(752, 432)
+
+[node name="ContactDamageTrap58" parent="." unique_id=1349791196 instance=ExtResource("5_5k557")]
+position = Vector2(848, 464)
+
+[node name="ContactDamageTrap59" parent="." unique_id=1949310442 instance=ExtResource("5_5k557")]
+position = Vector2(848, 432)
+
+[node name="ContactDamageTrap60" parent="." unique_id=1854202246 instance=ExtResource("5_5k557")]
+position = Vector2(912, 432)
+
+[node name="ContactDamageTrap61" parent="." unique_id=1254575214 instance=ExtResource("5_5k557")]
+position = Vector2(1168, 432)
+
+[node name="ContactDamageTrap62" parent="." unique_id=1157509520 instance=ExtResource("5_5k557")]
+position = Vector2(1168, 400)
+
+[node name="ContactDamageTrap63" parent="." unique_id=713173377 instance=ExtResource("5_5k557")]
+position = Vector2(1136, 400)
+
+[node name="ContactDamageTrap64" parent="." unique_id=396543161 instance=ExtResource("5_5k557")]
+position = Vector2(1008, 368)
+
+[node name="ContactDamageTrap65" parent="." unique_id=675218868 instance=ExtResource("5_5k557")]
+position = Vector2(1072, 400)
+
+[node name="ContactDamageTrap66" parent="." unique_id=1658623911 instance=ExtResource("5_5k557")]
+position = Vector2(1040, 400)
+
+[node name="ContactDamageTrap67" parent="." unique_id=241492750 instance=ExtResource("5_5k557")]
+position = Vector2(1008, 400)
+
+[node name="ContactDamageTrap68" parent="." unique_id=240358757 instance=ExtResource("5_5k557")]
+position = Vector2(944, 400)
+
+[node name="ContactDamageTrap69" parent="." unique_id=2115187989 instance=ExtResource("5_5k557")]
+position = Vector2(912, 400)
+
+[node name="ContactDamageTrap70" parent="." unique_id=1804045152 instance=ExtResource("5_5k557")]
+position = Vector2(720, 368)
+
+[node name="ContactDamageTrap71" parent="." unique_id=1911628495 instance=ExtResource("5_5k557")]
+position = Vector2(752, 368)
+
+[node name="ContactDamageTrap72" parent="." unique_id=127033538 instance=ExtResource("5_5k557")]
+position = Vector2(720, 336)
+
+[node name="ContactDamageTrap73" parent="." unique_id=1038833660 instance=ExtResource("5_5k557")]
+position = Vector2(816, 368)
+
+[node name="ContactDamageTrap74" parent="." unique_id=1755045694 instance=ExtResource("5_5k557")]
+position = Vector2(848, 368)
+
+[node name="ContactDamageTrap75" parent="." unique_id=1809078982 instance=ExtResource("5_5k557")]
+position = Vector2(880, 368)
+
+[node name="ContactDamageTrap76" parent="." unique_id=826027358 instance=ExtResource("5_5k557")]
+position = Vector2(912, 368)
+
+[node name="ContactDamageTrap77" parent="." unique_id=1198071661 instance=ExtResource("5_5k557")]
+position = Vector2(944, 368)
+
+[node name="ContactDamageTrap78" parent="." unique_id=1940616675 instance=ExtResource("5_5k557")]
+position = Vector2(1072, 336)
+
+[node name="ContactDamageTrap79" parent="." unique_id=435168405 instance=ExtResource("5_5k557")]
+position = Vector2(1072, 368)
+
+[node name="ContactDamageTrap80" parent="." unique_id=1199367338 instance=ExtResource("5_5k557")]
+position = Vector2(1136, 368)
+
+[node name="ContactDamageTrap81" parent="." unique_id=1983692344 instance=ExtResource("5_5k557")]
+position = Vector2(880, 336)
+
+[node name="Potion" parent="." unique_id=1179281800 instance=ExtResource("6_c6a3x")]
+position = Vector2(1168, 369)
+
+[node name="Potion2" parent="." unique_id=987298297 instance=ExtResource("6_c6a3x")]
+position = Vector2(720, 497)
+
+[node name="ContactDamageTrap82" parent="." unique_id=1102451515 instance=ExtResource("5_5k557")]
+position = Vector2(1040, 560)
+
+[node name="ContactDamageTrap83" parent="." unique_id=1950682289 instance=ExtResource("5_5k557")]
+position = Vector2(1104, 592)
+
+[node name="Key" parent="." unique_id=1110280370 instance=ExtResource("7_rfmns")]
+position = Vector2(912, 560)

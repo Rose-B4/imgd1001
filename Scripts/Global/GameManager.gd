@@ -14,7 +14,10 @@ var BulletSpeedMod: float = 1.0
 
 # GAME SCENES
 
-var Levels : Array[String] = [
+
+	
+
+var Levels1 : Array[String] = [
 	########### OPENING SEQUENCE ###########
 	"res://Scenes/Levels/GamePath/Level0-Tuitorial.tscn", # opening tutorial
 	"res://Scenes/Levels/Level0-Dummy.tscn", # training dummy
@@ -32,10 +35,58 @@ var Levels : Array[String] = [
 	########### BOSS FIGHT ###########
 	"res://Scenes/Levels/BossArena.tscn" # boss fight
 ]
+
+var Levels2 : Array[String] = [
+	########### OPENING SEQUENCE ###########
+	"res://Scenes/Levels/GamePath/Level0-Tuitorial.tscn", # opening tutorial
+	"res://Scenes/Levels/Level0-Dummy.tscn", # training dummy
+	"res://Scenes/Levels/GamePath/Level1-Turrets.tscn", # turret demo
+	"res://Scenes/Levels/Level2-IntroCharger.tscn", # charger demo
+	"res://Scenes/Levels/Level3-IntroShooter.tscn", # shooter demo
+	########### GENERAL LEVELS ###########
+	"res://Scenes/Levels/Level-Spiral.tscn", # spiral
+	"res://Scenes/Levels/GamePath/Level-Spikes.tscn", #hundreds of spikes
+	"res://Scenes/Levels/Level-HShape.tscn", # H shape
+	"res://Scenes/Levels/GamePath/Level-Break.tscn", #Break room
+	"res://Scenes/Levels/Level4-SkullTomb.tscn", # skull tomb
+	"res://Scenes/Levels/Level5-Pyramid.tscn", # pyramid
+	"res://Scenes/Levels/GamePath/Level-Oasis.tscn", # oasis (ungodly amount of turrets)
+	########### BOSS FIGHT ###########
+	"res://Scenes/Levels/BossArena.tscn" # boss fight
+]
+
+var Levels3 : Array[String] = [
+	########### OPENING SEQUENCE ###########
+	"res://Scenes/Levels/GamePath/Level0-Tuitorial.tscn", # opening tutorial
+	"res://Scenes/Levels/Level0-Dummy.tscn", # training dummy
+	"res://Scenes/Levels/GamePath/Level1-Turrets.tscn", # turret demo
+	"res://Scenes/Levels/Level2-IntroCharger.tscn", # charger demo
+	"res://Scenes/Levels/Level3-IntroShooter.tscn", # shooter demo
+	########### GENERAL LEVELS ###########
+	"res://Scenes/Levels/GamePath/Level-Oasis.tscn", # oasis (ungodly amount of turrets)
+	"res://Scenes/Levels/Level-Flask.tscn", # upside down flask
+	"res://Scenes/Levels/GamePath/Level-Spikes.tscn", #hundreds of spikes
+	"res://Scenes/Levels/Level-WideFace.tscn", # wide face (geomatry dash)
+	"res://Scenes/Levels/Level-HShape.tscn", # H shape
+	"res://Scenes/Levels/Level4-SkullTomb.tscn", # skull tomb
+	"res://Scenes/Levels/Level-Spiral.tscn", # spiral
+	########### BOSS FIGHT ###########
+	"res://Scenes/Levels/BossArena.tscn" # boss fight
+]
+
+
+var AllLevels : Array[Array] = [
+	Levels1, Levels2, Levels3
+]
+
+@onready var GamePath = AllLevels[randi() % AllLevels.size()]
+
+
+
 @onready var MusicSwaps : Array[int] = [
 	2,
-	Levels.size() / 2,
-	Levels.size() - 1
+	GamePath.size() / 2,
+	GamePath.size() - 1
 ]
 var CurrentLevelIndex : int = 0
 
