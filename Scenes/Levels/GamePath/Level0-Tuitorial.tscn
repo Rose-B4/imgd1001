@@ -28,7 +28,7 @@ tile_set = ExtResource("2_eukxe")
 position = Vector2(944.00006, 299)
 
 [node name="Player" parent="." unique_id=608566511 instance=ExtResource("5_l7baa")]
-position = Vector2(944, 688)
+position = Vector2(944, 674)
 
 [node name="Sign-WASD" parent="." unique_id=548049663 instance=ExtResource("7_s6o62")]
 position = Vector2(944, 655)

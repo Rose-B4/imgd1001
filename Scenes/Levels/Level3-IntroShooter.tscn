@@ -33,7 +33,7 @@ position = Vector2(944, 719)
 position = Vector2(944, 251)
 
 [node name="Player" parent="." unique_id=608566511 instance=ExtResource("5_bplni")]
-position = Vector2(944, 679)
+position = Vector2(944, 688)
 
 [node name="KeepDistance_Shoot" parent="." unique_id=1656880378 instance=ExtResource("6_kgg7q")]
 position = Vector2(625, 366)

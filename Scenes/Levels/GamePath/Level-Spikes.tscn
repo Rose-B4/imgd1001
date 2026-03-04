@@ -1,4 +1,4 @@
-[gd_scene format=4 uid="uid://bgbxs3ylpuug7"]
+[gd_scene format=4 uid="uid://dekub8f7hnox3"]
 
 [ext_resource type="TileSet" uid="uid://djvik8cio51a5" path="res://Art/Levels/mainTileset.tres" id="1_ti172"]
 [ext_resource type="PackedScene" uid="uid://4pcwdbcdu1xg" path="res://Scenes/LevelObjects/entranceDoor.tscn" id="2_5k557"]
@@ -33,7 +33,7 @@ position = Vector2(944.00006, 768)
 position = Vector2(944, 293)
 
 [node name="Player" parent="." unique_id=608566511 instance=ExtResource("4_wmgmr")]
-position = Vector2(945, 735)
+position = Vector2(945, 737.00006)
 
 [node name="ContactDamageTrap" parent="." unique_id=1336071698 instance=ExtResource("5_5k557")]
 position = Vector2(944, 688)

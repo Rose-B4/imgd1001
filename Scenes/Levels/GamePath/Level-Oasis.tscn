@@ -1,6 +1,6 @@
 [gd_scene format=4 uid="uid://dylo4cdbp3x0y"]
 
-[ext_resource type="Script" uid="uid://b8450iy11hd0w" path="res://scripts/Debug/rose.gd" id="1_u1s0q"]
+[ext_resource type="Script" uid="uid://b8450iy11hd0w" path="res://Scripts/Debug/rose.gd" id="1_u1s0q"]
 [ext_resource type="TileSet" uid="uid://djvik8cio51a5" path="res://Art/Levels/mainTileset.tres" id="2_fjlm2"]
 [ext_resource type="PackedScene" uid="uid://4pcwdbcdu1xg" path="res://Scenes/LevelObjects/entranceDoor.tscn" id="3_s7pma"]
 [ext_resource type="PackedScene" uid="uid://cqo74a1nqs0dq" path="res://Scenes/LevelObjects/exitDoor.tscn" id="4_14x24"]
@@ -36,7 +36,7 @@ position = Vector2(944, 795)
 position = Vector2(944.00006, 71)
 
 [node name="Player" parent="." unique_id=608566511 instance=ExtResource("5_k0v1r")]
-position = Vector2(945, 735)
+position = Vector2(945, 763)
 
 [node name="Turret" parent="." unique_id=1656880378 instance=ExtResource("6_ffi78")]
 position = Vector2(592, 432)
