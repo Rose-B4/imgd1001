@@ -1,6 +1,6 @@
 class_name MusicTrack
 
-extends AudioStreamPlayer2D
+extends AudioStreamPlayer
 
 @onready var parent : MusicPlayer = get_parent()
 

@@ -11,27 +11,28 @@
 process_mode = 3
 script = ExtResource("1_lgn8y")
 
-[node name="drums" type="AudioStreamPlayer2D" parent="." unique_id=2070526387]
+[node name="drums" type="AudioStreamPlayer" parent="." unique_id=1521800132]
 stream = ExtResource("2_xmfyp")
+volume_db = -3.0
 autoplay = true
 parameters/looping = true
 script = ExtResource("2_mvlyi")
 
-[node name="bass" type="AudioStreamPlayer2D" parent="." unique_id=1896318349]
+[node name="bass" type="AudioStreamPlayer" parent="." unique_id=504967194]
 stream = ExtResource("4_iugqn")
 volume_db = -80.0
 autoplay = true
 parameters/looping = true
 script = ExtResource("2_mvlyi")
 
-[node name="chorusGuitar" type="AudioStreamPlayer2D" parent="." unique_id=1100218038]
+[node name="chorusGuitar" type="AudioStreamPlayer" parent="." unique_id=2783173]
 stream = ExtResource("5_gkx04")
 volume_db = -80.0
 autoplay = true
 parameters/looping = true
 script = ExtResource("2_mvlyi")
 
-[node name="leadGuitar" type="AudioStreamPlayer2D" parent="." unique_id=1429437220]
+[node name="leadGuitar" type="AudioStreamPlayer" parent="." unique_id=1716629954]
 stream = ExtResource("6_f4fat")
 volume_db = -80.0
 autoplay = true

@@ -16,7 +16,7 @@ func updateNumLayers(numLayers : int):
 		printerr("Failed to update audio layers. Max layers: "+str(musicLayers.size()) +" Requested: "+str(numLayers))
 		return
 	for i in range(0,numLayers):
-		musicLayers[i].setVolume(0)
+		musicLayers[i].setVolume(-6)
 	for i in range(numLayers, musicLayers.size()):
 		musicLayers[i].setVolume(-80)
 	audibleLayers = numLayers

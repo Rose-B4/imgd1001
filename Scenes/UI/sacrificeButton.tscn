@@ -3,9 +3,9 @@
 [ext_resource type="Texture2D" uid="uid://cjpagy6ovw7xl" path="res://Art/Levels/SacHealthOff.png" id="1_s520j"]
 [ext_resource type="Texture2D" uid="uid://dhuomu5k6vb22" path="res://Art/Levels/SacHealthOn.png" id="2_imijf"]
 [ext_resource type="FontFile" uid="uid://c4jxb57ig3hx1" path="res://PixelOperator8-Bold.ttf" id="3_imijf"]
-[ext_resource type="Script" uid="uid://drrftmhn2k74s" path="res://scripts/UI/sacrificeButton.gd" id="3_nni40"]
+[ext_resource type="Script" uid="uid://drrftmhn2k74s" path="res://Scripts/UI/sacrificeButton.gd" id="3_nni40"]
 
-[node name="SacrificeButton" type="TextureButton" unique_id=1908446139]
+[node name="SacrificeButtons" type="TextureButton" unique_id=1908446139]
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
@@ -19,11 +19,12 @@ grow_horizontal = 2
 grow_vertical = 2
 texture_normal = ExtResource("1_s520j")
 texture_hover = ExtResource("2_imijf")
+texture_focused = ExtResource("2_imijf")
 stretch_mode = 5
 script = ExtResource("3_nni40")
 buttonType = 1
 
-[node name="TextBox" type="Label" parent="." unique_id=1947435519]
+[node name="TextBox" type="RichTextLabel" parent="." unique_id=1221776301]
 unique_name_in_owner = true
 layout_mode = 1
 anchors_preset = 7
@@ -31,12 +32,13 @@ anchor_left = 0.5
 anchor_top = 1.0
 anchor_right = 0.5
 anchor_bottom = 1.0
-offset_left = -45.0
+offset_left = -103.0
 offset_top = -46.0
-offset_right = 45.0
+offset_right = 103.0
 grow_horizontal = 2
 grow_vertical = 0
-theme_override_fonts/font = ExtResource("3_imijf")
+mouse_filter = 2
+theme_override_fonts/normal_font = ExtResource("3_imijf")
 text = "HEALTH"
 horizontal_alignment = 1
 vertical_alignment = 1

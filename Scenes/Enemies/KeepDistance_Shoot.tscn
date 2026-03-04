@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://b30d05rxy4qll"]
 
 [ext_resource type="Script" uid="uid://dox6jhv1bqtvi" path="res://Scripts/Enemies/Enemy.gd" id="1_ijyh8"]
-[ext_resource type="Texture2D" uid="uid://pmkij3cfg6yj" path="res://Art/PlaceHolder/placeholder.png" id="2_k1o7h"]
+[ext_resource type="SpriteFrames" uid="uid://d3wuc1c6hb02b" path="res://Art/Enemy/BlueEnemy.tres" id="2_ijyh8"]
 [ext_resource type="Script" uid="uid://dwd5ryr4taluv" path="res://Scripts/Enemies/Movement/eMovement_KeepDistance.gd" id="3_rdjrt"]
 [ext_resource type="Script" uid="uid://dcwy3dflesuut" path="res://Scripts/Enemies/Attacks/eAttack_ShootAtPlayer.gd" id="4_u2k6b"]
 
@@ -11,6 +11,7 @@
 size = Vector2(22, 22)
 
 [node name="KeepDistance_Shoot" type="CharacterBody2D" unique_id=1656880378]
+texture_filter = 1
 collision_layer = 2
 collision_mask = 3
 input_pickable = true
@@ -19,11 +20,11 @@ script = ExtResource("1_ijyh8")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=329645741]
 shape = SubResource("RectangleShape2D_wv7yy")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1377294309]
-modulate = Color(0, 0.5671667, 0.83, 1)
+[node name="Sprite2D" type="AnimatedSprite2D" parent="." unique_id=642396468]
+texture_filter = 1
 position = Vector2(-9.536743e-07, 0)
-scale = Vector2(0.040160637, 0.04494382)
-texture = ExtResource("2_k1o7h")
+sprite_frames = ExtResource("2_ijyh8")
+animation = &"walk_side"
 
 [node name="AttackCooldown" type="Timer" parent="." unique_id=1978385680]
 autostart = true

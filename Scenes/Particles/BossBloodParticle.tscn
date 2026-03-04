@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://nbbkbgjpjxbb"]
+
+[ext_resource type="Script" uid="uid://bnw5hchbsnuc2" path="res://Scripts/LevelObjects/Particle.gd" id="1_0ja2d"]
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_hisyu"]
+particle_flag_disable_z = true
+angle_min = -720.0
+angle_max = 720.0
+spread = 180.0
+initial_velocity_min = 70.7
+initial_velocity_max = 294.44998
+gravity = Vector3(0, 0, 0)
+radial_accel_min = -2.2351742e-06
+radial_accel_max = 99.99999
+scale_min = 3.0
+scale_max = 10.0
+
+[node name="GPUParticles2D" type="GPUParticles2D" unique_id=19754690]
+modulate = Color(1, 0, 0.06666667, 1)
+amount = 1000
+speed_scale = 5.0
+process_material = SubResource("ParticleProcessMaterial_hisyu")
+script = ExtResource("1_0ja2d")
+
+[node name="Timer" type="Timer" parent="." unique_id=1927367616]
+one_shot = true
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

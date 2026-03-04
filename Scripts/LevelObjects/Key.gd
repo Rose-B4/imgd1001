@@ -6,7 +6,10 @@ func _ready() -> void:
 
 func _on_body_entered(body: Node2D) -> void:
 	if(body is PlayerController):
-		# instantiate the particle effect
+		# play a sound
+		GM.PlaySound("uid://uu3anrrsrtn")
+		
+		# create a particle effect
 		const KEY_PARTICLE = preload("uid://dsd7ayj7bvwig")
 		var particle : Node2D = KEY_PARTICLE.instantiate()
 		particle.global_position = global_position
@@ -15,6 +18,9 @@ func _on_body_entered(body: Node2D) -> void:
 		# unlock the door
 		if(GM.ExitDoor):
 			GM.ExitDoor.unlock()
+		
+		#show the key on the HUD
+		GM.Hud.addKey()
 		
 		# destroy the key
 		queue_free()

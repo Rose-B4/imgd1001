@@ -1,0 +1,133 @@
+[gd_scene format=3 uid="uid://rhhtb8jgg7wh"]
+
+[ext_resource type="Script" uid="uid://byv7an5ty14bj" path="res://Scripts/UI/MainMenu.gd" id="1_owefo"]
+[ext_resource type="PackedScene" uid="uid://sjgtwj4m1lk1" path="res://Scenes/UI/SceneLoadButton.tscn" id="2_1fos3"]
+[ext_resource type="Texture2D" uid="uid://b2kierv8slwp1" path="res://Art/UI/NormalButtonUnselected.png" id="3_rvsjf"]
+[ext_resource type="Texture2D" uid="uid://bwuicby07mkoi" path="res://Art/UI/NormalButtonSelected.png" id="4_ffc32"]
+[ext_resource type="FontFile" uid="uid://c4jxb57ig3hx1" path="res://PixelOperator8-Bold.ttf" id="5_5vo0r"]
+
+[node name="Victory" type="CanvasLayer" unique_id=155727116]
+process_mode = 3
+layer = 10
+script = ExtResource("1_owefo")
+
+[node name="Control" type="Control" parent="." unique_id=190806013]
+texture_filter = 1
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="Control" unique_id=1765081395]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.74509805)
+
+[node name="Buttons" type="Control" parent="Control" unique_id=1290832556]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -316.10938
+offset_top = -116.0
+offset_right = 316.10938
+offset_bottom = 116.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MainMenu" parent="Control/Buttons" unique_id=148043645 instance=ExtResource("2_1fos3")]
+layout_mode = 1
+anchors_preset = 0
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 240.0
+offset_bottom = 192.0
+grow_horizontal = 1
+grow_vertical = 1
+sceneLink = "uid://dq2e1hsdajhr5"
+
+[node name="Text" parent="Control/Buttons/MainMenu" index="0" unique_id=2038441203]
+text = "Main
+Menu"
+
+[node name="Quit" type="TextureButton" parent="Control/Buttons" unique_id=1214246378]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -240.0
+offset_bottom = 192.0
+grow_horizontal = 0
+texture_normal = ExtResource("3_rvsjf")
+texture_hover = ExtResource("4_ffc32")
+texture_focused = ExtResource("4_ffc32")
+stretch_mode = 4
+
+[node name="Quit Label" type="RichTextLabel" parent="Control/Buttons/Quit" unique_id=561074349]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_fonts/normal_font = ExtResource("5_5vo0r")
+theme_override_font_sizes/normal_font_size = 30
+text = "Quit"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="VictoryText" type="RichTextLabel" parent="Control" unique_id=1661964955]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -881.5
+offset_top = 135.0
+offset_right = 881.5
+offset_bottom = 236.0
+grow_horizontal = 2
+theme_override_colors/default_color = Color(1, 0, 1, 1)
+theme_override_fonts/normal_font = ExtResource("5_5vo0r")
+theme_override_font_sizes/normal_font_size = 100
+text = "Victory!"
+horizontal_alignment = 1
+
+[node name="FlavourText" type="RichTextLabel" parent="Control" unique_id=1635087062]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -900.0
+offset_top = -346.0
+offset_right = 900.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_fonts/normal_font = ExtResource("5_5vo0r")
+theme_override_font_sizes/normal_font_size = 40
+text = "The God Of Music has been defeated
+and the mind controlled townsfolk can
+return to their peaceful lives.
+
+Many sacrifices were made to get here today,
+but they were not in vain!"
+horizontal_alignment = 1
+
+[connection signal="pressed" from="Control/Buttons/MainMenu" to="." method="resetGame"]
+[connection signal="pressed" from="Control/Buttons/Quit" to="." method="_on_quit_pressed"]
+
+[editable path="Control/Buttons/MainMenu"]

@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://er4snc082fho"]
+
+[ext_resource type="Script" uid="uid://ccwwl8j34e10v" path="res://Scripts/LevelObjects/potion.gd" id="1_wv1o5"]
+[ext_resource type="Texture2D" uid="uid://cuy2hxa3ltvyk" path="res://Art/LevelObjects/Potion-Sheet.png" id="2_qd2gf"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_obput"]
+atlas = ExtResource("2_qd2gf")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_npp02"]
+atlas = ExtResource("2_qd2gf")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_weqc6"]
+atlas = ExtResource("2_qd2gf")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_jduce"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_obput")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_npp02")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_weqc6")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_qd2gf"]
+radius = 9.0
+
+[node name="Potion" type="Area2D" unique_id=1179281800]
+texture_filter = 1
+script = ExtResource("1_wv1o5")
+
+[node name="Sprite2D" type="AnimatedSprite2D" parent="." unique_id=1162393730]
+scale = Vector2(0.5, 0.5)
+sprite_frames = SubResource("SpriteFrames_jduce")
+frame_progress = 0.74569166
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1199787473]
+z_index = -1
+shape = SubResource("CircleShape2D_qd2gf")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

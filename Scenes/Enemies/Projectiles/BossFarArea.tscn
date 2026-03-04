@@ -6,9 +6,46 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_6jljd"]
 size = Vector2(11.699997, 48.800003)
 
+[sub_resource type="Animation" id="Animation_6jljd"]
+resource_name = "AttackFadeIn"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Indicator:modulate:a")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.8, 1),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, 1.0, 1.0]
+}
+
+[sub_resource type="Animation" id="Animation_ifv7v"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Indicator:modulate:a")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [1.0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_2xke8"]
+_data = {
+&"AttackFadeIn": SubResource("Animation_6jljd"),
+&"RESET": SubResource("Animation_ifv7v")
+}
+
 [node name="BossCloseArea" type="Node2D" unique_id=1524474540]
 
-[node name="Indicator" type="Node2D" parent="." unique_id=1393601163]
+[node name="Indicator" type="Sprite2D" parent="." unique_id=1376919604]
+modulate = Color(1, 1, 1, 0)
 
 [node name="Left" type="Sprite2D" parent="Indicator" unique_id=1110332660]
 modulate = Color(0.8509804, 0.5803922, 0, 0.35686275)
@@ -100,5 +137,9 @@ position = Vector2(0, -159)
 rotation = 1.5707964
 scale = Vector2(1.6800005, 7.24)
 texture = ExtResource("1_6jljd")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=976620617]
+libraries/ = SubResource("AnimationLibrary_2xke8")
+movie_quit_on_finish = true
 
 [connection signal="body_entered" from="Area2D" to="Area2D" method="_on_body_entered"]

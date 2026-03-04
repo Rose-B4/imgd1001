@@ -13,7 +13,7 @@ grow_horizontal = 0
 texture = ExtResource("1_x62d8")
 expand_mode = 5
 
-[node name="Label" type="Label" parent="." unique_id=977971375]
+[node name="Label" type="RichTextLabel" parent="." unique_id=2049562037]
 layout_mode = 1
 anchors_preset = 7
 anchor_left = 0.5
@@ -25,7 +25,23 @@ offset_top = -35.0
 offset_right = 38.0
 grow_horizontal = 2
 grow_vertical = 0
-theme_override_fonts/font = ExtResource("2_q131h")
+mouse_filter = 2
+theme_override_fonts/normal_font = ExtResource("2_q131h")
 text = "100%"
 horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="Title" type="RichTextLabel" parent="." unique_id=652378399]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -95.5
+offset_right = 95.5
+offset_bottom = 40.0
+grow_horizontal = 2
+mouse_filter = 2
+theme_override_fonts/normal_font = ExtResource("2_q131h")
+text = "Health"
+horizontal_alignment = 1
 vertical_alignment = 1

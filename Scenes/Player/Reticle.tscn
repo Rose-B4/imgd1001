@@ -3,8 +3,10 @@
 [ext_resource type="Script" uid="uid://1vqvg4i8p3kf" path="res://Scripts/Player/Reticle.gd" id="1_8wbq7"]
 [ext_resource type="Texture2D" uid="uid://d3xk421o2h71m" path="res://Art/Levels/cursor.png" id="2_8wbq7"]
 
-[node name="Reticle" type="Node2D" unique_id=1892738738]
+[node name="Reticle" type="CanvasLayer" unique_id=612407229]
+layer = 101
 scale = Vector2(2, 2)
+transform = Transform2D(2, 0, 0, 2, 0, 0)
 script = ExtResource("1_8wbq7")
 rotationSpeed = 100.0
 
@@ -12,4 +14,5 @@ rotationSpeed = 100.0
 z_index = 1000
 z_as_relative = false
 texture_filter = 1
+scale = Vector2(4, 4)
 texture = ExtResource("2_8wbq7")

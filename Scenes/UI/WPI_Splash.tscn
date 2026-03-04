@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://d42ecm1wsag8" path="res://Art/UI/WPI_Inst_Second_FulClr.png" id="2_cpy57"]
 
 [node name="WpiSplash" type="CanvasLayer" unique_id=1687191026]
+layer = 10
 script = ExtResource("1_sleij")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1224845366]

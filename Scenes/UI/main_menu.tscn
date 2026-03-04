@@ -57,7 +57,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="Title" type="Label" parent="Control" unique_id=1949011953]
+[node name="Title" type="RichTextLabel" parent="Control" unique_id=1583620198]
 layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
@@ -67,9 +67,10 @@ offset_top = 135.0
 offset_right = 881.5
 offset_bottom = 236.0
 grow_horizontal = 2
-theme_override_colors/font_color = Color(1, 0, 1, 1)
-theme_override_fonts/font = ExtResource("4_anmaw")
-theme_override_font_sizes/font_size = 100
+mouse_filter = 2
+theme_override_colors/default_color = Color(1, 0, 1, 1)
+theme_override_fonts/normal_font = ExtResource("4_anmaw")
+theme_override_font_sizes/normal_font_size = 100
 text = "Beatdown Breakdown"
 horizontal_alignment = 1
 
@@ -93,21 +94,62 @@ offset_bottom = 69.0
 grow_horizontal = 0
 grow_vertical = 0
 scale = Vector2(0.5, 0.5)
+focus_neighbor_left = NodePath("../FullscreenToggle")
+focus_neighbor_top = NodePath("../Buttons/Quit")
 texture_normal = ExtResource("5_ftsii")
 texture_hover = ExtResource("6_lg1h6")
+texture_focused = ExtResource("6_lg1h6")
 stretch_mode = 4
 
-[node name="Label" type="Label" parent="Control/ShaderToggle" unique_id=1632872719]
+[node name="Text" type="RichTextLabel" parent="Control/ShaderToggle" unique_id=903926225]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_fonts/font = ExtResource("4_anmaw")
-theme_override_font_sizes/font_size = 21
+mouse_filter = 2
+theme_override_fonts/normal_font = ExtResource("4_anmaw")
+theme_override_font_sizes/normal_font_size = 20
 text = "Toggle
 CRT Shader"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="FullscreenToggle" type="TextureButton" parent="Control" unique_id=543557830]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -313.0
+offset_top = -123.0
+offset_right = -73.0
+offset_bottom = 69.0
+grow_horizontal = 0
+grow_vertical = 0
+scale = Vector2(0.5, 0.5)
+focus_neighbor_left = NodePath("../Buttons/Quit")
+focus_neighbor_top = NodePath("../Buttons/Quit")
+focus_neighbor_right = NodePath("../ShaderToggle")
+texture_normal = ExtResource("5_ftsii")
+texture_hover = ExtResource("6_lg1h6")
+texture_focused = ExtResource("6_lg1h6")
+stretch_mode = 4
+
+[node name="Text" type="RichTextLabel" parent="Control/FullscreenToggle" unique_id=2134468163]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_fonts/normal_font = ExtResource("4_anmaw")
+theme_override_font_sizes/normal_font_size = 20
+text = "Toggle
+FullScreen"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -136,14 +178,16 @@ offset_right = 60.0
 offset_bottom = 167.25003
 grow_vertical = 1
 scale = Vector2(1.5, 1.5)
+focus_neighbor_bottom = NodePath("../Version")
 texture_normal = ExtResource("2_4fgt5")
 texture_hover = ExtResource("3_j4kqa")
+texture_focused = ExtResource("3_j4kqa")
 sceneLink = "start"
 pressedSound = "uid://b7tbmbkf7w1lr"
 hideCursorOnPress = true
 
-[node name="TextBox" parent="Control/Buttons/Play" index="0" unique_id=524753991]
-text = "Play"
+[node name="Text" parent="Control/Buttons/Play" index="0" unique_id=2038441203]
+text = "START"
 
 [node name="Version" parent="Control/Buttons" unique_id=222593659 instance=ExtResource("5_lrjdf")]
 layout_mode = 1
@@ -153,9 +197,13 @@ anchor_bottom = 1.0
 offset_top = -192.0
 offset_bottom = 0.0
 grow_vertical = 0
+focus_neighbor_left = NodePath("../Credits")
+focus_neighbor_top = NodePath("../Play")
+focus_neighbor_right = NodePath("../Quit")
+focus_neighbor_bottom = NodePath("../../VolumeSlider")
 sceneLink = "uid://k6ymoihod1g3"
 
-[node name="TextBox" parent="Control/Buttons/Version" index="0" unique_id=524753991]
+[node name="Text" parent="Control/Buttons/Version" index="0" unique_id=2038441203]
 text = "Version"
 
 [node name="Credits" parent="Control/Buttons" unique_id=1203754329 instance=ExtResource("5_lrjdf")]
@@ -171,9 +219,12 @@ offset_right = 240.0
 offset_bottom = 0.0
 grow_horizontal = 1
 grow_vertical = 0
+focus_neighbor_top = NodePath("../Play")
+focus_neighbor_right = NodePath("../Version")
+focus_neighbor_bottom = NodePath("../../VolumeSlider")
 sceneLink = "uid://dbd85fcutlkim"
 
-[node name="TextBox" parent="Control/Buttons/Credits" index="0" unique_id=524753991]
+[node name="Text" parent="Control/Buttons/Credits" index="0" unique_id=2038441203]
 text = "Credits"
 
 [node name="Quit" type="TextureButton" parent="Control/Buttons" unique_id=1214246378]
@@ -187,24 +238,31 @@ offset_left = -240.0
 offset_top = -192.0
 grow_horizontal = 0
 grow_vertical = 0
+focus_neighbor_left = NodePath("../Version")
+focus_neighbor_top = NodePath("../Play")
+focus_neighbor_right = NodePath("../../FullscreenToggle")
+focus_neighbor_bottom = NodePath("../../VolumeSlider")
 texture_normal = ExtResource("5_ftsii")
 texture_hover = ExtResource("6_lg1h6")
+texture_focused = ExtResource("6_lg1h6")
 stretch_mode = 4
 
-[node name="Quit Label" type="Label" parent="Control/Buttons/Quit" unique_id=16311625]
+[node name="Quit Label" type="RichTextLabel" parent="Control/Buttons/Quit" unique_id=56474429]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_fonts/font = ExtResource("4_anmaw")
-theme_override_font_sizes/font_size = 30
+mouse_filter = 2
+theme_override_fonts/normal_font = ExtResource("4_anmaw")
+theme_override_font_sizes/normal_font_size = 30
 text = "Quit"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="HSlider" type="HSlider" parent="Control" unique_id=87632309]
+[node name="VolumeSlider" type="HSlider" parent="Control" unique_id=87632309]
+unique_name_in_owner = true
 layout_mode = 1
 anchors_preset = 7
 anchor_left = 0.5
@@ -216,14 +274,15 @@ offset_top = -49.0
 offset_right = 217.0
 grow_horizontal = 2
 grow_vertical = 0
+focus_neighbor_top = NodePath("../Buttons/Version")
 theme_override_styles/slider = SubResource("StyleBoxFlat_k33u3")
 theme_override_styles/grabber_area = SubResource("StyleBoxFlat_lrjdf")
 theme_override_styles/grabber_area_highlight = SubResource("StyleBoxFlat_wqme5")
 max_value = 1.0
-step = 0.01
-value = 1.0
+step = 0.05
+value = 0.5
 
-[node name="VolumeText" type="Label" parent="Control/HSlider" unique_id=1328687470]
+[node name="VolumeText" type="RichTextLabel" parent="Control/VolumeSlider" unique_id=1479633361]
 layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
@@ -232,15 +291,17 @@ offset_left = -230.75
 offset_right = 230.75
 offset_bottom = 86.0
 grow_horizontal = 2
-theme_override_colors/font_color = Color(1, 0, 1, 1)
-theme_override_fonts/font = ExtResource("4_anmaw")
-theme_override_font_sizes/font_size = 20
+mouse_filter = 2
+theme_override_colors/default_color = Color(1, 0, 1, 1)
+theme_override_fonts/normal_font = ExtResource("4_anmaw")
+theme_override_font_sizes/normal_font_size = 20
 text = "Volume"
 horizontal_alignment = 1
 
 [connection signal="pressed" from="Control/ShaderToggle" to="." method="_on_shader_toggle_pressed"]
+[connection signal="pressed" from="Control/FullscreenToggle" to="." method="_on_fullscreen_pressed"]
 [connection signal="pressed" from="Control/Buttons/Quit" to="." method="_on_quit_pressed"]
-[connection signal="value_changed" from="Control/HSlider" to="." method="_on_volume_changed"]
+[connection signal="value_changed" from="Control/VolumeSlider" to="." method="_on_volume_changed"]
 
 [editable path="Control/Buttons/Play"]
 [editable path="Control/Buttons/Version"]
