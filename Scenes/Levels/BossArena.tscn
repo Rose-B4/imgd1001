@@ -27,7 +27,7 @@ tile_set = ExtResource("2_sd7j6")
 position = Vector2(944, 719)
 
 [node name="Player" parent="." unique_id=608566511 instance=ExtResource("2_p8uem")]
-position = Vector2(944, 679)
+position = Vector2(944, 688)
 
 [node name="Boss" parent="." unique_id=1483192719 instance=ExtResource("3_m47pf")]
-position = Vector2(944, 492)
+position = Vector2(944, 491)
