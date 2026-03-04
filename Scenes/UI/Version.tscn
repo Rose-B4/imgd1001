@@ -34,14 +34,41 @@ grow_vertical = 2
 theme_override_font_sizes/normal_font_size = 40
 bbcode_enabled = true
 text = "[font_size=100]Sprint 6:[/font_size]
--
-- Changed \"Play\" to \"START\"
 - Key now displays on HUD after collection
 - Reticle no longer gets hidden by HUD elements
-- Added several new leves
-- Several tweaks to existing levels
-- Added \"GO\" text above exit door when unlocked
+- Added game over screen
+- Added victory screen
 - Volume slider now displays propper value when reloading scenes
+- Added screen shake to several actions
+- Added fade in animation on boss's attack indicators
+- Added a new boss attack varient
+- Added key pickup sound
+- Added boss attack sound
+- Fixed a bug causing softlocks if the player progressed without defeating all enemies
+- Removed collision from the training dummy
+- Fixed a bug that left bullets on screen after scene change
+- Fixed an issue causing particles to dissapear too early
+- Added an animation for transitioning between rooms
+- Added new sprites
+    - Added enemy sprites
+    - Added enemy sprites pallette swap
+    - Added boss sprites
+- Fixed a bug that made audio mono in some rooms
+- Added a setting to make the game fullscreen
+- Added potions
+    - Added potion animation
+    - Added potion pickup sound
+    - Enemies now have a chance to drop potions
+    - Added potions to some levels
+- Added animation for spike trap
+    - Added spike trap to some levels
+- Changed \"Play\" to \"START\"
+- Added several new leves
+- Several layout tweaks to existing levels
+- Tweaked several values for both enemies and player
+- Added \"GO\" text above exit door when unlocked
+- Menus can be navigated with keys
+- Fixed an issue causing several text boxes to display impropperly
 
 [font_size=100]Sprint 5:[/font_size]
 - Added particles
