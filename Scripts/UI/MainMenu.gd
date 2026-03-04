@@ -58,3 +58,4 @@ func resetGame() -> void:
 	MUSIC_PLAYER.updateNumLayers(1)
 	GM.Enemies.clear()
 	GM.CurrentLevelIndex = 0
+	GM.select_level_path()

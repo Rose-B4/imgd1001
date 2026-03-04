@@ -63,8 +63,8 @@ var Levels3 : Array[String] = [
 	"res://Scenes/Levels/Level2-IntroCharger.tscn", # charger demo
 	"res://Scenes/Levels/Level3-IntroShooter.tscn", # shooter demo
 	########### GENERAL LEVELS ###########
-	"res://Scenes/Levels/GamePath/Level-Oasis.tscn", # oasis (ungodly amount of turrets)
 	"res://Scenes/Levels/Level-Flask.tscn", # upside down flask
+	"res://Scenes/Levels/GamePath/Level-Oasis.tscn", # oasis (ungodly amount of turrets)
 	"res://Scenes/Levels/GamePath/Level-Spikes.tscn", #hundreds of spikes
 	"res://Scenes/Levels/Level-WideFace.tscn", # wide face (geomatry dash)
 	"res://Scenes/Levels/Level-HShape.tscn", # H shape
@@ -103,6 +103,10 @@ func _ready() -> void:
 	Reticle = reticleScene.instantiate()
 	add_child(Reticle)
 	Input.mouse_mode = Input.MOUSE_MODE_HIDDEN
+	select_level_path()
+
+func select_level_path() -> void:
+	GamePath = AllLevels[randi() % AllLevels.size()]
 
 # called by enemies whenever they die. removes the enemy from the array of enemies
 # and instantiates a key if there are no enemies left in the room
