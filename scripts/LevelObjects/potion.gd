@@ -17,7 +17,7 @@ func _on_body_entered(body: Node2D) -> void:
 		
 		#if (GM.PlayerCurrentHealth < 50):
 		GM.PlayerCurrentHealth += ((GM.PlayerMaxHealth*.5) * GM.PlayerHealthMod)
-		if(GM.PlayerCurrentHealth > (GM.PlayerMaxHealth * GM.PlayerDamageMod)):
+		if(GM.PlayerCurrentHealth > (GM.PlayerMaxHealth * GM.PlayerHealthMod)):
 			GM.PlayerCurrentHealth = (GM.PlayerMaxHealth * GM.PlayerHealthMod)
 		
 		# destroy the key

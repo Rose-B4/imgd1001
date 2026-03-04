@@ -9,8 +9,8 @@
 [ext_resource type="Texture2D" uid="uid://gy0641vsi34t" path="res://Art/Player/imgd-player-side-walk.png" id="4_0u5uq"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ohjlr"]
-radius = 8.0
-height = 32.0
+radius = 7.777778
+height = 15.555556
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_rcvs5"]
 atlas = ExtResource("3_0u5uq")
@@ -161,6 +161,7 @@ scale = Vector2(0.9, 0.9)
 script = ExtResource("1_ohjlr")
 
 [node name="PlayerHitbox" type="CollisionShape2D" parent="." unique_id=1469654822]
+position = Vector2(0, 4.4444447)
 shape = SubResource("CapsuleShape2D_ohjlr")
 
 [node name="Camera" type="Camera2D" parent="." unique_id=650726712]
@@ -180,6 +181,7 @@ offset_bottom = 343.33337
 color = Color(0, 0, 0, 1)
 
 [node name="PlayerSprite" type="AnimatedSprite2D" parent="." unique_id=424559763]
+z_index = 1
 texture_filter = 1
 sprite_frames = SubResource("SpriteFrames_n5ynl")
 animation = &"walk_back"

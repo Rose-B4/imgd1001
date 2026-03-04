@@ -38,20 +38,21 @@ text = "[font_size=100]Sprint 6:[/font_size]
 - Reticle no longer gets hidden by HUD elements
 - Added game over screen
 - Added victory screen
-- Volume slider now displays propper value when reloading scenes
+- Volume slider now displays proper value when reloading scenes
 - Added screen shake to several actions
 - Added fade in animation on boss's attack indicators
-- Added a new boss attack varient
+- Added a new boss attack variant
 - Added key pickup sound
 - Added boss attack sound
 - Fixed a bug causing softlocks if the player progressed without defeating all enemies
 - Removed collision from the training dummy
 - Fixed a bug that left bullets on screen after scene change
-- Fixed an issue causing particles to dissapear too early
+- Fixed an issue causing particles to disappear too early
 - Added an animation for transitioning between rooms
 - Added new sprites
+    - Updated player sprites
     - Added enemy sprites
-    - Added enemy sprites pallette swap
+    - Added enemy sprites palette swap
     - Added boss sprites
 - Fixed a bug that made audio mono in some rooms
 - Added a setting to make the game fullscreen
@@ -63,12 +64,12 @@ text = "[font_size=100]Sprint 6:[/font_size]
 - Added animation for spike trap
     - Added spike trap to some levels
 - Changed \"Play\" to \"START\"
-- Added several new leves
+- Added several new levels
 - Several layout tweaks to existing levels
 - Tweaked several values for both enemies and player
 - Added \"GO\" text above exit door when unlocked
 - Menus can be navigated with keys
-- Fixed an issue causing several text boxes to display impropperly
+- Fixed an issue causing several text boxes to display improperly
 
 [font_size=100]Sprint 5:[/font_size]
 - Added particles
@@ -80,7 +81,7 @@ text = "[font_size=100]Sprint 6:[/font_size]
 - Added indication of player's invulnerability frames
 - Added several new levels
 - Added CRT shader
-    - Made dissabled by default
+    - Made disabled by default
     - Added toggle to title screen and pause menu
 - Added pause menu
 - Added volume slider
@@ -109,7 +110,7 @@ text = "[font_size=100]Sprint 6:[/font_size]
 - Updated reticle sprite
     - Reticle sprite now spins
 - Updated sacrifice menu
-    - Rearanged elements
+    - Rearranged elements
     - Added UI art
     - Updated text box
 - Added contact damage trap
@@ -123,8 +124,8 @@ text = "[font_size=100]Sprint 6:[/font_size]
 
 [font_size=100]Sprint 3:[/font_size]
 - Created battle music
-    - Layering not yet propperly implemented
-- Added new tile varients
+    - Layering not yet properly implemented
+- Added new tile variants
 - Added sacrifice system
     - Sacrifice menu
     - Sacrifices change player's stats
@@ -155,18 +156,18 @@ text = "[font_size=100]Sprint 6:[/font_size]
 - Imported Rose's demo project
 - Created splash screen
 - Created main menu
-	- Start button
-	- Credits button
-	- Version notes button
-	- Quit button
+    - Start button
+    - Credits button
+    - Version notes button
+    - Quit button
 - Created credits scene
 - Created version notes scene
 - Created menu sound effects
-	- Start button sound
-	- Generic button sound
+    - Start button sound
+    - Generic button sound
 - Created UI art assets
-	- Start button + start button hovered
-	- Generic button + generic button hovered
+    - Start button + start button hovered
+    - Generic button + generic button hovered
 - Overhauled directory structure from demo project"
 
 [node name="SceneLoadButton" parent="Control" unique_id=148043645 instance=ExtResource("2_8x6w5")]
